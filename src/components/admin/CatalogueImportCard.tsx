@@ -12,6 +12,21 @@ const BUNDLES: Array<{ id: string; label: string; load: () => Promise<Prospectus
     label: 'UDSM Prospectus 2025/2026 — CoNAS (17 programmes)',
     load: async () => (await import('../../data/prospectusImport/udsm-2025-2026-conas.json')).default as ProspectusBundle,
   },
+  {
+    id: 'udsm-2026-2027-coss',
+    label: 'UDSM Prospectus 2026/2027 - CoSS (3 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coss.json')).default as ProspectusBundle,
+  },
+  {
+    id: 'udsm-2026-2027-conas',
+    label: 'UDSM Prospectus 2026/2027 - CoNAS (3 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-conas.json')).default as ProspectusBundle,
+  },
+  {
+    id: 'udsm-2026-2027-udse',
+    label: 'UDSM Prospectus 2026/2027 - UDSE (2 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-udse.json')).default as ProspectusBundle,
+  },
 ];
 
 export const CatalogueImportCard: React.FC = () => {

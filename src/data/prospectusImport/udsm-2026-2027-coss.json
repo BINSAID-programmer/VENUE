@@ -1,0 +1,1071 @@
+{
+ "id": "udsm-2026-2027-coss",
+ "label": "UDSM Prospectus 2026/2027 - CoSS (3 programmes)",
+ "intake": "2026/2027",
+ "universityId": "udsm",
+ "academicUnitId": "coss",
+ "source": "UDSM Undergraduate Prospectus 2026/2027",
+ "programmes": [
+  {
+   "programmeId": "bsc-stats",
+   "name": "Bachelor of Science in Statistics",
+   "departmentId": "dept-stats",
+   "courses": [
+    {
+     "code": "ST 113",
+     "title": "Basic Statistics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Arts and Social Science",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 121",
+     "title": "Analytical Calculus",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "AC 100",
+     "title": "Principles of Accounting I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 116",
+     "title": "Introductory Microeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 117",
+     "title": "Introductory Macroeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CS 173",
+     "title": "Business Computer Communication",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 114",
+     "title": "Probability Theory",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 118",
+     "title": "Time Series and Index Numbers",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 133",
+     "title": "Introduction to Programming",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 122",
+     "title": "Linear Algebra with Applications",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 119",
+     "title": "Operation Research I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "AC 101",
+     "title": "Principles of Accounting II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 126",
+     "title": "Introductory Microeconomic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 127",
+     "title": "Introductory Macroeconomics Analysis II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 225",
+     "title": "Statistical Inference",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 226",
+     "title": "Probability Distributions",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 235",
+     "title": "Data Visualization and Communication",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 220",
+     "title": "Basic Demographic Methods",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 237",
+     "title": "Statistical Methods in Econometrics 1",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 223",
+     "title": "Non-Parametric Inference",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 238",
+     "title": "Data Management with Survey Solution",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 250",
+     "title": "Financial Literacy",
+     "credits": 0,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PTC 299",
+     "title": "Practical Training for Social Science",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 221",
+     "title": "Population Dynamics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 222",
+     "title": "Operations Research II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 234",
+     "title": "Environmental Statistics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 236",
+     "title": "Introduction to Biostatistics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 239",
+     "title": "Introduction to Database Management Systems",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 286",
+     "title": "Data Management with Python",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 318",
+     "title": "Sampling Theory and Methodology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 330",
+     "title": "Bayesian Inference",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 338",
+     "title": "Applied Statistics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 333",
+     "title": "Computational Statistics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 336",
+     "title": "Statistical Quality Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 337",
+     "title": "Statistical Methods in Econometrics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 311",
+     "title": "Multivariate Normal Distribution",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 319",
+     "title": "Design and Analysis of Experiments",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 324",
+     "title": "Linear Models",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 312",
+     "title": "Stochastic Processes",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 326",
+     "title": "Survival Models",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 335",
+     "title": "Machine Learning",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "ba-pspa",
+   "name": "Bachelor of Arts in Political Science and Public Administration",
+   "departmentId": "dept-pspa",
+   "courses": [
+    {
+     "code": "PS 115",
+     "title": "Introduction to Political Science: Theories and Approaches",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 118",
+     "title": "Classical Political Thought",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 120",
+     "title": "Introduction to Political Science Research",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 100",
+     "title": "Introduction to Philosophical Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "HI 103",
+     "title": "Capitalism and Imperialism in World History",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 116",
+     "title": "Introductory Microeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 117",
+     "title": "Introductory Macroeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PS 116",
+     "title": "Introduction to Political Science: Processes and Practices",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PS 117",
+     "title": "Politics and State in Tanzania",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PS 119",
+     "title": "Contemporary Political Thought",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PS 121",
+     "title": "Research Methods in Political Science",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Arts and Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PS 220",
+     "title": "Organization Theory",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 231",
+     "title": "African Political Thought",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 233",
+     "title": "Introduction to Public Policy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 237",
+     "title": "Political Economy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 235",
+     "title": "African Politics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IR 200",
+     "title": "International Relations: Theories and Approaches",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PA 200",
+     "title": "Public Administration and Bureaucracies",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PA 201",
+     "title": "Public Administration in Tanzania",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PA 202",
+     "title": "Local Government",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PA 204",
+     "title": "Public Human Resource Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PTC 299",
+     "title": "Practical Training for Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PA 203",
+     "title": "Public Finance Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PA 205",
+     "title": "Management of Service Delivery in Local Government",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PS 224",
+     "title": "Comparative Political Systems: Developing Economies",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IR 201",
+     "title": "Issues in International Relations",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PS 332",
+     "title": "Theory and Politics of Development",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PS 334",
+     "title": "Human Rights: Theory and Practice",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PA 301",
+     "title": "Administrative Law",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PA 304",
+     "title": "Performance Management in Public Administration",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PA 300",
+     "title": "Organisational Management and Development",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PA 303",
+     "title": "Employee and Labour Relations",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IR 303",
+     "title": "The Politics of North-South Relations",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PS 335",
+     "title": "Democracy: Theory and Practice",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PS 337",
+     "title": "Civil Society and the State",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PS 351",
+     "title": "Legislature and Legislative Process",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PA 302",
+     "title": "Public Leadership and Professional Ethics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 205",
+     "title": "Financial Literacy",
+     "credits": 0,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PA 305",
+     "title": "Fundamentals of Project Planning and Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IR 302",
+     "title": "Peacemaking and Conflict Resolution",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PS 342",
+     "title": "Gender and Politics in Africa",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "ba-psychology",
+   "name": "Bachelor of Arts in Psychology",
+   "departmentId": "dept-psychology",
+   "courses": [
+    {
+     "code": "AS 102",
+     "title": "Introduction to Social Science Research Methods",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 102",
+     "title": "Developmental Psychology I: Childhood",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 105",
+     "title": "Introduction to Social Psychology I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 108",
+     "title": "Introduction to General Psychology I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AS 103",
+     "title": "Social Science Research Methods II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 104",
+     "title": "Introduction to Counselling and Psychotherapy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 109",
+     "title": "Introduction to General Psychology II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 110",
+     "title": "First Year Counselling Practicum",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Arts and Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 203",
+     "title": "Introduction to Personality Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 212",
+     "title": "Positive Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 208",
+     "title": "Abnormal Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 211",
+     "title": "Mental Health and Psychosocial Well-Being",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 215",
+     "title": "Psychology of Exceptionality",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 201",
+     "title": "Cognitive Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 204",
+     "title": "Social Psychology II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 206",
+     "title": "Health Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 207",
+     "title": "Work/ Organizational Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 210",
+     "title": "Counselling Practicum",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PTC 299",
+     "title": "Practical Training for Social Science",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 209",
+     "title": "Career Guidance and Counselling",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 213",
+     "title": "Psychology of Sexuality",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 214",
+     "title": "Sport Psychology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "FN 250",
+     "title": "Financial Literacy",
+     "credits": 0,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 300",
+     "title": "Research Methods in Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 301",
+     "title": "Community Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 302",
+     "title": "Psychological Testing and Assessment",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 303",
+     "title": "Statistics and Data Analysis in Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PY 310",
+     "title": "Psychology of Marriage and the Family",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 311",
+     "title": "Psychology of Consumer Behaviours",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 315",
+     "title": "School Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 304",
+     "title": "Principles of Writing in Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 305",
+     "title": "Final Psychology Research Project",
+     "credits": 24,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 316",
+     "title": "Contemporary Issues in Counselling and Psychotherapy",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PY 312",
+     "title": "Gender Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 313",
+     "title": "Crisis and Trauma Counselling",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PY 314",
+     "title": "Environmental Psychology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  }
+ ]
+}

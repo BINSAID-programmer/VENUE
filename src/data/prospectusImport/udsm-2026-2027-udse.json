@@ -1,0 +1,752 @@
+{
+ "id": "udsm-2026-2027-udse",
+ "label": "UDSM Prospectus 2026/2027 - UDSE (2 programmes)",
+ "intake": "2026/2027",
+ "universityId": "udsm",
+ "academicUnitId": "udse",
+ "source": "UDSM Undergraduate Prospectus 2026/2027",
+ "programmes": [
+  {
+   "programmeId": "ba-economics",
+   "name": "Bachelor of Arts in Economics",
+   "departmentId": "dept-economics",
+   "courses": [
+    {
+     "code": "EC 116",
+     "title": "Introductory Microeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 117",
+     "title": "Introductory Macro-Economic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 118",
+     "title": "Mathematics for Economists I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AC 100",
+     "title": "Principles of Accounting I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Arts and Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 126",
+     "title": "Introductory Microeconomic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 127",
+     "title": "Introductory Macro-Economic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 128",
+     "title": "Mathematics for Economists II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "AC 101",
+     "title": "Principles of Accounting II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 199",
+     "title": "Field Practical Attachment I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 216",
+     "title": "Intermediate Microeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 217",
+     "title": "Intermediate Macro-Economic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 218",
+     "title": "Applied Quantitative Methods I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 219",
+     "title": "Econometrics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 220",
+     "title": "Development Economics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 241",
+     "title": "Financial Economics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 226",
+     "title": "Intermediate Microeconomic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 227",
+     "title": "Intermediate Macro-Economic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 229",
+     "title": "Econometrics II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 251",
+     "title": "Money and Banking",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 252",
+     "title": "International Trade and Finance",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 299",
+     "title": "Field Practical Attachment II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 366",
+     "title": "Economic Policy, Planning and Programming I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 371",
+     "title": "Monetary Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 372",
+     "title": "Public Finance I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 373",
+     "title": "International Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 384",
+     "title": "Applied Quantitative Methods and Econometrics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 367",
+     "title": "Industrial and Production Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 368",
+     "title": "Transport Economics and Industrial Location I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 369",
+     "title": "Agricultural Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 370",
+     "title": "Labour Economics and Human Resources I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 375",
+     "title": "Natural Resources and Environmental Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 386",
+     "title": "Cost-Benefit Analysis I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 390",
+     "title": "Health Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 374",
+     "title": "Applied Quantitative Methods and Econometrics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 376",
+     "title": "Economic Policy, Planning and Programming II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 381",
+     "title": "Monetary Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 382",
+     "title": "Public Finance II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 383",
+     "title": "International Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 377",
+     "title": "Industrial and Production Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 378",
+     "title": "Transport Economics and Industrial Location II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 379",
+     "title": "Agricultural Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 380",
+     "title": "Labour Economics and Human Resources II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 385",
+     "title": "Natural Resources and Environmental Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 387",
+     "title": "Cost Benefit Analysis II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 391",
+     "title": "Health Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 221",
+     "title": "Pan-Africanism: Thought and Practice II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "ba-econ-stats",
+   "name": "Bachelor of Arts in Economics and Statistics",
+   "departmentId": "dept-economics",
+   "courses": [
+    {
+     "code": "EC 116",
+     "title": "Introductory Microeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 117",
+     "title": "Introductory Macro-Economic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 113",
+     "title": "Basic Statistics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 121",
+     "title": "Analytical Calculus",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Arts and Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspective I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 126",
+     "title": "Introductory Microeconomic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 127",
+     "title": "Introductory Macro-Economic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 114",
+     "title": "Probability Theory I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 122",
+     "title": "Linear Algebra with Application",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 199",
+     "title": "Field Practical Attachment I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 216",
+     "title": "Intermediate Microeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 217",
+     "title": "Intermediate Macroeconomic Analysis I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 219",
+     "title": "Econometrics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 211",
+     "title": "Probability Distributions",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 235",
+     "title": "Introduction to Programming",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 241",
+     "title": "Financial Economics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 220",
+     "title": "Basic Demography",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 236",
+     "title": "Biostatistics and Epidemiology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 238",
+     "title": "Spatial Statistics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 226",
+     "title": "Intermediate Microeconomic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 227",
+     "title": "Intermediate Macro-Economic Analysis II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 229",
+     "title": "Econometrics II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 253",
+     "title": "History of Economic Thought",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 223",
+     "title": "Non-Parametric Statistics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 239",
+     "title": "Introduction to database management systems",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 299",
+     "title": "Field Practical Attachment II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 371",
+     "title": "Monetary Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 372",
+     "title": "Public Finance I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 373",
+     "title": "International Economics I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 384",
+     "title": "Applied Quantitative Methods and Econometrics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 310",
+     "title": "Statistical Inference II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 316",
+     "title": "Statistical Quality Control",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 381",
+     "title": "Monetary Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 382",
+     "title": "Public Finance II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 383",
+     "title": "International Economics II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 311",
+     "title": "Multivariate Normal Distribution",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 318",
+     "title": "Sampling Theory and Methodology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 312",
+     "title": "Stochastic Processes",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    }
+   ]
+  }
+ ]
+}

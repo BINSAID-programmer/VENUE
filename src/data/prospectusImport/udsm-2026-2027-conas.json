@@ -1,0 +1,983 @@
+{
+ "id": "udsm-2026-2027-conas",
+ "label": "UDSM Prospectus 2026/2027 - CoNAS (3 programmes)",
+ "intake": "2026/2027",
+ "universityId": "udsm",
+ "academicUnitId": "conas",
+ "source": "UDSM Undergraduate Prospectus 2026/2027",
+ "programmes": [
+  {
+   "programmeId": "math-stats",
+   "name": "Bachelor of Science in Mathematics and Statistics",
+   "departmentId": "dept-math",
+   "courses": [
+    {
+     "code": "MT 100",
+     "title": "Foundations of Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 127",
+     "title": "Linear Algebra 1",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 113",
+     "title": "Basic Statistics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 100",
+     "title": "Principles of Microeconomics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 135",
+     "title": "Ordinary Differential Equation I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 112",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 101",
+     "title": "Principles of Macroeconomics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 113",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 114",
+     "title": "Computer Programming",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 120",
+     "title": "Analysis I: Functions of Single Variable",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 114",
+     "title": "Probability Theory I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CL 107",
+     "title": "Communication Skills for Science Students",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 147",
+     "title": "Discrete Mathematics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 118",
+     "title": "Time Series and Index Numbers",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 200",
+     "title": "Analysis 2: Functions of Several Variables",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 210",
+     "title": "Probability Distributions I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 278",
+     "title": "Linear Programming",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 274",
+     "title": "Numerical Analysis 1",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 211",
+     "title": "Probability Distributions II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 218",
+     "title": "Applied Statistics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 225",
+     "title": "Partial Differential Equations",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 212",
+     "title": "Statistical Inference I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 219",
+     "title": "Applied Statistics II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 265",
+     "title": "Mathematical Computing",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 220",
+     "title": "Basic Demographics Methods",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 266",
+     "title": "Rigid Body Mechanics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 217",
+     "title": "Probability Theory II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 357",
+     "title": "Abstract Algebra",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 310",
+     "title": "Statistical Inference II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 340",
+     "title": "Analysis 4: Real Analysis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 318",
+     "title": "Sampling Theory and Methodology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 310",
+     "title": "Complex Analysis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 316",
+     "title": "Statistical Quality Control",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 321",
+     "title": "Regression Analysis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 398",
+     "title": "Practical Training",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 389",
+     "title": "Project",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 360",
+     "title": "Functional Analysis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 319",
+     "title": "Design and Analysis of Experiments",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 378",
+     "title": "Queuing Theory and Inventory Models",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 346",
+     "title": "Fluid Mechanics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 312",
+     "title": "Stochastic Processes",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-pet-chem",
+   "name": "Bachelor of Science in Petroleum Chemistry",
+   "departmentId": "dept-chem",
+   "courses": [
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 118",
+     "title": "Basic Analytical and Physical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 121",
+     "title": "Chemistry Practical I",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 172",
+     "title": "Chemical Separation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 191",
+     "title": "Theoretical Methods for Chemists",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 117",
+     "title": "Organic Chemistry I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 122",
+     "title": "Chemistry Practical II",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 173",
+     "title": "Introduction to Electronic Structure and Spectroscopy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 174",
+     "title": "Scientific Methods in Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 175",
+     "title": "Basic Inorganic Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PC 100",
+     "title": "Introduction to Fossil Fuels",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "GY 100",
+     "title": "Introduction to Geology and Geological Processes",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "OG 101",
+     "title": "Introduction to Petroleum Engineering",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 201",
+     "title": "Chemical Thermodynamics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 243",
+     "title": "Organic Chemistry II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 248",
+     "title": "Instrumental Methods in Analytical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 254",
+     "title": "Petroleum Chemistry Practical I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PC 200",
+     "title": "Oilfield Chemistry",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PC 204",
+     "title": "Petroleum Chemistry Practical - Analytical Techniques",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PC 202",
+     "title": "Petroleum Refining Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 294",
+     "title": "Analytical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 227",
+     "title": "Environmental Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PC 201",
+     "title": "Chemistry of Natural Gas Processing",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 241",
+     "title": "Chemistry Practical III",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 296",
+     "title": "Soil Chemistry",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 297",
+     "title": "Fundamentals of Nanomaterials",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PC 203",
+     "title": "Chemistry of Lubricants",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 295",
+     "title": "Applications of Computer Software in Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 298",
+     "title": "Entrepreneurship and Innovation in Chemistry",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 337",
+     "title": "Petroleum Chemistry Practicals III",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 341",
+     "title": "Chemistry Practical VI",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 323",
+     "title": "Organic Spectroscopy",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 371",
+     "title": "Quality Control and Assurance",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 308",
+     "title": "Polymer Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PC 301",
+     "title": "Chemistry of Petrochemicals and their Industrial Applications",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PC 300",
+     "title": "Chemistry of Unconventional Hydrocarbon Resources",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PC 302",
+     "title": "Project Work and Industrial Engagement",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 315",
+     "title": "Surface and Colloidal Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 399",
+     "title": "Practical Training",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 363",
+     "title": "Chemical Waste Management",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 377",
+     "title": "Industrial Chemistry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 396",
+     "title": "Chemistry of Sustainable Energy",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-app-micr-chem",
+   "name": "Bachelor of Science in Applied Microbiology and Chemistry",
+   "departmentId": "dept-biotech",
+   "courses": [
+    {
+     "code": "CH 118",
+     "title": "Basic Analytical and Physical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 121",
+     "title": "Chemistry Practicals I",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 172",
+     "title": "Chemical Separation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ZL 123",
+     "title": "Basic Molecular Biology",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 117",
+     "title": "Organic Chemistry I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 173",
+     "title": "Introduction to Electronic Structure and Spectroscopy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 175",
+     "title": "Basic Inorganic Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 201",
+     "title": "Chemical Thermodynamics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 243",
+     "title": "Organic Chemistry II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 248",
+     "title": "Instrumental Methods in Analytical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 299",
+     "title": "Practical Training I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MC 231",
+     "title": "Microbial Nutrition and Metabolism",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MC 230",
+     "title": "Microbial Taxonomy",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 227",
+     "title": "Environmental Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 241",
+     "title": "Chemistry Practicals III",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MC 232",
+     "title": "Food Microbiology and Processing",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MC 233",
+     "title": "Environmental Microbiology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "BL 234",
+     "title": "Biostatistics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 290",
+     "title": "Chemical Kinetics and Electrochemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 341",
+     "title": "Chemistry Practicals VI",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 323",
+     "title": "Organic Spectroscopy",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 371",
+     "title": "Quality Control and Assurance",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 353",
+     "title": "Biochemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MC 330",
+     "title": "Entrepreneurship Microbiology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MC 399",
+     "title": "Practical Training",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ZL 309",
+     "title": "Bioethics",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 363",
+     "title": "Chemical Waste Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ZL 331",
+     "title": "Immunology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MC 235",
+     "title": "Microbial Ecology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MC 333",
+     "title": "Applied Mycology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 351",
+     "title": "Forensic Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 377",
+     "title": "Industrial Chemistry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 318",
+     "title": "Medicinal Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  }
+ ]
+}
