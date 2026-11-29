@@ -44,6 +44,7 @@ import {
   formatRelativeActivityTime,
 } from '../../services/studentDashboardService';
 import { communityService } from '../../services/communityService';
+import { suggestLearn, openSuggestion, LearnSuggestion } from '../learn/learnSuggest';
 
 interface HomeScreenProps {
   profile: StudentProfile;
@@ -93,6 +94,17 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     unreadAnnouncementsCount: 0,
   });
   const [isLoadingDashboardData, setIsLoadingDashboardData] = useState<boolean>(true);
+  const [learnPicks, setLearnPicks] = useState<LearnSuggestion[]>([]);
+  const programmeText = `${profile?.programme || ''} ${profile?.programmeShort || ''} ${myCourses.map((c) => c.title).join(' ')}`;
+  useEffect(() => {
+    let alive = true;
+    suggestLearn(programmeText)
+      .then((r) => alive && setLearnPicks(r))
+      .catch(() => alive && setLearnPicks([]));
+    return () => {
+      alive = false;
+    };
+  }, [programmeText]);
 
   // Quick inline task creation state for empty or active study plan
   const [showQuickTaskInput, setShowQuickTaskInput] = useState<boolean>(false);
@@ -701,6 +713,39 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </button>
         </div>
       </section>
+
+      {/* Recommended lessons from Learn: where you stopped, what fits your programme, where to start */}
+      {learnPicks.length > 0 && (
+        <section className="space-y-2">
+          <div className="flex items-center justify-between">
+            <h3 className="text-base font-bold text-white tracking-tight">Recommended for you</h3>
+            <button type="button" onClick={() => onNavigate('learn')} className="text-[11px] font-semibold text-sky-300 cursor-pointer">
+              All lessons
+            </button>
+          </div>
+          {learnPicks.map((p) => (
+            <button
+              key={`${p.trackId}:${p.index}`}
+              type="button"
+              onClick={() => {
+                openSuggestion(p);
+                onNavigate('learn');
+              }}
+              className="w-full text-left p-3 rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/40 flex items-center gap-3 cursor-pointer"
+            >
+              <div className="w-9 h-9 rounded-xl bg-sky-500/15 text-sky-300 flex items-center justify-center shrink-0">
+                <BookOpen className="w-4 h-4" />
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="text-[10px] font-bold uppercase tracking-wider text-sky-400">{p.why}</p>
+                <p className="text-sm font-bold text-white truncate">{p.title}</p>
+                <p className="text-[11px] text-slate-500">{p.track}</p>
+              </div>
+              <ChevronRight className="w-4 h-4 text-slate-500 shrink-0" />
+            </button>
+          ))}
+        </section>
+      )}
 
       {/* 4. My Courses Dynamic Section (Strictly Real Catalogue Courses for Student's Placement) */}
       <section className="space-y-3">

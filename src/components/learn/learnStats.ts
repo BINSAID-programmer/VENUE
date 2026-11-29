@@ -36,7 +36,7 @@ function legacyDone(current: unknown): string[] {
   return Array.from(out).slice(0, 600);
 }
 
-function load(): LearnStats {
+export function loadLearnStats(): LearnStats {
   try {
     const v = JSON.parse(localStorage.getItem(KEY) || 'null');
     if (v && typeof v === 'object') return { ...EMPTY, ...v, done: legacyDone(v.done) };
@@ -81,7 +81,7 @@ export function levelOf(xp: number): { level: number; into: number; need: number
 }
 
 export function useLearnStats() {
-  const [stats, setStats] = useState<LearnStats>(load);
+  const [stats, setStats] = useState<LearnStats>(loadLearnStats);
   const cloud = useRef<{ uid: string; ready: boolean } | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const latest = useRef(stats);
