@@ -1157,7 +1157,7 @@
     },
     {
      "code": "MK 221",
-     "title": "Marketing Communication Electives (1 Course)",
+     "title": "Marketing Communication",
      "credits": 12,
      "yearOfStudy": 2,
      "semester": 1,
@@ -1213,7 +1213,7 @@
     },
     {
      "code": "MK 201",
-     "title": "International Marketing Electives (1 course)",
+     "title": "International Marketing",
      "credits": 12,
      "yearOfStudy": 2,
      "semester": 2,
@@ -1309,7 +1309,7 @@
     },
     {
      "code": "MK 301",
-     "title": "Entrepreneurship Development Electives (1 course)",
+     "title": "Entrepreneurship Development",
      "credits": 12,
      "yearOfStudy": 3,
      "semester": 2,
@@ -1516,7 +1516,7 @@
     },
     {
      "code": "TH 205",
-     "title": "Travel Agency and Tour Operations Electives (2 courses)",
+     "title": "Travel Agency and Tour Operations",
      "credits": 12,
      "yearOfStudy": 2,
      "semester": 2,
@@ -1620,7 +1620,7 @@
     },
     {
      "code": "TH 315",
-     "title": "Management of Tourism Operations Elective (2 electives)",
+     "title": "Management of Tourism Operations",
      "credits": 12,
      "yearOfStudy": 3,
      "semester": 2,
