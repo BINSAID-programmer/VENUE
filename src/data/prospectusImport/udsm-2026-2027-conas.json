@@ -1,6 +1,6 @@
 {
  "id": "udsm-2026-2027-conas",
- "label": "UDSM Prospectus 2026/2027 - CoNAS (3 programmes)",
+ "label": "UDSM Prospectus 2026/2027 - CoNAS (6 programmes)",
  "intake": "2026/2027",
  "universityId": "udsm",
  "academicUnitId": "conas",
@@ -722,8 +722,24 @@
      "status": "Core"
     },
     {
+     "code": "MC 100",
+     "title": "Fundamentals of Microbiology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
      "code": "ZL 123",
      "title": "Basic Molecular Biology",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 111",
+     "title": "Mathematics for Biological and Chemical Sciences",
      "credits": 8,
      "yearOfStudy": 1,
      "semester": 1,
@@ -756,6 +772,22 @@
     {
      "code": "CH 175",
      "title": "Basic Inorganic Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MC 130",
+     "title": "Methods and Safety in Microbiology",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MC 131",
+     "title": "Eukaryotic Microorganisms",
      "credits": 12,
      "yearOfStudy": 1,
      "semester": 2,
@@ -930,6 +962,14 @@
      "status": "Elective"
     },
     {
+     "code": "CH 314",
+     "title": "Project Work / Research Project (CH 314 / BL 390)",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
      "code": "ZL 331",
      "title": "Immunology",
      "credits": 12,
@@ -972,6 +1012,1035 @@
     {
      "code": "CH 318",
      "title": "Medicinal Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-chem",
+   "name": "Bachelor of Science in Chemistry",
+   "departmentId": "dept-chem",
+   "courses": [
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 118",
+     "title": "Basic Analytical and Physical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 121",
+     "title": "Chemistry Practical I",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 172",
+     "title": "Chemical Separation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "GY 100",
+     "title": "Introduction to Geology and Geological Processes",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MC 100",
+     "title": "Fundamentals of Microbiology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 117",
+     "title": "Organic Chemistry I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 122",
+     "title": "Chemistry Practical II",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 173",
+     "title": "Introduction to Electronic Structure and Spectroscopy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 174",
+     "title": "Scientific Methods in Chemistry",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 175",
+     "title": "Basic Inorganic Chemistry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 201",
+     "title": "Chemical Thermodynamics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 243",
+     "title": "Organic Chemistry II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 244",
+     "title": "Chemistry Practical IV",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 248",
+     "title": "Instrumental Methods in Analytical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 296",
+     "title": "Soil Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 245",
+     "title": "Chemistry Practical V",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 227",
+     "title": "Environmental Chemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 241",
+     "title": "Chemistry Practical III",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 290",
+     "title": "Chemical Kinetics and Electrochemistry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 299",
+     "title": "Practical Training",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 297",
+     "title": "Fundamentals of Nanomaterials",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 293",
+     "title": "Food Chemistry",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 298",
+     "title": "Entrepreneurship and Innovation in Chemistry",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 341",
+     "title": "Chemistry Practical VI",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 371",
+     "title": "Quality Control and Assurance",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 377",
+     "title": "Industrial Chemistry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 323",
+     "title": "Organic Spectroscopy",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 303",
+     "title": "Organic Synthesis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 364",
+     "title": "Coordination Chemistry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 351",
+     "title": "Forensic Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CH 399",
+     "title": "Practical Training",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CH 308",
+     "title": "Polymer Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 353",
+     "title": "Biochemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 363",
+     "title": "Chemical Waste Management",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 379",
+     "title": "Organometallic Chemistry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 394",
+     "title": "Fundamentals of Theoretical Chemistry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 315",
+     "title": "Surface and Colloidal Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 305",
+     "title": "Chemistry of Natural Products",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 318",
+     "title": "Medicinal Chemistry",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "CH 396",
+     "title": "Chemistry of Sustainable Energy",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-actuarial",
+   "name": "Bachelor of Science in Actuarial Science",
+   "departmentId": "dept-math",
+   "courses": [
+    {
+     "code": "DS 112",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 136",
+     "title": "Ordinary Differential Equations",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 114",
+     "title": "Computer Programming",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 113",
+     "title": "Basic Statistics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 121",
+     "title": "Analytical Calculus",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AC 102",
+     "title": "Accounting for Non-Business Majors",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 102",
+     "title": "Introduction to Actuarial Studies",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 113",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 180",
+     "title": "Introduction to Actuarial Mathematics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 122",
+     "title": "Linear Algebra with Applications",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 114",
+     "title": "Probability Theory I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 101",
+     "title": "Principles of Macroeconomics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 281",
+     "title": "Life Contingencies",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 220",
+     "title": "Basic Demographic Methods",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 226",
+     "title": "Partial Differential Equations",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 233",
+     "title": "Mathematical Statistics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 278",
+     "title": "Linear Programming",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 200",
+     "title": "Principles of Finance",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 209",
+     "title": "Risk Theory",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 280",
+     "title": "Basic Pension Mathematics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 202",
+     "title": "Financial Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LW 705",
+     "title": "Legal Aspects of Actuarial Science",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 324",
+     "title": "Linear Models",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "BM 333",
+     "title": "Field Practical with Research Component",
+     "credits": 24,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 212",
+     "title": "Statistical Inference I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 215",
+     "title": "Differential and Difference Equations",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 326",
+     "title": "Survival Models",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 327",
+     "title": "Actuarial Modelling",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 315",
+     "title": "Basics of Actuarial Planning and Control",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 314",
+     "title": "Quantitative Methods for Risk Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 310",
+     "title": "Statistical Inference II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 312",
+     "title": "Stochastic Processes",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 378",
+     "title": "Queuing Theory and Inventory Models",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 348",
+     "title": "Integer and Non-Linear Programming",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "FN 316",
+     "title": "Superannuation Practices",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 381",
+     "title": "Credibility and Loss Distributions",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 317",
+     "title": "Actuarial Practices in Insurance Schemes",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 318",
+     "title": "Actuarial Practices in Pension and Retirement Benefits",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 325",
+     "title": "Mathematical Demography",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 310",
+     "title": "Investment Analysis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "FN 301",
+     "title": "Financial Analysis",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-met",
+   "name": "Bachelor of Science in Meteorology",
+   "departmentId": "dept-phys",
+   "courses": [
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PH 122",
+     "title": "Classical Mechanics",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 101",
+     "title": "Introduction to Meteorology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 102",
+     "title": "Meteorological Instrumentation and Observations",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 104",
+     "title": "Computational Methods for Meteor ology I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 127",
+     "title": "Linear Algebra I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 120",
+     "title": "Analysis1: Functions of a Single Variable",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 136",
+     "title": "Ordinary Differential Equations",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PH 129",
+     "title": "Atmospheric Thermodynamics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PH 133",
+     "title": "Vibrations and Waves",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 202",
+     "title": "Climatology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 201",
+     "title": "Synoptic Meteorology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 205",
+     "title": "Dynamic Meteorology I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 206",
+     "title": "Computational Methods for Meteorology II",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 200",
+     "title": "Analysis 2: Functions of Several Variables",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 225",
+     "title": "Partial Differential Equations",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 234",
+     "title": "Probability and Statistics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 204",
+     "title": "Physical Meteorology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 215",
+     "title": "Practical Training I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 207",
+     "title": "Dynamic Meteorology II",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 208",
+     "title": "Hydrometeorology",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 301",
+     "title": "Weather Analysis and Forecasting",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 311",
+     "title": "Aviation Meteorology",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 274",
+     "title": "Numerical Analysis I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 209",
+     "title": "Climate Services and Climate Impact Modelling",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MR 216",
+     "title": "Atmospheric Chemistry",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MR 302",
+     "title": "Principles and Applications of Remote Sensing",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 303",
+     "title": "Tropical Meteorology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 300",
+     "title": "Scientific Research Methodology in Meteorology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 305",
+     "title": "Boundary-Layer and Micrometeorology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 306",
+     "title": "Numerical Weather Prediction",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 309",
+     "title": "Mesoscale Meteorology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MR 304",
+     "title": "Maritime Meteorology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MR 316",
+     "title": "Introduction to Geographic Information Systems",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MR 307",
+     "title": "Short- term Weather Prediction",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 315",
+     "title": "Practical Training II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 310",
+     "title": "Climate Change",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 312",
+     "title": "Agrometeorology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 314",
+     "title": "Project in Meteorology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MR 313",
+     "title": "Air Pollution Meteorology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MR 317",
+     "title": "Climate Modeling System",
      "credits": 8,
      "yearOfStudy": 3,
      "semester": 2,
