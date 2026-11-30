@@ -410,7 +410,18 @@
      "yearOfStudy": 3,
      "semester": 2,
      "status": "Elective"
+    },
+    {
+     "code": "EC 253",
+     "title": "History of Economic Thought",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
     }
+   ],
+   "needsReview": [
+    "EC 253 is printed without title or credits in the Economics table (Year 2 Semester II); title, credits and Core taken from the same code in the Economics and Statistics table, and 12 credits agree with the printed semester total of 84"
    ]
   },
   {
