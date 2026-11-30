@@ -1,6 +1,6 @@
 {
  "id": "udsm-2026-2027-udbs",
- "label": "UDSM Prospectus 2026/2027 - UDBS (3 programmes)",
+ "label": "UDSM Prospectus 2026/2027 - UDBS (5 programmes)",
  "intake": "2026/2027",
  "universityId": "udsm",
  "academicUnitId": "udbs",
@@ -1020,6 +1020,636 @@
    ],
    "needsReview": [
     "IM 354 Port and Terminal Operations Management is printed as Core and as Elective in Year 3 Semester II; left out until confirmed"
+   ]
+  },
+  {
+   "programmeId": "bcom-marketing",
+   "name": "Bachelor of Commerce in Marketing",
+   "departmentId": "dept-marketing",
+   "courses": [
+    {
+     "code": "FN 100",
+     "title": "Principles of Microeconomics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IM 100",
+     "title": "Information and Communication Technology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 100",
+     "title": "Introduction to Business",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AC 100",
+     "title": "Principles of Accounting I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IM 102",
+     "title": "Business Mathematics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "GM 100",
+     "title": "Principles and Practice of Management",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 101",
+     "title": "Principles of Macroeconomics Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "AC 101",
+     "title": "Principles of Accounting II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 101",
+     "title": "Principles of Marketing",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspective II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 103",
+     "title": "Business Communication",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 222",
+     "title": "Sales Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IM 200",
+     "title": "Quantitative Methods for Business Decisions",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 227",
+     "title": "Digital Marketing I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 213",
+     "title": "Consumer Behaviour",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 221",
+     "title": "Marketing Communication Electives (1 Course)",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 225",
+     "title": "Industrial Marketing",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "AC 200",
+     "title": "Managerial Accounting",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "MK 202",
+     "title": "Retailing Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 228",
+     "title": "Digital Marketing II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "GM 200",
+     "title": "Business Law and Ethics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 226",
+     "title": "Pricing Decisions",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 201",
+     "title": "International Marketing Electives (1 course)",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 229",
+     "title": "Marketing and Data Analytics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MK 223",
+     "title": "Distribution and Logistics Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MK 333",
+     "title": "Internship",
+     "credits": 36,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "GM 300",
+     "title": "Strategic Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 250",
+     "title": "Financial Literacy",
+     "credits": 0,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 325",
+     "title": "Publicity and Public Relations",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 329",
+     "title": "Social Marketing",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 300",
+     "title": "Strategic Marketing",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 326",
+     "title": "Marketing of Services",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 324",
+     "title": "Management Consulting",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 330",
+     "title": "Relationship Marketing",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 301",
+     "title": "Entrepreneurship Development Electives (1 course)",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 331",
+     "title": "Brand Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MK 332",
+     "title": "Advertising and Sales Promotion",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MK 336",
+     "title": "Business Planning",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bcom-tourism",
+   "name": "Bachelor of Commerce in Tourism Management",
+   "departmentId": "dept-marketing",
+   "courses": [
+    {
+     "code": "FN 100",
+     "title": "Principles of Micro Economics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IM 100",
+     "title": "Information and Communication Technology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 100",
+     "title": "Introduction to Business",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AC 100",
+     "title": "Principles of Accounting I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 100",
+     "title": "Tourism Management",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 101",
+     "title": "Hospitality Management",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 101",
+     "title": "Principles of Macroeconomics Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "AC 101",
+     "title": "Principles of Accounting II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 101",
+     "title": "Principles of Marketing",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspective II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MK 103",
+     "title": "Business Communication",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "HR 201",
+     "title": "Human Resource Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "GM 200",
+     "title": "Business Law and Ethics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IM 200",
+     "title": "Quantitative Methods for Business Decisions",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 216",
+     "title": "Leisure and Recreation Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 212",
+     "title": "Consumer Behaviour in Tourism",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 218",
+     "title": "Tourism Service Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 213",
+     "title": "Nature-Based Tourism",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 214",
+     "title": "Tour Guiding and Interpretation",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 215",
+     "title": "Tourism Marketing",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 205",
+     "title": "Travel Agency and Tour Operations Electives (2 courses)",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 219",
+     "title": "Cultural and Heritage Tourism Business Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "TH 217",
+     "title": "International Tourism Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MK 201",
+     "title": "International Marketing",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "TH 333",
+     "title": "Internship",
+     "credits": 24,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "GM 300",
+     "title": "Strategic Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 316",
+     "title": "e-Tourism",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 318",
+     "title": "Tourism Corporate Social Responsibility and Governance",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 304",
+     "title": "Sustainable Tourism Development",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 250",
+     "title": "Financial Literacy",
+     "credits": 0,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TH 303",
+     "title": "Tourism and Hospitality Marketing Research",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 310",
+     "title": "Tourism Transportation Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 312",
+     "title": "Tourism Policy and Planning",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 315",
+     "title": "Management of Tourism Operations Elective (2 electives)",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TH 302",
+     "title": "Events Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "TH 301",
+     "title": "Contemporary Tourism Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "TH 314",
+     "title": "Destination Branding",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
    ]
   }
  ]
