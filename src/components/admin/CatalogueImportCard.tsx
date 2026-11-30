@@ -19,7 +19,7 @@ const BUNDLES: Array<{ id: string; label: string; load: () => Promise<Prospectus
   },
   {
     id: 'udsm-2026-2027-conas',
-    label: 'UDSM Prospectus 2026/2027 - CoNAS (3 programmes)',
+    label: 'UDSM Prospectus 2026/2027 - CoNAS (6 programmes)',
     load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-conas.json')).default as ProspectusBundle,
   },
   {
