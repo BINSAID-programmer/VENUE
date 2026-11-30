@@ -42,6 +42,11 @@ const BUNDLES: Array<{ id: string; label: string; load: () => Promise<Prospectus
     label: 'UDSM Prospectus 2026/2027 - CoAF (1 programme)',
     load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coaf.json')).default as ProspectusBundle,
   },
+  {
+    id: 'udsm-2026-2027-soed',
+    label: 'UDSM Prospectus 2026/2027 - SoED (2 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-soed.json')).default as ProspectusBundle,
+  },
 ];
 
 export const CatalogueImportCard: React.FC = () => {
