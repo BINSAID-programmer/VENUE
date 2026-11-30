@@ -1,0 +1,1263 @@
+{
+ "id": "udsm-2026-2027-coict",
+ "label": "UDSM Prospectus 2026/2027 - CoICT (3 programmes)",
+ "intake": "2026/2027",
+ "universityId": "udsm",
+ "academicUnitId": "coict",
+ "source": "UDSM Undergraduate Prospectus 2026/2027",
+ "programmes": [
+  {
+   "programmeId": "bsc-cs",
+   "name": "Bachelor of Science in Computer Science",
+   "departmentId": "dept-cse",
+   "courses": [
+    {
+     "code": "CL 111",
+     "title": "Communication Skills for Engineers",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 112",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 100",
+     "title": "Foundations of Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 151",
+     "title": "Computer Organization and Architecture I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 174",
+     "title": "Programming in C",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 162",
+     "title": "Introduction to Information Systems",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 158",
+     "title": "Computer Hardware and System Maintenance",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 173",
+     "title": "Business Computer Communication",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 143",
+     "title": "Discrete Structures",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 171",
+     "title": "Introduction to Computer Networks",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 175",
+     "title": "Programming in Java",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 181",
+     "title": "Web Programming",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 113",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 243",
+     "title": "Computer Network Design and Administration",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 243",
+     "title": "Practical Training I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 238",
+     "title": "Mobile Application Development",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 274",
+     "title": "Object Oriented Analysis and Design",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 237",
+     "title": "Data Abstraction and Algorithms",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 264",
+     "title": "Principles of Database Systems",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 246",
+     "title": "Principles of Computer Graphics",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 247",
+     "title": "Game Theory and Applications",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 248",
+     "title": "Multimedia Systems",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CS 252",
+     "title": "Computer Organization and Architecture II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 249",
+     "title": "Mathematical Logic and Formal Semantics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 236",
+     "title": "Structured Systems Analysis and Design",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 234",
+     "title": "Object Oriented Programming in Java",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 239",
+     "title": "Algorithms and Complexity",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 283",
+     "title": "Web Services and Technologies",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 265",
+     "title": "Introduction to GIS",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "MT 278",
+     "title": "Linear Programming",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 344",
+     "title": "Human Computer Interaction",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 343",
+     "title": "Practical Training II",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 367",
+     "title": "Management of Information Systems",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 371",
+     "title": "Systems Administration in Linux",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 334",
+     "title": "Principles of Operating Systems",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 335",
+     "title": "Software Engineering",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 336",
+     "title": "Trends and Social-Cultural Implications of Information Technology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IE 445",
+     "title": "Entrepreneurship for Engineers",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 335",
+     "title": "Final Year Project",
+     "credits": 16,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 336",
+     "title": "Principles of Systems Security",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 337",
+     "title": "Mobile Computing",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 365",
+     "title": "Artificial Intelligence",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 345",
+     "title": "Open Source, Innovation and Emerging Technologies",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 368",
+     "title": "Data Mining and Warehousing",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 369",
+     "title": "IT Audit and Controls",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-ceit",
+   "name": "Bachelor of Science in Computer Engineering and Information Technology",
+   "departmentId": "dept-cse",
+   "courses": [
+    {
+     "code": "CL 111",
+     "title": "Communication Skills for Engineers",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ES 173",
+     "title": "Introduction to Electrical Circuits",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 112",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ME 101",
+     "title": "Engineering Drawing",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MT 161",
+     "title": "Matrices and Basic Calculus for Non-Majors",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ES 171",
+     "title": "Computer Aided Drafting and Design",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ES 110",
+     "title": "Analogue Electronics I",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 174",
+     "title": "Programming in C",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 158",
+     "title": "Computer Hardware and System Maintenance",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 171",
+     "title": "One Variable Calculus & Diff. Eq. for Non-Majors",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 171",
+     "title": "Introduction to Computer Networks",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ES 120",
+     "title": "Digital Electronics I",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 175",
+     "title": "Programming in Java",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TE 172",
+     "title": "Workshop Training",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 173",
+     "title": "Business Computer Communication",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 113",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "MT 261",
+     "title": "Several Variable Calculus for Non-Majors",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ES 211",
+     "title": "Analogue Electronics II",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 151",
+     "title": "Computer Organization and Architecture I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 211",
+     "title": "Measurements & Instrumentation Engineering I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 274",
+     "title": "Object Oriented Analysis and Design",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 243",
+     "title": "Computer Network Design and Administration",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ES 221",
+     "title": "Digital Electronics II",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 236",
+     "title": "Structured Systems Analysis and Design",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 252",
+     "title": "Computer Organization and Architecture II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 234",
+     "title": "Object Oriented Programming in Java",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 212",
+     "title": "Measurements and Instrumentation Engineering II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "TE 231",
+     "title": "Fundamentals of Signals and Systems",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 350",
+     "title": "Micro Computer Systems I",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 334",
+     "title": "Principles of Operating Systems",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 335",
+     "title": "Software Engineering",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 264",
+     "title": "Principles of Database Systems",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 336",
+     "title": "Principles of Systems Security",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 323",
+     "title": "Control Systems Engineering",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 348",
+     "title": "Network Switching and Routing",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 354",
+     "title": "Microcomputer Systems II",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 356",
+     "title": "Embedded Systems",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 365",
+     "title": "Artificial Intelligence",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 336",
+     "title": "Trends and Social-cultural implications of Information Technology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "TE 332",
+     "title": "Principles of Digital Telecommunications",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "TE 380",
+     "title": "Digital Signal Processing (DSP)",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 238",
+     "title": "Mobile Applications Development",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "TE 339",
+     "title": "Telecommunication Switching and Transmission",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 246",
+     "title": "Principles of Computer Graphics",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "SC 430",
+     "title": "General Engineering Procedures and Ethics",
+     "credits": 12,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IE 445",
+     "title": "Entrepreneurship for Engineers",
+     "credits": 12,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 421",
+     "title": "Modern Control Systems Engineering",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 441",
+     "title": "Wide Area Networking",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 371",
+     "title": "Systems Administration in Linux",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 433",
+     "title": "Software Quality Assurance and Testing",
+     "credits": 12,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 454",
+     "title": "Computer Organization and Architecture III",
+     "credits": 12,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "TE 415",
+     "title": "Optical Communication",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 498",
+     "title": "Final Year Project I",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 499",
+     "title": "Final Year Project II",
+     "credits": 16,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IE 443",
+     "title": "Industrial Safety and Maintenance",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IG 441",
+     "title": "Human Resources Management",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "TE 414",
+     "title": "Mobile Communication",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 337",
+     "title": "Mobile Computing",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 345",
+     "title": "Open Source and Open Innovation",
+     "credits": 8,
+     "yearOfStudy": 4,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "bsc-bit",
+   "name": "Bachelor of Science in Business Information Technology",
+   "departmentId": "dept-cse",
+   "courses": [
+    {
+     "code": "CS 174",
+     "title": "Programming in C",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 112",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 113",
+     "title": "Basic Statistics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AC 100",
+     "title": "Principles of Accounting I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "FN 100",
+     "title": "Principles of Microeconomic Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 100",
+     "title": "Introduction to Business",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 173",
+     "title": "Business Computer Communication",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "ST 114",
+     "title": "Probability Theory I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 171",
+     "title": "Introduction to Computer Networks",
+     "credits": 8,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 181",
+     "title": "Web Programming",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 101",
+     "title": "Principles of Macroeconomic Analysis",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "GM 100",
+     "title": "Principles and Practice of Management",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 113",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 237",
+     "title": "Data Abstraction and Algorithms",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 264",
+     "title": "Principles of Database Systems",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 274",
+     "title": "Object-oriented Analysis and Design",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 243",
+     "title": "Practical Training I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "ST 119",
+     "title": "Operations Research I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 234",
+     "title": "Object-Oriented Programming in Java",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 238",
+     "title": "Mobile Application Development",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 284",
+     "title": "Business Process Management",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 285",
+     "title": "Programming in R",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "GM 200",
+     "title": "Business Law and Ethics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 247",
+     "title": "Game Theory and Applications",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CS 243",
+     "title": "Computer Network Design and Administration",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "FN 200",
+     "title": "Principles of Finance",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 218",
+     "title": "Applied Statistics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 236",
+     "title": "Structured Systems Analysis and Design",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 265",
+     "title": "Introduction to GIS",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 283",
+     "title": "Web Services and Technologies",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "FN 202",
+     "title": "Financial Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 212",
+     "title": "Statistical Inference I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "CS 334",
+     "title": "Principles of Operating Systems",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CS 335",
+     "title": "Software Engineering",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "IS 369",
+     "title": "IT Audit and Controls",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "MK 301",
+     "title": "Entrepreneurship",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 384",
+     "title": "Software Project Management",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 385",
+     "title": "Business Intelligence",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 386",
+     "title": "Enterprise Systems",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 336",
+     "title": "Principles of Systems Security",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "IS 335",
+     "title": "Final Year Project",
+     "credits": 16,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "CS 336",
+     "title": "Trends and Socio-cultural implications of Information Technology",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 371",
+     "title": "Systems Administration in Linux",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "FN 302",
+     "title": "Securities Analysis and Portfolio Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "GM 300",
+     "title": "Strategic Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 316",
+     "title": "Statistical Quality Control",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 387",
+     "title": "Environmental Management Information Systems",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "ST 318",
+     "title": "Sampling Theory and Methodology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 337",
+     "title": "Mobile Computing",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "IS 365",
+     "title": "Artificial Intelligence",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  }
+ ]
+}
