@@ -1,6 +1,6 @@
 {
  "id": "udsm-2026-2027-coss",
- "label": "UDSM Prospectus 2026/2027 - CoSS (3 programmes)",
+ "label": "UDSM Prospectus 2026/2027 - CoSS (4 programmes)",
  "intake": "2026/2027",
  "universityId": "udsm",
  "academicUnitId": "coss",
@@ -1065,6 +1065,336 @@
      "semester": 2,
      "status": "Elective"
     }
+   ]
+  },
+  {
+   "programmeId": "bsw",
+   "name": "Bachelor of Social Work",
+   "departmentId": "dept-sociology",
+   "courses": [
+    {
+     "code": "AS 102",
+     "title": "Introduction to Social Science Research I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 101",
+     "title": "Introduction to Social Work",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 102",
+     "title": "Field Practice Methods",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "SO 116",
+     "title": "Introduction to Sociology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Arts and Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AS 103",
+     "title": "Social Science Research Methods II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 111",
+     "title": "Social Welfare Policies and Services",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 112",
+     "title": "Generalist Social Work",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 113",
+     "title": "Social Work with Individuals and Families",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 114",
+     "title": "Psychology for Social Workers",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 201",
+     "title": "Social Work with Groups and Organizations",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 202",
+     "title": "Social Work with Communities",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 203",
+     "title": "Social Work and the Law",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 204",
+     "title": "Integrated Field Practice Methods",
+     "credits": 6,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 206",
+     "title": "Guidance and Counselling",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 207",
+     "title": "Internship Practicum I",
+     "credits": 6,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 216",
+     "title": "Social Policy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 205",
+     "title": "Social Work Research Methods",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 211",
+     "title": "Ethics in Social Work Practice",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 212",
+     "title": "Social Security and Protection Systems",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 213",
+     "title": "Social Planning and Administration",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 214",
+     "title": "Social Work with People with Special Needs",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 215",
+     "title": "Social Policy Analysis",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PTC 299",
+     "title": "Practical Training for Social Science",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "FN 250",
+     "title": "Financial Literacy",
+     "credits": 0,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 301",
+     "title": "Social Work and Social Development",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 303",
+     "title": "Social Work Practice in Emergency Situations",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 304",
+     "title": "Child and Family Welfare",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 305",
+     "title": "Human Behaviour and Social Environment",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 306",
+     "title": "Individual and Social Pathology",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "WK 302",
+     "title": "Internship Practicum II",
+     "credits": 6,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 307",
+     "title": "Management of Social Welfare Organizations",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 309",
+     "title": "Social Work and Community Health",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 310",
+     "title": "Legal Instruments for Social Work Practice",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 399",
+     "title": "Social Work Research Project",
+     "credits": 6,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "UR 308",
+     "title": "Project Monitoring and Evaluation",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "WK 308",
+     "title": "Social Entrepreneurship",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "WK 311",
+     "title": "Design and Analysis of Social Protection Programs",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ],
+   "needsReview": [
+    "AC 102 Fundamentals of Accounting for Non-Business Majors is printed in BOTH Year 3 Semester I and Semester II of the prospectus; left out until confirmed"
    ]
   }
  ]
