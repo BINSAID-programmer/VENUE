@@ -1,0 +1,305 @@
+{
+ "id": "udsm-2026-2027-coaf",
+ "label": "UDSM Prospectus 2026/2027 - CoAF (1 programme)",
+ "intake": "2026/2027",
+ "universityId": "udsm",
+ "academicUnitId": "coaf",
+ "source": "UDSM Undergraduate Prospectus 2026/2027",
+ "programmes": [
+  {
+   "programmeId": "bsc-aneb",
+   "name": "Bachelor of Science in Agricultural and Natural Resources Economics and Business",
+   "departmentId": "dept-coaf-aeb",
+   "courses": [
+    {
+     "code": "EC 116",
+     "title": "Introductory Microeconomics I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 117",
+     "title": "Introductory Macro-Economics I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AC 100",
+     "title": "Principles of Accounting I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AG 100",
+     "title": "General Agriculture",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 101",
+     "title": "Natural Resources Economics I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 126",
+     "title": "Introductory Microeconomics II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 127",
+     "title": "Introductory Macro-Economics II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "AC 101",
+     "title": "Principles of Accounting II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 103",
+     "title": "Entrepreneurship and Innovation I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 105",
+     "title": "Agricultural Economics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 216",
+     "title": "Intermediate Microeconomics I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 217",
+     "title": "Intermediate Macroeconomics I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 201",
+     "title": "Agricultural Marketing I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 205",
+     "title": "Economics of Farm Management",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 219",
+     "title": "Econometrics I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 206",
+     "title": "Business Analytics and ICT I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 220",
+     "title": "Development Economics",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "EC 229",
+     "title": "Econometrics II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 207",
+     "title": "Agricultural Marketing II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 208",
+     "title": "Business Analytics and ICT II",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 209",
+     "title": "Natural Resources Economics II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 210",
+     "title": "Research Methods I",
+     "credits": 8,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 302",
+     "title": "Applied Econometrics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 311",
+     "title": "Economics of Business Management",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 306",
+     "title": "Project Appraisal and Techniques",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 301",
+     "title": "Natural Resource Accounting",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EB 307",
+     "title": "Geospatial Analysis for Economics and Business",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "EC 372",
+     "title": "Public Sector Economics",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "EB 312",
+     "title": "Entrepreneurship and Innovation II",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 313",
+     "title": "Economic Policy Analysis and Design",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 314",
+     "title": "International Standards and Trade",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 315",
+     "title": "Research Methods II",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EB 309",
+     "title": "Environmental Economics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "EC 367",
+     "title": "Industrial Economics",
+     "credits": 8,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  }
+ ]
+}
