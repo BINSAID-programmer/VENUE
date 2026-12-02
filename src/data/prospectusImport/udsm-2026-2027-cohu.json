@@ -1,0 +1,648 @@
+{
+ "id": "udsm-2026-2027-cohu",
+ "label": "UDSM Prospectus 2026/2027 - CoHU (2 programmes)",
+ "intake": "2026/2027",
+ "universityId": "udsm",
+ "academicUnitId": "cohu",
+ "source": "UDSM Undergraduate Prospectus 2026/2027",
+ "programmes": [
+  {
+   "programmeId": "ba-literature",
+   "name": "Bachelor of Arts in Literature",
+   "departmentId": "dept-literature",
+   "courses": [
+    {
+     "code": "LT 110",
+     "title": "Introduction to Literary Theories",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 111",
+     "title": "African Literature",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 112",
+     "title": "Introduction to Literary Devices",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspective I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "AS 102",
+     "title": "Introduction to Social Science Research I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 118",
+     "title": "Popular Literature",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "LT 120",
+     "title": "Introduction to Argumentative Writing",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "LT 113",
+     "title": "Tanzanian Literature in English",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 117",
+     "title": "Introduction to Poetry",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 119",
+     "title": "Literature and The Art of Writing",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "AS 103",
+     "title": "Introduction to Social Science Research Method II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 210",
+     "title": "Poetry",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 212",
+     "title": "Drama",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 213",
+     "title": "Modern Literary Theories",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 220",
+     "title": "African Drama",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 221",
+     "title": "Literature and the Negritude Movement",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 225",
+     "title": "Studies in American Literature",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 217",
+     "title": "Introduction to Computers",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 220",
+     "title": "Pan-Africanism: Thought and Practice I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "LT 211",
+     "title": "Theories of African Oral Literature",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 214",
+     "title": "Development of the Novel",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 215",
+     "title": "Creative Writing",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 224",
+     "title": "Feminism and Literature",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 217",
+     "title": "Editing Literary Texts",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "LT 218",
+     "title": "Caribbean Literature",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 221",
+     "title": "Pan-Africanism: Thought and Practice II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 299",
+     "title": "Practical Training (done during the long vacation)",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 310",
+     "title": "African Women Writers",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 311",
+     "title": "Theory and Practice of Publishing",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 312",
+     "title": "Language and Literature",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 322",
+     "title": "Folklore, Culture and Literature",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 317",
+     "title": "Study of a Major Author",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "LT 324",
+     "title": "Cross-cultural Studies",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "LT 313",
+     "title": "Professional Communication",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 314",
+     "title": "South African Literature",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 315",
+     "title": "African American Literature",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 320",
+     "title": "African Poetry",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 316",
+     "title": "The African Novel",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "LT 326",
+     "title": "Methodology and Practice in Oral Literature Research (by Invitation)",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  },
+  {
+   "programmeId": "ba-philosophy",
+   "name": "Bachelor of Arts in Philosophy and Ethics",
+   "departmentId": "dept-philosophy",
+   "courses": [
+    {
+     "code": "PL 101",
+     "title": "Introduction to Philosophy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 111",
+     "title": "Introduction to Critical Thinking and Argumentation",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "CL 106",
+     "title": "Communication Skills for Humanities and Social Sciences",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "DS 114",
+     "title": "Development Perspectives I",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 127",
+     "title": "Academic Reading and Writing in Philosophy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 112",
+     "title": "Formal Logic",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 122",
+     "title": "Metaphysics",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 104",
+     "title": "Epistemology",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "DS 115",
+     "title": "Development Perspectives II",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 118",
+     "title": "Introduction to Nyerere’s Philosophy",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 144",
+     "title": "Religion in Africa",
+     "credits": 12,
+     "yearOfStudy": 1,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 211",
+     "title": "Methods of Philosophy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 221",
+     "title": "Theories of Ethics and Moral Philosophy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 231",
+     "title": "History of Ancient and Medieval Philosophy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 241",
+     "title": "Aesthetics and Culture",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 251",
+     "title": "Intermediate Logic",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "SO 116",
+     "title": "Introduction to Sociology",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 200",
+     "title": "Pan-Africanism, Thought and Practice I",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 212",
+     "title": "Contemporary Political Philosophy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 222",
+     "title": "History of Modern and Contemporary Philosophy",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 232",
+     "title": "Climate Change and Environmental Ethics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 242",
+     "title": "Applied Ethics",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "AS 221",
+     "title": "Pan-Africanism: Thought and Practice II",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "DS 212",
+     "title": "Globalization and Development",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "FP 100",
+     "title": "Art and Society",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 311",
+     "title": "Professional and Civic Ethics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 321",
+     "title": "Philosophy of Law and Human Rights",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 331",
+     "title": "African Philosophy",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Core"
+    },
+    {
+     "code": "PL 341",
+     "title": "Philosophy of Religion",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 351",
+     "title": "Business Ethics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "LT 312",
+     "title": "Language and Literature",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 1,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 312",
+     "title": "Philosophy of Science",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 322",
+     "title": "Development Ethics and Global Justice",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 332",
+     "title": "Philosophy of Mind and Cognitive Science",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Core"
+    },
+    {
+     "code": "PL 342",
+     "title": "Philosophy of Language",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 352",
+     "title": "Ethics of Leadership and Management",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    },
+    {
+     "code": "PL 362",
+     "title": "Bioethics",
+     "credits": 12,
+     "yearOfStudy": 3,
+     "semester": 2,
+     "status": "Elective"
+    }
+   ]
+  }
+ ]
+}
