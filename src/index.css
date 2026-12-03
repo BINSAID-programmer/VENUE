@@ -1387,3 +1387,63 @@ pre[data-lpre] {
 pre[data-lpre='g'] {
   border-right: 1px solid #26304f !important;
 }
+
+/* ------------------------------------------------------------------
+   Motion: screen entrance, staggered cards, press feedback.
+   Only runs when the device allows motion (prefers-reduced-motion).
+   Elements that already carry an animate-* class are left alone.
+------------------------------------------------------------------- */
+@keyframes venue-screen-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes venue-rise-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes venue-pop-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The new screen fades in when it mounts. */
+  .venue-screen-host > *:not([class*="animate-"]) {
+    animation: venue-screen-in 0.22s ease-out backwards;
+  }
+
+  /* The first blocks of every screen rise in one after another. */
+  .venue-screen-host > * > *:not([class*="animate-"]):not(.fixed):not(.absolute) {
+    animation: venue-rise-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .venue-screen-host > * > *:nth-child(1) { animation-delay: 0ms; }
+  .venue-screen-host > * > *:nth-child(2) { animation-delay: 50ms; }
+  .venue-screen-host > * > *:nth-child(3) { animation-delay: 100ms; }
+  .venue-screen-host > * > *:nth-child(4) { animation-delay: 150ms; }
+  .venue-screen-host > * > *:nth-child(5) { animation-delay: 200ms; }
+  .venue-screen-host > * > *:nth-child(6) { animation-delay: 250ms; }
+  .venue-screen-host > * > *:nth-child(7) { animation-delay: 300ms; }
+  .venue-screen-host > * > *:nth-child(n + 8) { animation-delay: 340ms; }
+
+  /* Opt-in helpers for lists and modals. */
+  .venue-pop { animation: venue-pop-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  .venue-stagger > *:not([class*="animate-"]) {
+    animation: venue-rise-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .venue-stagger > *:nth-child(1) { animation-delay: 0ms; }
+  .venue-stagger > *:nth-child(2) { animation-delay: 40ms; }
+  .venue-stagger > *:nth-child(3) { animation-delay: 80ms; }
+  .venue-stagger > *:nth-child(4) { animation-delay: 120ms; }
+  .venue-stagger > *:nth-child(5) { animation-delay: 160ms; }
+  .venue-stagger > *:nth-child(6) { animation-delay: 200ms; }
+  .venue-stagger > *:nth-child(n + 7) { animation-delay: 240ms; }
+
+  /* Buttons and links give a small press response. Uses the separate
+     scale property so it never clashes with translate or rotate. */
+  button, [role="button"], a[href] {
+    transition: scale 0.12s ease;
+  }
+  button:not(:disabled):active, [role="button"]:active, a[href]:active {
+    scale: 0.96;
+  }
+}
