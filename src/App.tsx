@@ -964,7 +964,7 @@ export const App: React.FC = () => {
       )}
 
       {/* Screen Router View */}
-      <main className="flex-1 w-full min-h-0 relative">
+      <main className="flex-1 w-full min-h-0 relative venue-screen-host">
         {/* Step 1: Splash Screen */}
         {currentScreen === 'splash' && (
           <SplashScreen onContinue={() => handleNavigate('welcome')} />
