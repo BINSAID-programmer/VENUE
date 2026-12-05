@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { CountUp } from '../ui/CountUp';
 import PremiumBanner from '../premium/PremiumBanner';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { DailyChallenge } from '../daily/DailyChallenge';
@@ -523,7 +524,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   displayStreakDays > 0 ? 'fill-amber-400 animate-bounce' : 'text-slate-500'
                 }`}
               />
-              <span className="font-extrabold text-sm text-white">{displayStreakDays}</span>
+              <span className="font-extrabold text-sm text-white"><CountUp value={displayStreakDays} /></span>
             </div>
             <span className="text-[9px] uppercase tracking-wider text-slate-400 font-medium mt-0.5">
               {displayStreakDays === 1 ? 'Day Streak' : 'Days Streak'}
@@ -926,7 +927,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                               ? `${topicsStudied} ${topicsStudied === 1 ? 'Topic' : 'Topics'} Studied`
                               : 'Study Progress'}
                           </span>
-                          <span className="font-semibold text-slate-200">{realProgressPercent}%</span>
+                          <span className="font-semibold text-slate-200"><CountUp value={realProgressPercent} />%</span>
                         </div>
                         <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
                           <div

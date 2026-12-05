@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { CountUp } from '../ui/CountUp';
 import { CheckCircle2, ChevronRight, ChevronLeft, GraduationCap, Menu, X, Lightbulb, Flame, Star, Search, Bookmark, Bot, Award } from 'lucide-react';
 import { wrapHtml, wrapJs } from '../learn/wrap';
 import { Ide } from '../learn/Ide';
@@ -146,7 +147,7 @@ export const LearnScreen: React.FC = () => {
             <Flame className="w-3.5 h-3.5" /> {liveStreak} day{liveStreak === 1 ? '' : 's'}
           </span>
           <span className="flex items-center gap-1 text-yellow-300 font-bold">
-            <Star className="w-3.5 h-3.5" /> {stats.xp} XP
+            <Star className="w-3.5 h-3.5" /> <CountUp value={stats.xp} /> XP
           </span>
           <div className="flex-1 flex items-center gap-2">
             <span className="text-slate-400 font-bold">Lv {lv.level}</span>
