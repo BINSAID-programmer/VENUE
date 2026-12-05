@@ -624,6 +624,81 @@ function slimChatParams(params: any, intent: { wantsDiagram?: boolean; wantsFlow
   };
 }
 
+// ---------------------------------------------------------------------------
+// Hard-question mode: coding, mathematics and statistics questions get more
+// thinking, a coding-style instruction and (for calculations) a real Python run.
+// Everyday questions are unchanged so they stay fast.
+// ---------------------------------------------------------------------------
+const HARD_CODING_RE =
+  /\b(code|coding|program|programming|python|javascript|typescript|java|c\+\+|sql|html|css|react|node|algorithm|function|class|bug|debug|error|exception|implement|script|regex|api|recursion|complexity|data structure|pandas|numpy|sklearn|scikit|pytorch|tensorflow|neural network|machine learning|gradient descent|backpropagation)\b/i;
+const HARD_MATH_RE =
+  /\b(prove|proof|derive|derivation|integral|integrate|differentiate|derivative|limit|series|matrix|eigen|determinant|differential equation|probability|distribution|hypothesis|p-value|confidence interval|regression|anova|chi-square|variance|expected value|likelihood|estimator|bayes|optimi[sz]e|linear programming|simplex|standard deviation|correlation)\b/i;
+
+function classifyHardQuery(query: string): { hard: boolean; coding: boolean; compute: boolean } {
+  const q = String(query || '');
+  const coding = HARD_CODING_RE.test(q) || /```/.test(q);
+  const math = HARD_MATH_RE.test(q);
+  const longEnough = q.length >= 40 || /```/.test(q);
+  const hard = (coding || math) && longEnough;
+  // A real Python run helps when there are numbers to compute or Python/numeric code to check.
+  const compute = hard && (math || /\b(python|numpy|pandas|sklearn|scikit|calculate|compute|output|result)\b/i.test(q));
+  return { hard, coding: hard && coding, compute };
+}
+
+const CODING_MODE_INSTRUCTION =
+  '\n\nCODING / HARD-PROBLEM MODE (this question is technical):\n' +
+  '- Think the problem through carefully before answering. Check edge cases.\n' +
+  '- When code is needed, write COMPLETE, runnable code in a fenced block with the language name (for example ```python). Never leave placeholders or "..." in the code unless the student asked for pseudo-code.\n' +
+  '- After the code: explain how it works step by step in plain language, state the time/space complexity when relevant, and give one tiny test example with the exact expected output.\n' +
+  '- For debugging: name the root cause first, then show the fixed code, then say how to avoid the mistake.\n' +
+  '- For mathematics and statistics: show every step, state the final numeric answer clearly and check it by substituting back or by an independent method.\n' +
+  '- Do not invent library functions or numbers. If something is uncertain, say so plainly.';
+
+// Runs a short Python session with Gemini\'s built-in code execution so numbers are
+// computed, not guessed. Returns a short text block, or "" if it fails or is slow.
+async function computeWithCodeExecution(ai: GoogleGenAI, query: string, recentContext: string): Promise<string> {
+  try {
+    const attempt = ai.models.generateContent({
+      model: 'gemini-3.8-flash',
+      contents: [
+        {
+          role: 'user',
+          parts: [
+            {
+              text:
+                'You are a calculation checker for a university tutor. Use Python code execution to solve or verify the numerical / programming part of the student request below. ' +
+                'Then reply with: (1) FINAL RESULTS: the exact computed values with units, (2) a SHORT note on the method (max 4 lines). Do not write a long explanation.\n\n' +
+                (recentContext ? `Recent conversation:\n${recentContext}\n\n` : '') +
+                `Student request:\n${query.slice(0, 1500)}`,
+            },
+          ],
+        },
+      ],
+      config: { tools: [{ codeExecution: {} }], temperature: 0.1 },
+    } as any);
+    const r: any = await Promise.race([
+      attempt,
+      new Promise((_, reject) => setTimeout(() => reject(new Error('code execution timed out')), 14000)),
+    ]);
+    const parts: any[] = r?.candidates?.[0]?.content?.parts || [];
+    let code = '';
+    let output = '';
+    let note = '';
+    for (const p of parts) {
+      if (p?.executableCode?.code) code = String(p.executableCode.code);
+      if (p?.codeExecutionResult?.output) output = String(p.codeExecutionResult.output);
+      if (typeof p?.text === 'string') note += p.text + '\n';
+    }
+    if (!output && !note.trim()) return '';
+    return (
+      (output ? `Python output:\n${output.slice(0, 1500)}\n` : '') +
+      (code ? `Python code that was run:\n${code.slice(0, 1500)}\n` : '') +
+      (note.trim() ? `Checker notes:\n${note.trim().slice(0, 1200)}` : '')
+    );
+  } catch {
+    return '';
+  }
+}
 
 // Lazy-initialize Gemini client to prevent crashes if GEMINI_API_KEY is unset at startup
 let geminiClient: GoogleGenAI | null = null;
@@ -5458,6 +5533,29 @@ When an image is provided, transcribe the question accurately, inspect any handw
       parts: currentParts,
     });
 
+    // Hard-question mode (coding / maths / statistics): coding-style instruction,
+    // more thinking on the first model, and a real Python run for calculations.
+    const hardInfo = hasImage ? { hard: false, coding: false, compute: false } : classifyHardQuery(trimmedMsg);
+    let finalSystemInstruction = systemInstruction;
+    if (hardInfo.hard) {
+      finalSystemInstruction += CODING_MODE_INSTRUCTION;
+      if (hardInfo.compute && Date.now() - chatStartedAt < 4000) {
+        const recent = (Array.isArray(history) ? (history as any[]) : [])
+          .slice(-2)
+          .map((h) => String(h?.text || '').slice(0, 400))
+          .filter(Boolean)
+          .join('\n---\n');
+        const verified = await computeWithCodeExecution(ai, trimmedMsg, recent);
+        if (verified) {
+          finalSystemInstruction +=
+            '\n\nVERIFIED COMPUTATION (a real Python run done just now for this question). ' +
+            'Use these exact numbers and results in your answer instead of calculating by yourself. ' +
+            'If your own reasoning disagrees, trust this output and explain the method in your answer:\n' +
+            verified;
+        }
+      }
+    }
+
     // Try candidate models in order: gemini-3.8-flash, gemini-3.1-flash-lite, gemini-flash-latest
     const candidateModels = [
       'gemini-3.8-flash',
@@ -5476,7 +5574,11 @@ When an image is provided, transcribe the question accurately, inspect any handw
           model: modelName,
           contents,
           config: {
-            systemInstruction,
+            systemInstruction: finalSystemInstruction,
+            // Hard questions think harder, but only on the first (best) model so the fallbacks stay fast.
+            ...(hardInfo.hard && modelName === candidateModels[0]
+              ? { thinkingConfig: { thinkingLevel: 'MEDIUM' } }
+              : {}),
             responseMimeType: 'application/json',
             responseSchema: {
               type: Type.OBJECT,
