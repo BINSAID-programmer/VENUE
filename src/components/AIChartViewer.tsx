@@ -78,7 +78,7 @@ export const AIChartViewer: React.FC<AIChartViewerProps> = ({ chart, forceLight 
               contentStyle={{ backgroundColor: tooltipBg, borderColor: tooltipBorder, borderRadius: '0.5rem', fontSize: '12px', color: tooltipText }}
               itemStyle={{ color: tooltipText }}
             />
-            {activeSeries.length > 1 && <Legend wrapperStyle={{ fontSize: '11px', paddingTop: '8px' }} />}
+            {activeSeries.length > 1 && <Legend verticalAlign="top" wrapperStyle={{ fontSize: '11px', paddingBottom: '8px' }} />}
             {activeSeries.map((s, idx) => (
               <Bar
                 key={s.dataKey}
@@ -116,7 +116,7 @@ export const AIChartViewer: React.FC<AIChartViewerProps> = ({ chart, forceLight 
               contentStyle={{ backgroundColor: tooltipBg, borderColor: tooltipBorder, borderRadius: '0.5rem', fontSize: '12px', color: tooltipText }}
               itemStyle={{ color: tooltipText }}
             />
-            {activeSeries.length > 1 && <Legend wrapperStyle={{ fontSize: '11px', paddingTop: '8px' }} />}
+            {activeSeries.length > 1 && <Legend verticalAlign="top" wrapperStyle={{ fontSize: '11px', paddingBottom: '8px' }} />}
             {activeSeries.map((s, idx) => (
               <Area
                 key={s.dataKey}
@@ -205,7 +205,7 @@ export const AIChartViewer: React.FC<AIChartViewerProps> = ({ chart, forceLight 
               contentStyle={{ backgroundColor: tooltipBg, borderColor: tooltipBorder, borderRadius: '0.5rem', fontSize: '12px', color: tooltipText }}
               itemStyle={{ color: tooltipText }}
             />
-            {activeSeries.length > 1 && <Legend wrapperStyle={{ fontSize: '11px', paddingTop: '8px' }} />}
+            {activeSeries.length > 1 && <Legend verticalAlign="top" wrapperStyle={{ fontSize: '11px', paddingBottom: '8px' }} />}
             {activeSeries.map((s, idx) => (
               <Line
                 key={s.dataKey}
@@ -214,7 +214,7 @@ export const AIChartViewer: React.FC<AIChartViewerProps> = ({ chart, forceLight 
                 name={s.name || s.dataKey}
                 stroke={s.color || DEFAULT_COLORS[idx % DEFAULT_COLORS.length]}
                 strokeWidth={2.5}
-                dot={{ r: data.length <= 15 ? 3 : 0 }}
+                dot={{ r: data.length <= 15 && activeSeries.length <= 2 ? 3 : 0 }}
                 activeDot={{ r: 5 }}
               />
             ))}

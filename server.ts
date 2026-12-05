@@ -4038,7 +4038,7 @@ async function repairMissingVisual(
   const prompt =
     `A student asked: "${userQuery.slice(0, 400)}"\n\nRecent conversation:\n${prior || '(none)'}\n\nCurrent tutor answer (text only):\n${String(parsedData.text || '').slice(0, 1200)}\n\n` +
     'Produce the PICTURE for this request now, about the topic being discussed. ' +
-    'If it is a function, curve, distribution, data set or a comparison of curves, return `chart` with 20-40 accurately computed points (use `series` with y and y2 for two curves). ' +
+    'If it is a function, curve, distribution, data set or a comparison of curves, return `chart` with 20-40 accurately computed points (use `series` with dataKeys y, y2, y3, y4, y5, y6 for up to six curves in ONE chart; when the student names several functions, or a function and its derivative, plot EVERY one of them with its own series and never leave one out or say it "behaves similarly"). ' +
     'Otherwise return `diagramSvg`: ONE valid self-contained <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg"> for a white background (text #0f172a size 12-14, shapes #f8fafc with #2563eb or #475569 strokes, arrows, every important part labelled, nothing overlapping, at most about 15 shapes). ' +
     'Return only the picture fields.';
   for (const model of models.slice(0, 1)) {
@@ -4064,7 +4064,7 @@ async function repairMissingVisual(
                     type: Type.ARRAY,
                     items: {
                       type: Type.OBJECT,
-                      properties: { x: { type: Type.STRING }, y: { type: Type.NUMBER }, y2: { type: Type.NUMBER } },
+                      properties: { x: { type: Type.STRING }, y: { type: Type.NUMBER }, y2: { type: Type.NUMBER }, y3: { type: Type.NUMBER }, y4: { type: Type.NUMBER }, y5: { type: Type.NUMBER }, y6: { type: Type.NUMBER } },
                       required: ['x', 'y'],
                     },
                   },
@@ -5176,7 +5176,7 @@ app.post('/api/tutor/chat', async (req, res) => {
     }
     if (userIntent.wantsGraphOrChart) {
       activeFormatDirectives.push(
-        '- USER VISUAL DIRECTIVE ("Draw a graph / Plot / Chart"): You MUST populate the `chart` object in your JSON response with 15–30 accurately calculated data points (`type`, `title`, `xAxisLabel`, `yAxisLabel`, `data`, `series`) representing the function, distribution, or dataset.'
+        '- USER VISUAL DIRECTIVE ("Draw a graph / Plot / Chart"): You MUST populate the `chart` object in your JSON response with 15–30 accurately calculated data points (`type`, `title`, `xAxisLabel`, `yAxisLabel`, `data`, `series`) representing the function, distribution, or dataset. If the student names several functions or curves (for example a function AND its derivative, or sigmoid, tanh and ReLU), plot ALL of them in the same chart: one `series` per curve with dataKeys y, y2, y3, y4, y5, y6 (up to six). Never plot only some of them and never say the others "behave similarly".'
       );
     }
     if (userIntent.bareVisualAsk) {
@@ -5378,7 +5378,7 @@ The student has explicitly selected their preferred response language as: "${lan
 
 5. DIAGRAMS, GRAPHS & VISUAL REPRESENTATIONS (STAGE 10D):
 - When the student asks to plot a function, graph a distribution, or chart data ("Draw a graph", "Plot y = x^2", "Show graphically", "Use a chart"):
-  * Populate \`chart\` with 15–30 accurate numeric points (\`type\`: 'line' | 'area' | 'bar' | 'scatter' | 'pie', \`title\`, \`xAxisLabel\`, \`yAxisLabel\`, \`data\`, \`series\`).
+  * Populate \`chart\` with 15–30 accurate numeric points (\`type\`: 'line' | 'area' | 'bar' | 'scatter' | 'pie', \`title\`, \`xAxisLabel\`, \`yAxisLabel\`, \`data\`, \`series\`). Every curve the student asks for gets its own series (dataKeys y, y2, y3, y4, y5, y6; up to six) in the same chart; never leave one out.
 - When the student asks for a diagram, flowchart, geometric figure, tree diagram, or conceptual illustration ("Show this by diagram", "Draw a diagram", "Create a flowchart", "Illustrate"):
   * Populate \`diagramSvg\` with a valid, responsive \`<svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">...</svg>\` designed for a white canvas (dark text \`#0f172a\`, clean boxes/shapes \`#f8fafc\` with \`#2563eb\` or \`#475569\` strokes, clear labels and arrows).
 - If the student's whole message is just "draw", "sketch it", "chora" or similar, it refers to the topic of your previous answer: produce the \`chart\` or \`diagramSvg\` right away. NEVER answer a request to draw with only a text description, and never say you are unable to draw.
@@ -5523,7 +5523,11 @@ When an image is provided, transcribe the question accurately, inspect any handw
                         properties: {
                           x: { type: Type.STRING, description: 'x-axis value or category label.' },
                           y: { type: Type.NUMBER, description: 'Primary numeric value.' },
-                          y2: { type: Type.NUMBER, description: 'Secondary numeric value if multiple series.' },
+                          y2: { type: Type.NUMBER, description: 'Second curve, if several curves are plotted.' },
+                          y3: { type: Type.NUMBER, description: 'Third curve, if several curves are plotted.' },
+                          y4: { type: Type.NUMBER, description: 'Fourth curve, if several curves are plotted.' },
+                          y5: { type: Type.NUMBER, description: 'Fifth curve, if several curves are plotted.' },
+                          y6: { type: Type.NUMBER, description: 'Sixth curve, if several curves are plotted.' },
                         },
                         required: ['x', 'y'],
                       },
@@ -6276,6 +6280,10 @@ Begin with Section 1 of ${totalSecNum}: state the clear learning objective for t
                           x: { type: Type.STRING },
                           y: { type: Type.NUMBER },
                           y2: { type: Type.NUMBER },
+                          y3: { type: Type.NUMBER },
+                          y4: { type: Type.NUMBER },
+                          y5: { type: Type.NUMBER },
+                          y6: { type: Type.NUMBER },
                         },
                         required: ['x', 'y'],
                       },
