@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import katex from 'katex';
 import { Copy, Check } from 'lucide-react';
+import { useRunCode, runKindOf, RunButton, RunResult } from './study/RunCode';
 import {
   aiRenderTelemetry,
   recoverStructuredTextIfRawJson,
@@ -589,6 +590,8 @@ const CodeBlockSnippet: React.FC<{
   isUnclosedFallback?: boolean;
 }> = ({ language, code, isLight, isUnclosedFallback }) => {
   const [copied, setCopied] = useState(false);
+  const runKind = runKindOf(language);
+  const runState = useRunCode(runKind, code);
 
   const handleCopyCode = () => {
     navigator.clipboard.writeText(code);
@@ -615,6 +618,8 @@ const CodeBlockSnippet: React.FC<{
             </span>
           )}
         </div>
+        <div className="flex items-center gap-1.5">
+        {runKind && <RunButton state={runState} />}
         <button
           type="button"
           onClick={handleCopyCode}
@@ -633,10 +638,12 @@ const CodeBlockSnippet: React.FC<{
             </>
           )}
         </button>
+        </div>
       </div>
       <pre className="p-3.5 font-mono text-[12px] sm:text-[13px] text-emerald-300 overflow-x-auto leading-relaxed m-0 border-0! max-w-full">
         <code className="bg-transparent! text-emerald-200! p-0!">{code}</code>
       </pre>
+      {runKind && <RunResult state={runState} />}
     </div>
   );
 };
