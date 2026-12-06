@@ -1862,7 +1862,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
   }
 
   return (
-    <div className="p-4 sm:p-6 space-y-5 pb-24">
+    <div className="p-4 sm:p-6 space-y-4 pb-24">
       {/* Toast Notification */}
       {toastMessage && (
         <div className="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-slate-900 border border-sky-500/40 text-white text-xs font-medium shadow-2xl flex items-center gap-2">
@@ -1876,11 +1876,11 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
         <div>
           <div className="flex items-center gap-2 flex-wrap">
             <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
-              Academic Community
+              Community
             </h2>
-            <span className="px-2 py-0.5 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[10px] font-semibold flex items-center gap-1">
+            <span className="px-1.5 py-0.5 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[10px] font-semibold flex items-center gap-1" title="Verified Campus">
               <ShieldCheck className="w-3 h-3" />
-              Verified Campus
+              Verified
             </span>
             {lecturerRecord && (
               <span className="px-2 py-0.5 rounded-md bg-indigo-500/20 border border-indigo-500/40 text-indigo-300 text-[10px] font-bold">
@@ -1888,7 +1888,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
               </span>
             )}
           </div>
-          <p className="text-xs text-slate-400 mt-0.5">
+          <p className="text-xs text-slate-400 mt-0.5 line-clamp-1">
             {profile?.universityName || profile?.university}
             {profile?.college || profile?.academicUnitName
               ? ` • ${profile.college || profile.academicUnitName}`
@@ -1915,26 +1915,27 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
             title="Ask VENUE AI about your community discussions, lecturer announcements & course topics"
           >
             <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>Ask VENUE AI</span>
+            <span>Ask AI</span>
           </button>
 
           <button
             type="button"
+            aria-label="Safety and privacy"
             onClick={() => setPrivacyModalOpen(true)}
-            className="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer"
-            title="Privacy, Safety, Blocked & Muted Users"
+            className="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 flex items-center justify-center transition cursor-pointer"
+            title="Safety & Privacy"
           >
             <Sliders className="w-3.5 h-3.5 text-sky-400" />
-            <span className="hidden sm:inline">Safety &amp; Privacy</span>
           </button>
 
           <button
             type="button"
+            aria-label="New private group"
+            title="New private group"
             onClick={() => setCreateGroupModalOpen(true)}
-            className="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer"
+            className="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 flex items-center justify-center transition cursor-pointer"
           >
             <Lock className="w-3.5 h-3.5 text-indigo-400" />
-            <span className="hidden sm:inline">Private Group</span>
           </button>
 
           <button
@@ -1950,11 +1951,11 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
       </div>
 
       {/* Primary Navigation Tabs */}
-      <div className="flex items-center gap-1.5 p-1 rounded-2xl bg-slate-900/90 border border-slate-800 overflow-x-auto">
+      <div className="flex items-center gap-1 p-1 rounded-2xl bg-slate-900/90 border border-slate-800 overflow-x-auto" style={{ scrollbarWidth: 'none' }}>
         <button
           type="button"
           onClick={() => setActiveTab('discussions')}
-          className={`flex-1 min-w-[105px] py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+          className={`flex-1 shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
             activeTab === 'discussions'
               ? 'bg-blue-600 text-white shadow-sm'
               : 'text-slate-400 hover:text-slate-200'
@@ -1967,14 +1968,14 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
         <button
           type="button"
           onClick={() => setActiveTab('announcements')}
-          className={`flex-1 min-w-[130px] py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+          className={`flex-1 shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
             activeTab === 'announcements'
-              ? 'bg-indigo-600 text-white shadow-sm'
+              ? 'bg-blue-600 text-white shadow-sm'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
           <Megaphone className="w-3.5 h-3.5" />
-          <span>Official Channels</span>
+          <span>Official</span>
           {lecturerAnnouncements.length + officialAnnouncements.length > 0 && (
             <span className="px-1.5 py-0.2 rounded-full bg-indigo-500/30 text-indigo-200 text-[10px] font-bold">
               {lecturerAnnouncements.length + officialAnnouncements.length}
@@ -1985,40 +1986,40 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
         <button
           type="button"
           onClick={() => setActiveTab('communities')}
-          className={`flex-1 min-w-[125px] py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+          className={`flex-1 shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
             activeTab === 'communities'
               ? 'bg-blue-600 text-white shadow-sm'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
           <Users className="w-3.5 h-3.5" />
-          <span>My Communities ({authorizedCommunities.length})</span>
+          <span>Communities</span>
         </button>
 
         <button
           type="button"
           onClick={() => setActiveTab('study_groups')}
-          className={`flex-1 min-w-[115px] py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+          className={`flex-1 shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
             activeTab === 'study_groups'
               ? 'bg-blue-600 text-white shadow-sm'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
           <GraduationCap className="w-3.5 h-3.5" />
-          <span>Study Groups ({studyGroups.length})</span>
+          <span>Groups</span>
         </button>
 
         <button
           type="button"
           onClick={() => setActiveTab('chat')}
-          className={`flex-1 min-w-[105px] py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+          className={`flex-1 shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
             activeTab === 'chat'
               ? 'bg-blue-600 text-white shadow-sm'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
           <MessageCircle className="w-3.5 h-3.5" />
-          <span>Live Chat</span>
+          <span>Chat</span>
           {totalUnreadMessages > 0 && (
             <span className="px-1.5 py-0.2 rounded-full bg-rose-500 text-white text-[10px] font-bold">
               {totalUnreadMessages}
@@ -2029,21 +2030,21 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
         <button
           type="button"
           onClick={() => setActiveTab('saved')}
-          className={`py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+          className={`shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
             activeTab === 'saved'
               ? 'bg-blue-600 text-white shadow-sm'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
           <Bookmark className="w-3.5 h-3.5" />
-          <span>Saved ({Math.max(bookmarkedPostIds.size, savedItems.length)})</span>
+          <span>Saved</span>
         </button>
 
         {(isAdminOrOwner || Boolean(lecturerRecord)) && (
           <button
             type="button"
             onClick={() => setActiveTab('moderation')}
-            className={`py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
+            className={`shrink-0 whitespace-nowrap py-2 px-3 rounded-xl text-xs font-semibold transition flex items-center justify-center gap-1.5 cursor-pointer ${
               activeTab === 'moderation'
                 ? 'bg-rose-600 text-white shadow-sm'
                 : 'text-rose-400 hover:text-rose-200'
@@ -2551,7 +2552,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
           <div className="space-y-2">
             <div className="flex items-center justify-between">
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                Academic Community Hierarchy
+                Community
               </span>
               {selectedCommunityId !== 'all' && (
                 <button
@@ -2619,26 +2620,10 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                           : `${activeSpace.communityType.replace('_', ' ')} Community`}
                       </span>
                     </div>
-                    <p className="text-[11px] text-slate-400">{activeSpace.description}</p>
+                    <p className="text-[11px] text-slate-400 line-clamp-2">{activeSpace.description}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-2 flex-wrap">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setAiAssistantModalState({
-                        isOpen: true,
-                        communitySpace: activeSpace,
-                        action: 'ask',
-                        targetItem: null,
-                        initialPrompt: '',
-                      })
-                    }
-                    className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm cursor-pointer"
-                  >
-                    <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                    <span>Ask VENUE AI</span>
-                  </button>
                   <button
                     type="button"
                     onClick={() =>
@@ -2677,7 +2662,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                     className="px-3 py-1.5 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-500/30 text-sky-300 text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
                   >
                     <MessageCircle className="w-3.5 h-3.5" />
-                    <span>Open Live Chat</span>
+                    <span>Chat</span>
                   </button>
                   <button
                     type="button"
@@ -2705,7 +2690,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                     }`}
                   >
                     <MessageSquare className="w-3.5 h-3.5" />
-                    <span>Course Discussion (Open Peer &amp; Q&amp;A)</span>
+                    <span>Discussion</span>
                   </button>
                   <button
                     type="button"
@@ -2717,7 +2702,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                     }`}
                   >
                     <Megaphone className="w-3.5 h-3.5" />
-                    <span>Lecturer Announcements (Official Channel)</span>
+                    <span>Lecturer</span>
                   </button>
                 </div>
               )}
