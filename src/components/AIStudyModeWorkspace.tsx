@@ -33,6 +33,8 @@ import {
 } from '../types';
 import { MathRenderer, MathBlock } from './MathRenderer';
 import { AIChartViewer } from './AIChartViewer';
+import { StudyDocsPanel } from './study/StudyDocsPanel';
+import type { StudyDocument } from './study/extractDocText';
 import {
   SafeRenderErrorBoundary,
   aiRenderTelemetry,
@@ -187,6 +189,9 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
   const [selectedTopic, setSelectedTopic] = useState<string>(initialTopic || '');
   const [customTopicInput, setCustomTopicInput] = useState<string>(initialTopic || '');
   const [selectedMaterialId, setSelectedMaterialId] = useState<string>('');
+  // The student's own documents (notes, slides, references) and strict mode.
+  const [ownDocs, setOwnDocs] = useState<StudyDocument[]>([]);
+  const [documentsOnly, setDocumentsOnly] = useState<boolean>(false);
   const [difficulty, setDifficulty] = useState<AILearningDifficulty>(
     initialDifficulty || 'intermediate'
   );
@@ -641,6 +646,8 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
           academicContext,
           selectedMaterialId: session.materialIds?.[0] || selectedMaterialId || undefined,
           personalizedMemoryContext,
+          studentDocuments: ownDocs.map((d) => ({ name: d.name, text: d.text, truncated: d.truncated })),
+          documentsOnly: ownDocs.length > 0 && documentsOnly,
         }),
         signal: controller.signal,
       });
@@ -1151,6 +1158,13 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
             )}
           </div>
 
+          <StudyDocsPanel
+            docs={ownDocs}
+            onChange={setOwnDocs}
+            documentsOnly={documentsOnly}
+            onDocumentsOnlyChange={setDocumentsOnly}
+          />
+
           {/* Step 3: Difficulty Selection */}
           <div className="space-y-2">
             <label className="block text-xs font-bold text-slate-800 uppercase tracking-wider">
@@ -1625,7 +1639,10 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
         <div className="max-w-3xl mx-auto w-full space-y-2">
           {/* Study Mode Pedagogical Action Bar */}
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
-            {STUDY_QUICK_ACTIONS.map((qa) => (
+            {(ownDocs.length > 0
+              ? [{ id: 'quiz_from_docs', label: 'Quiz me from my documents' }, ...STUDY_QUICK_ACTIONS]
+              : STUDY_QUICK_ACTIONS
+            ).map((qa) => (
               <button
                 key={qa.id}
                 type="button"
