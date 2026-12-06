@@ -1,14 +1,13 @@
 @import "tailwindcss";
 
 /* ============================================================
-   VENUE THEMES — 8 swappable palettes (4 light + 4 dark)
+   VENUE THEMES — 11 swappable palettes (5 light + 6 dark)
    Each theme is ONE block of --venue-* tokens. To replace or edit a
    theme, change only its block here and its entry in src/data/themes.ts.
    Contrast (WCAG AA) is verified for every text/background pair.
    ============================================================ */
 
 /* 1. BLUE (light) — Clean & fresh */
-:root,
 html.theme-blue,
 [data-color-theme='blue'] {
   color-scheme: light;
@@ -265,6 +264,104 @@ html.theme-dark-gold,
   --venue-scrollbar-track: rgba(18,27,36,0.6);
   --venue-scrollbar-thumb: rgba(247,195,107,0.35);
   --venue-gradient-page: linear-gradient(165deg, #1a2229 0%, #0c1620 100%);
+}
+
+/* 9. SLATE (light) — Clean & professional */
+/* default before JS applies a theme */
+:root,
+html.theme-slate,
+[data-color-theme='slate'] {
+  color-scheme: light;
+  --venue-bg-page: #f4f6fa;
+  --venue-bg-viewport: #eceff5;
+  --venue-bg-card: #ffffff;
+  --venue-bg-card-elevated: #ffffff;
+  --venue-bg-subtle: #eef1f6;
+  --venue-border: #d5dbe6;
+  --venue-border-subtle: #e4e8f0;
+  --venue-text-primary: #0f172a;
+  --venue-text-secondary: #334155;
+  --venue-text-muted: #556075;
+  --venue-accent-primary: #4f46e5;
+  --venue-accent-hover: #4338ca;
+  --venue-accent-subtle: #e6e8fd;
+  --venue-accent-text: #4338ca;
+  --venue-nav-bg: rgba(255,255,255,0.92);
+  --venue-input-bg: #ffffff;
+  --venue-focus-ring: #4f46e533;
+  --venue-status-success: #047857;
+  --venue-status-warning: #92400e;
+  --venue-status-error: #be123c;
+  --venue-bubble-assistant: #eef1f6;
+  --venue-bubble-user: #4f46e5;
+  --venue-bubble-user-text: #ffffff;
+  --venue-scrollbar-track: #e4e8f0;
+  --venue-scrollbar-thumb: #b8c0d0;
+  --venue-gradient-page: linear-gradient(180deg, #f8f9fc 0%, #eef1f6 100%);
+}
+
+/* 10. GRAPHITE (dark) — Neutral & professional */
+html.theme-graphite,
+[data-color-theme='graphite'] {
+  color-scheme: dark;
+  --venue-bg-page: #0e1116;
+  --venue-bg-viewport: #090b0f;
+  --venue-bg-card: #161a21;
+  --venue-bg-card-elevated: #1d222b;
+  --venue-bg-subtle: #1d222b;
+  --venue-border: #2b323d;
+  --venue-border-subtle: #1f252e;
+  --venue-text-primary: #f3f5f8;
+  --venue-text-secondary: #c3cad6;
+  --venue-text-muted: #8f99aa;
+  --venue-accent-primary: #4f46e5;
+  --venue-accent-hover: #4338ca;
+  --venue-accent-subtle: rgba(129,140,248,0.16);
+  --venue-accent-text: #a5b4fc;
+  --venue-nav-bg: rgba(14,17,22,0.92);
+  --venue-input-bg: #11151b;
+  --venue-focus-ring: #818cf840;
+  --venue-status-success: #34d399;
+  --venue-status-warning: #fbbf24;
+  --venue-status-error: #fb7185;
+  --venue-bubble-assistant: #1d222b;
+  --venue-bubble-user: #4f46e5;
+  --venue-bubble-user-text: #ffffff;
+  --venue-scrollbar-track: rgba(9,11,15,0.6);
+  --venue-scrollbar-thumb: rgba(165,180,252,0.30);
+  --venue-gradient-page: linear-gradient(180deg, #121620 0%, #090b0f 100%);
+}
+
+/* 11. MIDNIGHT (dark) — True black, battery saver */
+html.theme-midnight,
+[data-color-theme='midnight'] {
+  color-scheme: dark;
+  --venue-bg-page: #000000;
+  --venue-bg-viewport: #000000;
+  --venue-bg-card: #0b0d10;
+  --venue-bg-card-elevated: #14171c;
+  --venue-bg-subtle: #14171c;
+  --venue-border: #262a31;
+  --venue-border-subtle: #181b20;
+  --venue-text-primary: #f5f7fa;
+  --venue-text-secondary: #c5ccd6;
+  --venue-text-muted: #8c95a4;
+  --venue-accent-primary: #0369a1;
+  --venue-accent-hover: #075985;
+  --venue-accent-subtle: rgba(56,189,248,0.15);
+  --venue-accent-text: #38bdf8;
+  --venue-nav-bg: rgba(0,0,0,0.94);
+  --venue-input-bg: #0b0d10;
+  --venue-focus-ring: #38bdf840;
+  --venue-status-success: #34d399;
+  --venue-status-warning: #fbbf24;
+  --venue-status-error: #fb7185;
+  --venue-bubble-assistant: #14171c;
+  --venue-bubble-user: #0369a1;
+  --venue-bubble-user-text: #ffffff;
+  --venue-scrollbar-track: rgba(0,0,0,0.6);
+  --venue-scrollbar-thumb: rgba(56,189,248,0.30);
+  --venue-gradient-page: linear-gradient(180deg, #05070a 0%, #000000 100%);
 }
 
 /* Base body and root styles supporting natural vertical scrolling on mobile */
@@ -1361,6 +1458,12 @@ html[class*='theme-green'] body::before,
 html[class*='theme-purple'] body::before,
 html[class*='theme-beige'] body::before {
   opacity: 0.16;
+}
+/* Neutral professional themes: clean surfaces, no campus photo */
+html.theme-slate body::before,
+html.theme-graphite body::before,
+html.theme-midnight body::before {
+  display: none;
 }
 @media print {
   body::before { display: none; }

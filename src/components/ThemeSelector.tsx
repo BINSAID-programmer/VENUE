@@ -154,7 +154,7 @@ export const ThemeSelector: React.FC<ThemeSelectorProps> = ({
             <Sun className="w-3.5 h-3.5" />
             <span>Light Themes</span>
           </div>
-          <span className="text-[10px] text-slate-500 font-medium">4 soft palettes</span>
+          <span className="text-[10px] text-slate-500 font-medium">{LIGHT_THEMES.length} palettes</span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           {LIGHT_THEMES.map(renderThemeCard)}
@@ -168,7 +168,7 @@ export const ThemeSelector: React.FC<ThemeSelectorProps> = ({
             <Moon className="w-3.5 h-3.5" />
             <span>Dark Themes</span>
           </div>
-          <span className="text-[10px] text-slate-500 font-medium">4 calm palettes</span>
+          <span className="text-[10px] text-slate-500 font-medium">{DARK_THEMES.length} palettes</span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           {DARK_THEMES.map(renderThemeCard)}
