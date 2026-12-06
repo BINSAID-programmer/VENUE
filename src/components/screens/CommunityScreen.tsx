@@ -2400,7 +2400,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
             <div className="space-y-2.5">
               <div className="flex items-center justify-between gap-2 flex-wrap">
                 <span className="text-xs font-bold text-slate-300 uppercase tracking-wider">
-                  Official Academic Group Chats
+                  Group chats
                 </span>
                 <button
                   type="button"
@@ -2408,7 +2408,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                   className="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
                 >
                   <Plus className="w-3.5 h-3.5" />
-                  <span>New Private Study Group</span>
+                  <span>New group</span>
                 </button>
               </div>
 
@@ -2419,7 +2419,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                     type="button"
                     disabled={startingChat}
                     onClick={() => handleOpenCommunityGroupChat(space)}
-                    className="px-3 py-2 rounded-xl bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-blue-500/40 shrink-0 flex items-center gap-2 transition cursor-pointer"
+                    className="px-3.5 py-2.5 rounded-2xl bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-blue-500/40 shrink-0 flex items-center gap-2.5 transition active:scale-[0.98] cursor-pointer"
                   >
                     {getSpaceIcon(space.communityType)}
                     <div className="text-left">
@@ -2438,7 +2438,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
             {/* Active Conversations List */}
             <div className="space-y-2.5 pt-2 border-t border-slate-800">
               <span className="text-xs font-bold text-slate-300 uppercase tracking-wider block">
-                Your Conversations ({conversations.length})
+                Conversations
               </span>
 
               {conversations.length === 0 ? (
@@ -2461,11 +2461,11 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                         key={conv.conversationId}
                         type="button"
                         onClick={() => setActiveConversation(conv)}
-                        className="w-full p-3.5 hover:bg-slate-900/90 transition flex items-center justify-between gap-3 text-left cursor-pointer"
+                        className="w-full px-3.5 py-3 hover:bg-slate-900/90 active:bg-slate-900 transition flex items-center justify-between gap-3 text-left cursor-pointer"
                       >
                         <div className="flex items-center gap-3 min-w-0">
                           <div
-                            className={`w-10 h-10 rounded-xl flex items-center justify-center font-bold text-xs shrink-0 ${
+                            className={`w-11 h-11 rounded-full flex items-center justify-center font-bold text-sm shrink-0 ${
                               info.isPrivateGroup
                                 ? 'bg-amber-500/20 text-amber-300 border border-amber-500/30'
                                 : info.isGroup
@@ -2477,7 +2477,7 @@ export const CommunityScreen: React.FC<CommunityScreenProps> = ({
                           </div>
                           <div className="min-w-0">
                             <div className="flex items-center gap-2">
-                              <span className={`text-xs text-white truncate ${unread > 0 ? 'font-extrabold' : 'font-bold'}`}>
+                              <span className={`text-sm text-white truncate ${unread > 0 ? 'font-extrabold' : 'font-bold'}`}>
                                 {info.title}
                               </span>
                               <span className="text-[10px] text-slate-500 shrink-0">
