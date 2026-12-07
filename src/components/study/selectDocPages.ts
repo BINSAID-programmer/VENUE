@@ -44,7 +44,7 @@ export function parsePageRefs(text: string, max: number): number[] {
 const words = (s: string) =>
   (s.toLowerCase().match(/[a-z0-9À-ɏ]{3,}/g) || []).filter((w) => !STOP.has(w) && !/^\d+$/.test(w));
 
-function selectPages(doc: StudyDocument, query: string, progress: number, charBudget: number, spread = false): number[] {
+function selectPages(doc: StudyDocument, query: string, progress: number, charBudget: number, spread = false, focus?: FocusRange[]): number[] {
   const n = doc.pageTexts.length;
   const len = (i: number) => doc.pageTexts[i - 1].length + 14;
   const total = doc.pageTexts.reduce((a, t) => a + t.length + 14, 0);
@@ -61,16 +61,29 @@ function selectPages(doc: StudyDocument, query: string, progress: number, charBu
     used += len(p);
   };
 
-  // 0) Whole-document tasks (flashcards, mock exam, revision sheet): sample pages evenly across the file.
-  if (spread) {
-    const want = Math.max(1, Math.floor(charBudget / 2500));
-    for (let k = 0; k < want; k++) add(Math.floor((k * n) / want) + 1);
-  }
-
   // 1) Pages the student named (always first), then their neighbours.
   const refs = parsePageRefs(query, n);
   refs.forEach(add);
   refs.forEach((p) => { add(p - 1); add(p + 1); });
+
+  // 0b) The part of the document the student chose to study: its pages come first, following the lesson's progress when the part is long.
+  const mine = (focus || []).filter((f) => f.docName === doc.name);
+  for (const f of mine) {
+    const pagesIn: number[] = [];
+    for (let p = f.startPage; p <= Math.min(n, f.endPage); p++) if (doc.pageTexts[p - 1]) pagesIn.push(p);
+    const need = pagesIn.reduce((a, p) => a + len(p), 0);
+    if (need <= charBudget) pagesIn.forEach(add);
+    else {
+      const c = Math.round(f.startPage + progress * (f.endPage - f.startPage));
+      pagesIn.sort((a, b) => Math.abs(a - c) - Math.abs(b - c)).forEach(add);
+    }
+  }
+
+  // 0) Whole-document tasks (flashcards, mock exam, revision sheet): sample pages evenly across the file.
+  if (spread && mine.length === 0) {
+    const want = Math.max(1, Math.floor(charBudget / 2500));
+    for (let k = 0; k < want; k++) add(Math.floor((k * n) / want) + 1);
+  }
 
   // 2) Pages that mention the question's words.
   const qWords = [...new Set(words(query))].slice(0, 12);
@@ -112,7 +125,8 @@ export function buildDocPayload(
   query: string,
   progress = 0,
   budget = REQUEST_CHAR_BUDGET,
-  spread = false
+  spread = false,
+  focus?: FocusRange[]
 ): DocPayload[] {
   const sizes = docs.map((d) => d.pageTexts.reduce((a, t) => a + t.length, 0) || 1);
   const sum = sizes.reduce((a, b) => a + b, 0);
@@ -134,7 +148,7 @@ export function buildDocPayload(
 
   return docs.map((d, i) => {
     const share = Math.max(20000, Math.floor((budget * sizes[i]) / sum));
-    const textPages = selectPages(d, query, progress, share, spread);
+    const textPages = selectPages(d, query, progress, share, spread, focus);
     const mine = chosen.filter((c) => c.d === i).map((c) => c.page);
     const included = [...new Set([...textPages, ...mine])].sort((a, b) => a - b);
     const set = new Set(included);
@@ -153,4 +167,26 @@ export function buildDocPayload(
     const images = mine.map((p) => ({ page: p, dataUrl: d.pageImages![p] }));
     return { name: d.name, text, truncated: d.truncated, totalPages: d.pages, includedPages: included, outline, images };
   });
+}
+
+/** A part of a document the student chose to study (pages are 1-based and inclusive). */
+export interface FocusRange {
+  docName: string;
+  startPage: number;
+  endPage: number;
+}
+
+/**
+ * One line per page (its first characters), so the whole file can be scanned cheaply
+ * to build a table of contents.
+ */
+export function buildDigest(doc: StudyDocument, maxChars = 170000): string {
+  const n = doc.pageTexts.length;
+  const per = Math.max(120, Math.min(600, Math.floor(maxChars / Math.max(1, n)) - 12));
+  return doc.pageTexts
+    .map((t, i) => {
+      const body = t.replace(/\s+/g, ' ').trim();
+      return `[${i + 1}] ${body ? body.slice(0, per) : '(scanned page, no text)'}`;
+    })
+    .join('\n');
 }

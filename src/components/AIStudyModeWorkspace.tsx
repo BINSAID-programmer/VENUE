@@ -35,7 +35,8 @@ import { MathRenderer, MathBlock } from './MathRenderer';
 import { AIChartViewer } from './AIChartViewer';
 import { StudyDocsPanel } from './study/StudyDocsPanel';
 import type { StudyDocument } from './study/extractDocText';
-import { buildDocPayload } from './study/selectDocPages';
+import { buildDocPayload, FocusRange } from './study/selectDocPages';
+import { DocOutlinePicker } from './study/DocOutlinePicker';
 import {
   SafeRenderErrorBoundary,
   aiRenderTelemetry,
@@ -193,6 +194,11 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
   // The student's own documents (notes, slides, references) and strict mode.
   const [ownDocs, setOwnDocs] = useState<StudyDocument[]>([]);
   const [documentsOnly, setDocumentsOnly] = useState<boolean>(false);
+  // Kept in a ref as well so the lesson turn that starts right after choosing a part already sees it.
+  const focusRef = useRef<FocusRange[]>([]);
+  const setFocusRanges = (f: FocusRange[]) => {
+    focusRef.current = f;
+  };
   const [difficulty, setDifficulty] = useState<AILearningDifficulty>(
     initialDifficulty || 'intermediate'
   );
@@ -657,8 +663,10 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
             }`,
             Math.max(0, ((session.progress?.currentStep || 1) - 1) / Math.max(1, session.progress?.totalSteps || 5)),
             undefined,
-            ['flashcards_from_docs', 'exam_from_docs', 'revision_sheet', 'quiz_from_docs'].includes(quickActionType || '')
+            ['flashcards_from_docs', 'exam_from_docs', 'revision_sheet', 'quiz_from_docs'].includes(quickActionType || ''),
+            focusRef.current
           ),
+          studyFocus: ownDocs.length > 0 ? focusRef.current : [],
           documentsOnly: ownDocs.length > 0 && documentsOnly,
         }),
         signal: controller.signal,
@@ -830,8 +838,8 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
   };
 
   // Start a brand-new Study Mode session
-  const handleStartStudySession = async () => {
-    const resolvedTopic = (customTopicInput.trim() || selectedTopic.trim()).slice(0, 140);
+  const handleStartStudySession = async (topicOverride?: string) => {
+    const resolvedTopic = (topicOverride || customTopicInput.trim() || selectedTopic.trim()).slice(0, 140);
     if (!resolvedTopic || isStarting) return;
 
     setIsStarting(true);
@@ -1172,9 +1180,21 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
 
           <StudyDocsPanel
             docs={ownDocs}
-            onChange={setOwnDocs}
+            onChange={(d) => {
+              setOwnDocs(d);
+              setFocusRanges([]);
+            }}
             documentsOnly={documentsOnly}
             onDocumentsOnlyChange={setDocumentsOnly}
+          />
+
+          <DocOutlinePicker
+            docs={ownDocs}
+            disabled={isStarting}
+            onStudy={(topic, focus) => {
+              setFocusRanges(focus);
+              handleStartStudySession(topic);
+            }}
           />
 
           {/* Step 3: Difficulty Selection */}
@@ -1252,7 +1272,10 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
               id="btn-start-study-mode-session"
               type="button"
               disabled={!effectiveTopicToStart || isStarting}
-              onClick={handleStartStudySession}
+              onClick={() => {
+                setFocusRanges([]);
+                handleStartStudySession();
+              }}
               className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all ${
                 effectiveTopicToStart && !isStarting
                   ? 'bg-slate-900 hover:bg-slate-800 text-white cursor-pointer shadow-xs'
