@@ -44,7 +44,7 @@ export function parsePageRefs(text: string, max: number): number[] {
 const words = (s: string) =>
   (s.toLowerCase().match(/[a-z0-9À-ɏ]{3,}/g) || []).filter((w) => !STOP.has(w) && !/^\d+$/.test(w));
 
-function selectPages(doc: StudyDocument, query: string, progress: number, charBudget: number): number[] {
+function selectPages(doc: StudyDocument, query: string, progress: number, charBudget: number, spread = false): number[] {
   const n = doc.pageTexts.length;
   const len = (i: number) => doc.pageTexts[i - 1].length + 14;
   const total = doc.pageTexts.reduce((a, t) => a + t.length + 14, 0);
@@ -60,6 +60,12 @@ function selectPages(doc: StudyDocument, query: string, progress: number, charBu
     picked.push(p);
     used += len(p);
   };
+
+  // 0) Whole-document tasks (flashcards, mock exam, revision sheet): sample pages evenly across the file.
+  if (spread) {
+    const want = Math.max(1, Math.floor(charBudget / 2500));
+    for (let k = 0; k < want; k++) add(Math.floor((k * n) / want) + 1);
+  }
 
   // 1) Pages the student named (always first), then their neighbours.
   const refs = parsePageRefs(query, n);
@@ -105,7 +111,8 @@ export function buildDocPayload(
   docs: StudyDocument[],
   query: string,
   progress = 0,
-  budget = REQUEST_CHAR_BUDGET
+  budget = REQUEST_CHAR_BUDGET,
+  spread = false
 ): DocPayload[] {
   const sizes = docs.map((d) => d.pageTexts.reduce((a, t) => a + t.length, 0) || 1);
   const sum = sizes.reduce((a, b) => a + b, 0);
@@ -127,7 +134,7 @@ export function buildDocPayload(
 
   return docs.map((d, i) => {
     const share = Math.max(20000, Math.floor((budget * sizes[i]) / sum));
-    const textPages = selectPages(d, query, progress, share);
+    const textPages = selectPages(d, query, progress, share, spread);
     const mine = chosen.filter((c) => c.d === i).map((c) => c.page);
     const included = [...new Set([...textPages, ...mine])].sort((a, b) => a - b);
     const set = new Set(included);
