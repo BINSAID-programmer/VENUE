@@ -76,7 +76,7 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
                 <p className="text-xs font-semibold text-slate-900 truncate">{d.name}</p>
                 <p className="text-[11px] text-slate-500">
                   {d.pages} {d.pages === 1 ? 'page' : 'pages'}
-                  {d.truncated ? ' - only the first part is used' : ''}
+                  {d.truncated ? ' - the end of this file was too long and is not read' : ''}
                 </p>
               </div>
               <button

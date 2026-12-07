@@ -6305,14 +6305,30 @@ Begin with Section 1 of ${totalSecNum}: state the clear learning objective for t
     let studentDocsBlock = '';
     {
       const docs = (Array.isArray(studentDocuments) ? studentDocuments : []).slice(0, 3);
-      let budget = 100000;
+      let budget = 200000;
       const parts: string[] = [];
       docs.forEach((d: any, i: number) => {
         const name = String(d?.name || `Document ${i + 1}`).replace(/[\r\n]+/g, ' ').slice(0, 120);
-        const text = String(d?.text || '').slice(0, Math.min(45000, budget));
+        const text = String(d?.text || '').slice(0, Math.min(170000, budget));
         if (text.trim().length < 20) return;
         budget -= text.length;
-        parts.push(`=== DOCUMENT ${i + 1}: "${name}"${d?.truncated ? ' (only the first part of this file was read)' : ''} ===\n${text}\n=== END OF DOCUMENT ${i + 1} ===`);
+        const totalPages = Math.max(0, Math.min(5000, parseInt(String(d?.totalPages ?? 0), 10) || 0));
+        const included: number[] = (Array.isArray(d?.includedPages) ? d.includedPages : [])
+          .map((n: any) => parseInt(String(n), 10))
+          .filter((n: number) => n > 0 && n <= 5000)
+          .slice(0, 600);
+        const outline = String(d?.outline || '').slice(0, 30000);
+        const scope =
+          totalPages > 0 && included.length < totalPages
+            ? `This file has ${totalPages} pages. The FULL text of pages ${included.join(', ')} is below (the pages most relevant to the student's question). The other pages exist and are listed in the outline; if the student needs one of them, ask them to name the page number.`
+            : totalPages > 0
+            ? `This file has ${totalPages} pages and ALL of them are below.`
+            : '';
+        parts.push(
+          `=== DOCUMENT ${i + 1}: "${name}"${d?.truncated ? ' (the end of this file was too long and is not available)' : ''} ===\n${scope}\n${text}\n${
+            outline ? `--- OUTLINE OF PAGES NOT SHOWN IN FULL ---\n${outline}\n` : ''
+          }=== END OF DOCUMENT ${i + 1} ===`
+        );
       });
       if (parts.length > 0) {
         studentDocsBlock =
@@ -6325,6 +6341,7 @@ Begin with Section 1 of ${totalSecNum}: state the clear learning objective for t
           (documentsOnly
             ? '- STRICT MODE IS ON: answer ONLY from the documents. If the answer is not in them, say clearly "This is not in your documents" and stop; you may then offer (in one short sentence) to explain it from general knowledge, but only if the student asks. Questions you ask must come from the documents.\n'
             : '- Prefer the documents. If you add anything that is not in them, label it clearly as "Outside your documents".\n') +
+          '- When the student asks about a specific page, explain exactly what is on that [Page n] block, in detail and in order from top to bottom; do not summarise other pages instead.\n' +
           '- Never invent page numbers or quotes. If a page marker is missing, cite only the document name.';
       }
     }
