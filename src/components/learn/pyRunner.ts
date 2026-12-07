@@ -34,6 +34,8 @@ export interface PyResult {
   /** the full traceback text */
   trace?: string;
   ms?: number;
+  /** PNG pictures (base64, no prefix) of any matplotlib figures the code drew. */
+  images?: string[];
 }
 
 /**
@@ -53,6 +55,7 @@ export async function runPython(code: string, stdinLines: string[] = []): Promis
       return (typeof window !== 'undefined' ? window.prompt('Python is asking for input():') : null) ?? '';
     },
   });
+  const usesPlots = /\b(matplotlib|pyplot)\b/.test(code);
   let err = '';
   let errLine: number | undefined;
   let errType: string | undefined;
@@ -63,6 +66,10 @@ export async function runPython(code: string, stdinLines: string[] = []): Promis
       await py.loadPackagesFromImports(code);
     } catch {
       /* offline or unknown import: let Python report the real error */
+    }
+    if (usesPlots) {
+      // Draw into memory (no browser canvas) and stay quiet about plt.show() being a no-op.
+      await py.runPythonAsync("import warnings, matplotlib\nwarnings.filterwarnings('ignore', message='.*non-interactive.*')\nmatplotlib.use('agg')\n");
     }
     const ns = py.globals.get('dict')();
     await py.runPythonAsync(code, { globals: ns });
@@ -81,6 +88,18 @@ export async function runPython(code: string, stdinLines: string[] = []): Promis
     const t = last.match(/^([A-Za-z_][\w.]*(?:Error|Exception|Warning|Interrupt|Exit))\b/);
     if (t) errType = t[1];
   }
+  let images: string[] | undefined;
+  if (usesPlots) {
+    try {
+      const collected = await py.runPythonAsync(
+        "import io, base64, json\nimport matplotlib.pyplot as _plt\n_out = []\nfor _n in _plt.get_fignums():\n    _b = io.BytesIO()\n    _plt.figure(_n).savefig(_b, format='png', dpi=110, bbox_inches='tight')\n    _out.append(base64.b64encode(_b.getvalue()).decode())\n_plt.close('all')\njson.dumps(_out[:6])"
+      );
+      const arr = JSON.parse(String(collected));
+      if (Array.isArray(arr) && arr.length) images = arr;
+    } catch {
+      /* no figures */
+    }
+  }
   const ms = Math.round((typeof performance !== 'undefined' ? performance.now() : Date.now()) - started);
-  return { out: buf.trimEnd(), err, errLine, errType, trace, ms };
+  return { out: buf.trimEnd(), err, errLine, errType, trace, ms, images };
 }
