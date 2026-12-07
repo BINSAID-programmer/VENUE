@@ -655,7 +655,9 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
                 ? [...updatedMessages].reverse().filter((m) => m.sender === 'user' && m.text !== userDisplayMessage).slice(0, 1).map((m) => m.text).join(' ') + ' ' + (session.topic || '')
                 : ''
             }`,
-            Math.max(0, ((session.progress?.currentStep || 1) - 1) / Math.max(1, session.progress?.totalSteps || 5))
+            Math.max(0, ((session.progress?.currentStep || 1) - 1) / Math.max(1, session.progress?.totalSteps || 5)),
+            undefined,
+            ['flashcards_from_docs', 'exam_from_docs', 'revision_sheet', 'quiz_from_docs'].includes(quickActionType || '')
           ),
           documentsOnly: ownDocs.length > 0 && documentsOnly,
         }),
@@ -1650,7 +1652,13 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
           {/* Study Mode Pedagogical Action Bar */}
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
             {(ownDocs.length > 0
-              ? [{ id: 'quiz_from_docs', label: 'Quiz me from my documents' }, ...STUDY_QUICK_ACTIONS]
+              ? [
+                  { id: 'quiz_from_docs', label: 'Quiz me from my documents' },
+                  { id: 'flashcards_from_docs', label: 'Flashcards' },
+                  { id: 'exam_from_docs', label: 'Mock exam' },
+                  { id: 'revision_sheet', label: 'Revision sheet' },
+                  ...STUDY_QUICK_ACTIONS,
+                ]
               : STUDY_QUICK_ACTIONS
             ).map((qa) => (
               <button
