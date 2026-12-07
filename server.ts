@@ -634,15 +634,36 @@ const HARD_CODING_RE =
 const HARD_MATH_RE =
   /\b(prove|proof|derive|derivation|integral|integrate|differentiate|derivative|limit|series|matrix|eigen|determinant|differential equation|probability|distribution|hypothesis|p-value|confidence interval|regression|anova|chi-square|variance|expected value|likelihood|estimator|bayes|optimi[sz]e|linear programming|simplex|standard deviation|correlation)\b/i;
 
-function classifyHardQuery(query: string): { hard: boolean; coding: boolean; compute: boolean } {
+// The student pastes their own working and asks to have it checked or marked.
+const CHECK_WORK_RE = new RegExp(
+  '\\b(?:' +
+    '(?:check|verify|mark|grade|review|correct|angalia|hakiki|sahihisha|nikoseshe)\\b[^.?!]{0,40}\\b(?:my|this|mine|yangu|langu|zangu|changu|hii|huu)\\b[^.?!]{0,25}\\b(?:work|working|solution|answer|answers|steps|proof|derivation|code|attempt|jibu|majibu|kazi|suluhisho|hatua)' +
+    '|is (?:this|my|the following)[^.?!]{0,30}\\b(?:right|correct|wrong|sahihi)' +
+    '|(?:angalia|hakiki|sahihisha|nikoseshe)\\b[^.?!]{0,30}\\b(?:jibu|majibu|kazi|suluhisho|hatua)' +
+    '|am i (?:right|correct|wrong)' +
+    '|nimekosea|nimepatia' +
+    ')',
+  'i'
+);
+
+const CHECK_WORK_INSTRUCTION =
+  "\n\nCHECK-MY-WORK MODE (the student pasted their own working and wants it checked):\n" +
+  "- Do NOT just replace it with your own solution. Go through THEIR work line by line (number the lines) and mark each one: ✅ correct, ❌ wrong, or ⚠️ correct but unjustified/unclear.\n" +
+  "- Find the FIRST error, say exactly why it is wrong in one or two sentences, show the corrected line, then continue from the corrected line to the right final answer.\n" +
+  "- Start by naming what they did well. End with an examiner's view: a mark out of 10 and the two most important things to fix.\n" +
+  "- If the work is fully correct, say so plainly and mention one way to make the write-up stronger for an exam.\n" +
+  "- If part of the work is unreadable, say which part instead of guessing.";
+
+function classifyHardQuery(query: string): { hard: boolean; coding: boolean; compute: boolean; checkWork: boolean } {
   const q = String(query || '');
   const coding = HARD_CODING_RE.test(q) || /```/.test(q);
   const math = HARD_MATH_RE.test(q);
   const longEnough = q.length >= 40 || /```/.test(q);
-  const hard = (coding || math) && longEnough;
+  const checkWork = CHECK_WORK_RE.test(q) && q.length >= 30;
+  const hard = ((coding || math) && longEnough) || checkWork;
   // A real Python run helps when there are numbers to compute or Python/numeric code to check.
   const compute = hard && (math || /\b(python|numpy|pandas|sklearn|scikit|calculate|compute|output|result)\b/i.test(q));
-  return { hard, coding: hard && coding, compute };
+  return { hard, coding: hard && coding, compute, checkWork };
 }
 
 const CODING_MODE_INSTRUCTION =
@@ -5584,10 +5605,13 @@ When an image is provided, transcribe the question accurately, inspect any handw
 
     // Hard-question mode (coding / maths / statistics): coding-style instruction,
     // more thinking on the first model, and a real Python run for calculations.
-    const hardInfo = hasImage ? { hard: false, coding: false, compute: false } : classifyHardQuery(trimmedMsg);
+    const hardInfo = hasImage
+      ? { hard: false, coding: false, compute: false, checkWork: false }
+      : classifyHardQuery(trimmedMsg);
     let finalSystemInstruction = systemInstruction;
     if (hardInfo.hard) {
       finalSystemInstruction += CODING_MODE_INSTRUCTION;
+      if (hardInfo.checkWork) finalSystemInstruction += CHECK_WORK_INSTRUCTION;
       if (hardInfo.compute && Date.now() - chatStartedAt < 4000) {
         const recent = (Array.isArray(history) ? (history as any[]) : [])
           .slice(-2)
