@@ -649,7 +649,12 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
           personalizedMemoryContext,
           studentDocuments: buildDocPayload(
             ownDocs,
-            `${userDisplayMessage || ''} ${userDisplayMessage ? '' : session.topic || ''}`,
+            // Short follow-ups ("explain more", "simpler") keep the page the student asked about before.
+            `${userDisplayMessage || ''} ${
+              !userDisplayMessage || userDisplayMessage.length < 40
+                ? [...updatedMessages].reverse().filter((m) => m.sender === 'user' && m.text !== userDisplayMessage).slice(0, 1).map((m) => m.text).join(' ') + ' ' + (session.topic || '')
+                : ''
+            }`,
             Math.max(0, ((session.progress?.currentStep || 1) - 1) / Math.max(1, session.progress?.totalSteps || 5))
           ),
           documentsOnly: ownDocs.length > 0 && documentsOnly,
