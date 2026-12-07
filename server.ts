@@ -700,6 +700,55 @@ async function computeWithCodeExecution(ai: GoogleGenAI, query: string, recentCo
   }
 }
 
+// After the answer is written: recompute its final numeric results with Python and compare.
+// Returns { verdict: 'correct' | 'wrong' | 'skip', correction }.
+async function selfCheckAnswer(
+  ai: GoogleGenAI,
+  question: string,
+  answerText: string
+): Promise<{ verdict: 'correct' | 'wrong' | 'skip'; correction: string }> {
+  try {
+    const attempt = ai.models.generateContent({
+      model: 'gemini-3.8-flash',
+      contents: [
+        {
+          role: 'user',
+          parts: [
+            {
+              text:
+                "You are an independent examiner checking a tutor's ANSWER to a student's QUESTION. " +
+                'Use Python code execution to recompute the final numerical results (and run any short code the answer relies on) WITHOUT trusting the answer. ' +
+                'Ignore wording and style; judge only whether the final numbers / results / code behaviour are correct.\n' +
+                'Reply in EXACTLY this format:\nVERDICT: CORRECT\nor\nVERDICT: WRONG\nCORRECTION: <the correct values and what was wrong, at most 5 short lines>\n' +
+                'If there is nothing numerical or executable to check, reply: VERDICT: SKIP\n\n' +
+                `QUESTION:\n${question.slice(0, 1500)}\n\nANSWER:\n${answerText.slice(0, 5000)}`,
+            },
+          ],
+        },
+      ],
+      config: { tools: [{ codeExecution: {} }], temperature: 0 },
+    } as any);
+    const r: any = await Promise.race([
+      attempt,
+      new Promise((_, reject) => setTimeout(() => reject(new Error('self-check timed out')), 11000)),
+    ]);
+    const parts: any[] = r?.candidates?.[0]?.content?.parts || [];
+    const txt = parts.map((p) => (typeof p?.text === 'string' ? p.text : '')).join('\n');
+    const m = /VERDICT:\s*(CORRECT|WRONG|SKIP)/i.exec(txt);
+    if (!m) return { verdict: 'skip', correction: '' };
+    const v = m[1].toUpperCase();
+    if (v === 'CORRECT') return { verdict: 'correct', correction: '' };
+    if (v === 'WRONG') {
+      const c = /CORRECTION:\s*([\s\S]*)/i.exec(txt);
+      const correction = (c ? c[1] : '').trim().slice(0, 700);
+      return correction ? { verdict: 'wrong', correction } : { verdict: 'skip', correction: '' };
+    }
+    return { verdict: 'skip', correction: '' };
+  } catch {
+    return { verdict: 'skip', correction: '' };
+  }
+}
+
 // Lazy-initialize Gemini client to prevent crashes if GEMINI_API_KEY is unset at startup
 let geminiClient: GoogleGenAI | null = null;
 
@@ -5736,6 +5785,17 @@ When an image is provided, transcribe the question accurately, inspect any handw
     }
     ensureVisualOutputForIntent(parsedData, trimmedMsg, userIntent);
 
+    // Self-check: for calculation questions, an independent Python run re-verifies the final results
+    // before the student sees them. Only while there is time left for the hosting proxy.
+    if (hardInfo.compute && Date.now() - chatStartedAt < 9000 && /\d/.test(parsedData.text || '')) {
+      const check = await selfCheckAnswer(ai, trimmedMsg, parsedData.text || '');
+      if (check.verdict === 'correct') {
+        parsedData.text = `${parsedData.text}\n\n✅ *Checked with an independent Python run.*`;
+      } else if (check.verdict === 'wrong') {
+        parsedData.text = `${parsedData.text}\n\n⚠️ **Self-check correction** (an independent Python run found a different result):\n${check.correction}`;
+      }
+    }
+
     // STAGE 10D: Enforce "Show the formula only" / "Short answer" restraint so unnecessary boxes aren't added
     if (userIntent.wantsFormulaOnly) {
       parsedData.steps = undefined;
@@ -6316,7 +6376,7 @@ PEDAGOGICAL RULES FOR VENUE AI STUDY MODE (STAGE 10F):
 
 3. ADAPTIVE TEACHING BEHAVIOR:
    - If the student answers your checkpoint question correctly: Affirm what they got right, briefly reinforce why it works, advance \`sectionIndex\` to the next section (up to ${totalSecNum}), and teach the next concept.
-   - If the student answers incorrectly or says "I don't understand" / "Explain simpler": Do NOT scold them. Diagnose the specific misconception kindly, explain the concept more simply using an everyday analogy or simpler numbers, keep \`sectionIndex\` on the current section, and ask a gentler follow-up checkpoint question. Populate \`adaptiveAdjustment\` describing how you adapted (e.g. "Simplified with a concrete 3-number example").
+   - If the student answers incorrectly or says "I don't understand" / "Explain simpler": Do NOT scold them. Diagnose the specific misconception kindly, explain the concept more simply using an everyday analogy or simpler numbers, keep \`sectionIndex\` on the current section, and ask a gentler follow-up checkpoint question. Also fill \`answerEvaluation\` (verdict correct / partly / incorrect, and the exact misconception in at most 15 words) whenever the student's message answers your checkpoint question; use verdict "none" for any other kind of message. Populate \`adaptiveAdjustment\` describing how you adapted (e.g. "Simplified with a concrete 3-number example").
    - If the student requests a quick action ("Give me an example", "Show formula", "Ask me a question", "Test my understanding", "Show diagram", "Next subtopic", "Summarize what we learned"): Fulfill that exact pedagogical action immediately.
 
 4. LECTURER'S MATERIAL FIRST:
@@ -6544,6 +6604,18 @@ Begin with Section 1 of ${totalSecNum}: state the clear learning objective for t
                   type: Type.STRING,
                   description:
                     'A short, interactive question at the end of the turn to check the student understanding or prompt them to try a step.',
+                },
+                answerEvaluation: {
+                  type: Type.OBJECT,
+                  description:
+                    'Only when the student message answers your previous checkpoint question: your verdict on that answer. Use verdict "none" otherwise.',
+                  properties: {
+                    verdict: { type: Type.STRING, description: 'One of: correct, partly, incorrect, none.' },
+                    mistake: {
+                      type: Type.STRING,
+                      description: 'If partly/incorrect: the exact misconception in at most 15 words (no student name). Otherwise empty.',
+                    },
+                  },
                 },
                 adaptiveAdjustment: {
                   type: Type.STRING,

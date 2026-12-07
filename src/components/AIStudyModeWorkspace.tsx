@@ -679,6 +679,30 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
       }
 
       const aiData = result.data || {};
+
+      // Learn from the student's answer: correct / wrong answers and the exact misconception feed the
+      // personal memory, so later lessons, quizzes and the tutor can focus on what they get wrong.
+      try {
+        const verdict = String(aiData?.answerEvaluation?.verdict || '').toLowerCase();
+        if (verdict === 'correct' || verdict === 'partly' || verdict === 'incorrect') {
+          const wrong = verdict !== 'correct';
+          void aiTutorFoundationService
+            .upsertTopicMemorySignal({
+              userId,
+              courseId: session.courseId || studyCourseCode,
+              courseCode: session.courseCode || studyCourseCode,
+              topic: session.topic || studyCourseCode,
+              signalSource: 'study_mode',
+              attemptsDelta: 1,
+              correctDelta: wrong ? 0 : 1,
+              incorrectDelta: wrong ? 1 : 0,
+              mistakeObserved: wrong ? String(aiData?.answerEvaluation?.mistake || '').slice(0, 120) : undefined,
+            })
+            .catch(() => {});
+        }
+      } catch {
+        /* memory is optional */
+      }
       const recovered = recoverStructuredTextIfRawJson(
         (aiData.text || 'Let us continue with this step.').trim()
       );
