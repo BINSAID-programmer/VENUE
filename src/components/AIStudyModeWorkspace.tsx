@@ -35,6 +35,7 @@ import { MathRenderer, MathBlock } from './MathRenderer';
 import { AIChartViewer } from './AIChartViewer';
 import { StudyDocsPanel } from './study/StudyDocsPanel';
 import type { StudyDocument } from './study/extractDocText';
+import { buildDocPayload } from './study/selectDocPages';
 import {
   SafeRenderErrorBoundary,
   aiRenderTelemetry,
@@ -646,7 +647,11 @@ export const AIStudyModeWorkspace: React.FC<AIStudyModeWorkspaceProps> = ({
           academicContext,
           selectedMaterialId: session.materialIds?.[0] || selectedMaterialId || undefined,
           personalizedMemoryContext,
-          studentDocuments: ownDocs.map((d) => ({ name: d.name, text: d.text, truncated: d.truncated })),
+          studentDocuments: buildDocPayload(
+            ownDocs,
+            `${userDisplayMessage || ''} ${userDisplayMessage ? '' : session.topic || ''}`,
+            Math.max(0, ((session.progress?.currentStep || 1) - 1) / Math.max(1, session.progress?.totalSteps || 5))
+          ),
           documentsOnly: ownDocs.length > 0 && documentsOnly,
         }),
         signal: controller.signal,
