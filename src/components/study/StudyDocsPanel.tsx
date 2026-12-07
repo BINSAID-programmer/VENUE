@@ -17,6 +17,7 @@ interface StudyDocsPanelProps {
 export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, documentsOnly, onDocumentsOnlyChange }) => {
   const inputRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
+  const [progress, setProgress] = useState('');
   const [error, setError] = useState('');
   const [saved, setSaved] = useState<SavedDoc[]>([]);
 
@@ -35,7 +36,7 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
         break;
       }
       try {
-        const doc = await extractDocText(file);
+        const doc = await extractDocText(file, (done, total) => setProgress(total > 20 ? `Reading ${done}/${total}...` : ''));
         next = [...next, doc];
         await saveDoc(doc);
       } catch (e: any) {
@@ -45,6 +46,7 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
     onChange(next);
     setSaved(await listSavedDocs());
     setBusy(false);
+    setProgress('');
     if (inputRef.current) inputRef.current.value = '';
   };
 
@@ -61,7 +63,7 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
           className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-800 disabled:opacity-40 cursor-pointer"
         >
           {busy ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Upload className="w-3.5 h-3.5" />}
-          {busy ? 'Reading...' : 'Add file'}
+          {busy ? progress || 'Reading...' : 'Add file'}
         </button>
         <input
           ref={inputRef}
@@ -73,7 +75,7 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
         />
       </div>
       <p className="text-[11px] text-slate-500">
-        Add your lecture notes, slides (as PDF) or references. The tutor will teach and quiz you from what they say.
+        Add your lecture notes, slides (as PDF) or references. The tutor will teach and quiz you from what they say. Scanned pages are read from their pictures.
       </p>
 
       {docs.length > 0 && (

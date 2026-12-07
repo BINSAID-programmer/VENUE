@@ -10,10 +10,14 @@ export interface DocPayload {
   includedPages: number[];
   /** One short line per page that is NOT included, so the tutor knows what else exists. */
   outline: string;
+  /** Scanned pages attached as pictures (their numbers are also in includedPages). */
+  images: Array<{ page: number; dataUrl: string }>;
 }
 
 /** Whole characters sent per question, across all documents (about 40k tokens). */
 export const REQUEST_CHAR_BUDGET = 150000;
+/** Most scanned-page pictures sent with one question. */
+export const MAX_IMAGES_PER_REQUEST = 6;
 
 const STOP = new Set(
   ('the and for with that this from are was were have has not you your what which when where how why about into ' +
@@ -44,7 +48,7 @@ function selectPages(doc: StudyDocument, query: string, progress: number, charBu
   const n = doc.pageTexts.length;
   const len = (i: number) => doc.pageTexts[i - 1].length + 14;
   const total = doc.pageTexts.reduce((a, t) => a + t.length + 14, 0);
-  if (total <= charBudget) return Array.from({ length: n }, (_, i) => i + 1); // small file: send everything
+  if (total <= charBudget) return Array.from({ length: n }, (_, i) => i + 1).filter((p) => doc.pageTexts[p - 1]); // small file: send everything
 
   const picked: number[] = [];
   const seen = new Set<number>();
@@ -105,16 +109,41 @@ export function buildDocPayload(
 ): DocPayload[] {
   const sizes = docs.map((d) => d.pageTexts.reduce((a, t) => a + t.length, 0) || 1);
   const sum = sizes.reduce((a, b) => a + b, 0);
+
+  // Scanned pages: pick the few that matter most (named pages first, then the lesson's position).
+  const cands: Array<{ d: number; page: number; rank: number }> = [];
+  docs.forEach((doc, di) => {
+    const imgs = Object.keys(doc.pageImages || {}).map(Number);
+    if (!imgs.length) return;
+    const refs = new Set(parsePageRefs(query, doc.pages));
+    const centre = Math.max(1, Math.round(progress * doc.pages) || 1);
+    imgs.forEach((p) => {
+      const near = [...refs].some((r) => Math.abs(r - p) === 1) ? 0.5 : 0;
+      cands.push({ d: di, page: p, rank: refs.has(p) ? -1000 : near ? -500 : Math.abs(p - centre) });
+    });
+  });
+  cands.sort((a, b) => a.rank - b.rank);
+  const chosen = cands.slice(0, MAX_IMAGES_PER_REQUEST);
+
   return docs.map((d, i) => {
     const share = Math.max(20000, Math.floor((budget * sizes[i]) / sum));
-    const pages = selectPages(d, query, progress, share);
-    const set = new Set(pages);
-    const text = pages.map((p) => `[Page ${p}]\n${d.pageTexts[p - 1]}`).join('\n\n');
+    const textPages = selectPages(d, query, progress, share);
+    const mine = chosen.filter((c) => c.d === i).map((c) => c.page);
+    const included = [...new Set([...textPages, ...mine])].sort((a, b) => a - b);
+    const set = new Set(included);
+    const text = included
+      .map((p) => `[Page ${p}]\n${mine.includes(p) && !d.pageTexts[p - 1] ? '(scanned page: read the attached picture)' : d.pageTexts[p - 1]}`)
+      .join('\n\n');
     const outline = d.pageTexts
-      .map((t, k) => (set.has(k + 1) || !t ? '' : `p.${k + 1}: ${t.replace(/\s+/g, ' ').slice(0, 70)}`))
+      .map((t, k) => {
+        if (set.has(k + 1)) return '';
+        if (!t) return d.pageImages?.[k + 1] ? `p.${k + 1}: (scanned page, picture not loaded now)` : '';
+        return `p.${k + 1}: ${t.replace(/\s+/g, ' ').slice(0, 70)}`;
+      })
       .filter(Boolean)
       .slice(0, 400)
       .join('\n');
-    return { name: d.name, text, truncated: d.truncated, totalPages: d.pages, includedPages: pages, outline };
+    const images = mine.map((p) => ({ page: p, dataUrl: d.pageImages![p] }));
+    return { name: d.name, text, truncated: d.truncated, totalPages: d.pages, includedPages: included, outline, images };
   });
 }
