@@ -6293,11 +6293,32 @@ Begin with Section 1 of ${totalSecNum}: state the clear learning objective for t
       turnPrompt = quickPrompts[quickActionType] || cleanMsg || `Continue teaching "${cleanTopic}".`;
     }
 
+    // Scanned pages of the student's documents, sent as pictures (max 6, JPEG only, size-checked).
+    const studentPageImageParts: any[] = [];
+    {
+      let count = 0;
+      for (const d of (Array.isArray(studentDocuments) ? studentDocuments : []).slice(0, 3)) {
+        const dname = String(d?.name || 'Document').replace(/[\r\n]+/g, ' ').slice(0, 120);
+        for (const img of (Array.isArray(d?.images) ? d.images : []).slice(0, 6)) {
+          if (count >= 6) break;
+          const m = /^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/.exec(String(img?.dataUrl || ''));
+          const pg = parseInt(String(img?.page), 10);
+          if (!m || m[1].length > 1200000 || !(pg > 0 && pg <= 5000)) continue;
+          studentPageImageParts.push({ text: `[Picture of page ${pg} of "${dname}"]` });
+          studentPageImageParts.push({ inlineData: { mimeType: 'image/jpeg', data: m[1] } });
+          count++;
+        }
+      }
+    }
+
     contents.push({
       role: 'user',
-      parts: studyPdfAttachment
-        ? [{ inlineData: { mimeType: studyPdfAttachment.mimeType, data: studyPdfAttachment.data } }, { text: turnPrompt }]
-        : [{ text: turnPrompt }],
+      parts: [
+        ...studentPageImageParts,
+        ...(studyPdfAttachment
+          ? [{ inlineData: { mimeType: studyPdfAttachment.mimeType, data: studyPdfAttachment.data } }, { text: turnPrompt }]
+          : [{ text: turnPrompt }]),
+      ],
     });
 
     // Documents the student chose and uploaded (lecture notes, slides, references).
@@ -6342,6 +6363,7 @@ Begin with Section 1 of ${totalSecNum}: state the clear learning objective for t
             ? '- STRICT MODE IS ON: answer ONLY from the documents. If the answer is not in them, say clearly "This is not in your documents" and stop; you may then offer (in one short sentence) to explain it from general knowledge, but only if the student asks. Questions you ask must come from the documents.\n'
             : '- Prefer the documents. If you add anything that is not in them, label it clearly as "Outside your documents".\n') +
           '- When the student asks about a specific page, explain exactly what is on that [Page n] block, in detail and in order from top to bottom; do not summarise other pages instead.\n' +
+          '- Some pages are scanned pictures: they are attached to the student\'s message as images labelled "[Picture of page N ...]". Read the text, formulas, tables and diagrams in the picture itself and explain them; if a picture is unclear, say which part you cannot read instead of guessing.\n' +
           '- Never invent page numbers or quotes. If a page marker is missing, cite only the document name.';
       }
     }
