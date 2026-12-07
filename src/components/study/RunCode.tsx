@@ -17,6 +17,7 @@ export interface RunState {
   text: string | null;
   isError: boolean;
   frameHtml: string | null;
+  images: string[];
   run: () => Promise<void>;
   close: () => void;
 }
@@ -30,10 +31,12 @@ export function useRunCode(kind: RunKind | null, code: string): RunState {
   const [text, setText] = useState<string | null>(null);
   const [isError, setIsError] = useState(false);
   const [frameHtml, setFrameHtml] = useState<string | null>(null);
+  const [images, setImages] = useState<string[]>([]);
 
   const close = () => {
     setText(null);
     setFrameHtml(null);
+    setImages([]);
     setIsError(false);
   };
 
@@ -43,6 +46,7 @@ export function useRunCode(kind: RunKind | null, code: string): RunState {
     if (kind === 'python') {
       setBusy(true);
       setFrameHtml(null);
+      setImages([]);
       setText('Loading Python... the first run takes a few seconds.');
       try {
         const { runPython } = await import('../learn/pyRunner');
@@ -50,7 +54,8 @@ export function useRunCode(kind: RunKind | null, code: string): RunState {
         const out = (res.out || '').trimEnd();
         const err = (res.err || '').trimEnd();
         setIsError(Boolean(err));
-        setText([out, err].filter(Boolean).join('\n') || '(The code ran and printed nothing.)');
+        setImages(res.images || []);
+        setText([out, err].filter(Boolean).join('\n') || (res.images?.length ? '' : '(The code ran and printed nothing.)'));
       } catch (e: any) {
         setIsError(true);
         setText(`Could not run the code: ${e?.message || e}`);
@@ -63,7 +68,7 @@ export function useRunCode(kind: RunKind | null, code: string): RunState {
     setFrameHtml(kind === 'html' ? wrapHtml(code) : wrapJs(code));
   };
 
-  return { busy, text, isError, frameHtml, run, close };
+  return { busy, text, isError, frameHtml, images, run, close };
 }
 
 export const RunButton: React.FC<{ state: RunState }> = ({ state }) => (
@@ -80,7 +85,7 @@ export const RunButton: React.FC<{ state: RunState }> = ({ state }) => (
 );
 
 export const RunResult: React.FC<{ state: RunState }> = ({ state }) => {
-  if (state.text === null && state.frameHtml === null) return null;
+  if (state.text === null && state.frameHtml === null && state.images.length === 0) return null;
   return (
     <div className="border-t border-slate-700/80 bg-slate-950">
       <div className="px-3.5 py-1 flex items-center justify-between text-[11px] font-sans text-slate-400">
@@ -94,7 +99,7 @@ export const RunResult: React.FC<{ state: RunState }> = ({ state }) => {
           <X className="w-3.5 h-3.5" />
         </button>
       </div>
-      {state.text !== null && (
+      {state.text !== null && state.text !== '' && (
         <pre
           className={`px-3.5 pb-3 m-0 font-mono text-[12px] whitespace-pre-wrap break-words max-h-64 overflow-auto ${
             state.isError ? 'text-rose-300' : 'text-slate-100'
@@ -102,6 +107,18 @@ export const RunResult: React.FC<{ state: RunState }> = ({ state }) => {
         >
           {state.text}
         </pre>
+      )}
+      {state.images.length > 0 && (
+        <div className="px-3.5 pb-3 space-y-2">
+          {state.images.map((b64, i) => (
+            <img
+              key={i}
+              src={`data:image/png;base64,${b64}`}
+              alt={`Plot ${i + 1}`}
+              className="w-full max-w-full rounded-lg bg-white"
+            />
+          ))}
+        </div>
       )}
       {state.frameHtml !== null && (
         <iframe
