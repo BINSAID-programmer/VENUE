@@ -1,6 +1,7 @@
-import React, { useRef, useState } from 'react';
-import { FileText, Upload, X, Loader2, ShieldCheck } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { FileText, Upload, X, Loader2, ShieldCheck, Trash2, Plus } from 'lucide-react';
 import { StudyDocument, extractDocText, MAX_STUDY_DOCS } from './extractDocText';
+import { SavedDoc, listSavedDocs, saveDoc, deleteSavedDoc } from './docStore';
 
 interface StudyDocsPanelProps {
   docs: StudyDocument[];
@@ -17,6 +18,11 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
   const inputRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  const [saved, setSaved] = useState<SavedDoc[]>([]);
+
+  useEffect(() => {
+    listSavedDocs().then(setSaved);
+  }, []);
 
   const handleFiles = async (files: FileList | null) => {
     if (!files || files.length === 0) return;
@@ -29,12 +35,15 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
         break;
       }
       try {
-        next = [...next, await extractDocText(file)];
+        const doc = await extractDocText(file);
+        next = [...next, doc];
+        await saveDoc(doc);
       } catch (e: any) {
         setError(`${file.name}: ${e?.message || 'could not be read.'}`);
       }
     }
     onChange(next);
+    setSaved(await listSavedDocs());
     setBusy(false);
     if (inputRef.current) inputRef.current.value = '';
   };
@@ -90,6 +99,41 @@ export const StudyDocsPanel: React.FC<StudyDocsPanelProps> = ({ docs, onChange, 
             </li>
           ))}
         </ul>
+      )}
+
+      {saved.filter((d) => !docs.some((x) => x.id === d.id)).length > 0 && (
+        <div className="space-y-1.5">
+          <p className="text-[11px] font-semibold text-slate-600 uppercase tracking-wider">Saved on this phone</p>
+          <ul className="space-y-1.5">
+            {saved
+              .filter((d) => !docs.some((x) => x.id === d.id))
+              .map((d) => (
+                <li key={d.id} className="flex items-center gap-2 p-2 rounded-xl border border-dashed border-slate-300 bg-white">
+                  <FileText className="w-4 h-4 text-slate-500 shrink-0" />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-xs font-semibold text-slate-900 truncate">{d.name}</p>
+                    <p className="text-[11px] text-slate-500">{d.pages} {d.pages === 1 ? 'page' : 'pages'}</p>
+                  </div>
+                  <button
+                    type="button"
+                    disabled={docs.length >= MAX_STUDY_DOCS}
+                    onClick={() => onChange([...docs, d])}
+                    className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-blue-600 text-white text-[11px] font-semibold disabled:opacity-40 cursor-pointer"
+                  >
+                    <Plus className="w-3 h-3" /> Use
+                  </button>
+                  <button
+                    type="button"
+                    aria-label={`Delete ${d.name} from this phone`}
+                    onClick={async () => { await deleteSavedDoc(d.id); setSaved(await listSavedDocs()); }}
+                    className="p-1 rounded-lg text-slate-500 hover:bg-slate-100 cursor-pointer"
+                  >
+                    <Trash2 className="w-4 h-4" />
+                  </button>
+                </li>
+              ))}
+          </ul>
+        </div>
       )}
 
       {docs.length > 0 && (
