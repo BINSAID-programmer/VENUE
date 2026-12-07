@@ -1,4 +1,7 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
+import { ExamDocsPicker } from './study/ExamDocsPicker';
+import { SavedDoc } from './study/docStore';
+import { buildDigest } from './study/selectDocPages';
 import {
   BookOpen,
   FileText,
@@ -157,6 +160,7 @@ export const AIExamPrepWorkspace: React.FC<AIExamPrepWorkspaceProps> = ({
     return courses[0]?.code || 'All Courses';
   });
   const [examType, setExamType] = useState<AIExamType>('Final Exam');
+  const [planDocs, setPlanDocs] = useState<SavedDoc[]>([]);
   const [customExamName, setCustomExamName] = useState<string>('');
   const [examDate, setExamDate] = useState<string>('');
   const [confidenceLevel, setConfidenceLevel] = useState<AIExamConfidenceLevel>('medium');
@@ -381,6 +385,7 @@ export const AIExamPrepWorkspace: React.FC<AIExamPrepWorkspaceProps> = ({
               }
             : null,
           availableCourseMaterials: groundingPayload,
+          studentDocuments: planDocs.map((d) => ({ name: d.name, totalPages: d.pages, digest: buildDigest(d, 60000) })),
           performanceSignals,
           callerUid: profile?.uid || 'student_user',
         }),
@@ -1006,6 +1011,8 @@ export const AIExamPrepWorkspace: React.FC<AIExamPrepWorkspaceProps> = ({
                 })}
               </div>
             </div>
+
+            <ExamDocsPicker disabled={isGeneratingPlan} onChange={setPlanDocs} />
 
             {/* Step 6: Preparation Goal & Language */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
