@@ -58,6 +58,13 @@ import {
   formatFileSize,
 } from './ChatAdvancedMedia';
 
+/** Stable, readable colour per sender name (lightness comes from the theme: --venue-name-l). */
+function senderNameColor(name: string | undefined): string {
+  let h = 0;
+  for (const ch of name || '?') h = (h * 31 + ch.charCodeAt(0)) % 360;
+  return `hsl(${h} 70% var(--venue-name-l, 66%))`;
+}
+
 export interface FullScreenWhatsAppChatProps {
   conversation: RealChatConversation;
   allConversations?: RealChatConversation[];
@@ -1157,6 +1164,19 @@ export const FullScreenWhatsAppChat: React.FC<FullScreenWhatsAppChatProps> = ({
               const showDateDivider = dateLabel !== lastDateLabel;
               lastDateLabel = dateLabel;
 
+              // Consecutive messages from the same sender stay visually together
+              const prevMsg = idx > 0 ? visibleMessages[idx - 1] : undefined;
+              const isGrouped = Boolean(
+                prevMsg &&
+                  !showDateDivider &&
+                  prevMsg.senderUid === msg.senderUid &&
+                  !prevMsg.isDeleted &&
+                  !isDeleted &&
+                  Math.abs(
+                    new Date(msg.createdAt).getTime() - new Date(prevMsg.createdAt).getTime()
+                  ) < 5 * 60 * 1000
+              );
+
               // Check if seen by others (for direct or group chat)
               const seenByOthers = isMine
                 ? Object.entries(conversation.lastReadAtByUser || {}).some(
@@ -1187,7 +1207,7 @@ export const FullScreenWhatsAppChat: React.FC<FullScreenWhatsAppChatProps> = ({
                     }}
                     className={`relative flex items-center transition-all ${
                       isMine ? 'justify-end' : 'justify-start'
-                    } ${isHighlighted ? 'scale-[1.01]' : ''}`}
+                    } ${isHighlighted ? 'scale-[1.01]' : ''} ${isGrouped ? '-mt-1.5' : ''}`}
                     onTouchStart={(e) => handleTouchStart(msg, e)}
                     onTouchMove={(e) => handleTouchMove(msg, e)}
                     onTouchEnd={() => handleTouchEnd(msg)}
@@ -1225,8 +1245,8 @@ export const FullScreenWhatsAppChat: React.FC<FullScreenWhatsAppChatProps> = ({
                         isDeleted
                           ? 'bg-slate-900/60 border border-slate-800/80 text-slate-500 italic'
                           : isMine
-                          ? 'bg-blue-600 text-white rounded-tr-xs ml-auto shadow-blue-950/20'
-                          : 'bg-slate-900/95 border border-slate-800 text-slate-100 rounded-tl-xs mr-auto shadow-black/20'
+                          ? `bg-blue-600 text-white ml-auto shadow-blue-950/20 ${isGrouped ? '' : 'rounded-tr-md'}`
+                          : `bg-slate-900/95 border border-slate-800 text-slate-100 mr-auto shadow-black/20 ${isGrouped ? '' : 'rounded-tl-md'}`
                       }`}
                     >
                       {/* Pinned Tag */}
@@ -1238,8 +1258,11 @@ export const FullScreenWhatsAppChat: React.FC<FullScreenWhatsAppChatProps> = ({
                       )}
 
                       {/* Group Chat Sender Name */}
-                      {!isMine && !isDeleted && conversation.type !== 'direct' && (
-                        <div className="text-[11px] font-bold text-sky-400 mb-1 flex items-center gap-1.5">
+                      {!isMine && !isDeleted && !isGrouped && conversation.type !== 'direct' && (
+                        <div
+                          className="text-[11px] font-bold mb-1 flex items-center gap-1.5"
+                          style={{ color: senderNameColor(msg.senderName) }}
+                        >
                           <span>{msg.senderName}</span>
                           {msg.senderRoleLabel && (
                             <span className="text-[9px] text-slate-400 font-normal">
@@ -1896,7 +1919,7 @@ export const FullScreenWhatsAppChat: React.FC<FullScreenWhatsAppChatProps> = ({
             </button>
 
             {/* Multiline Text Input */}
-            <div className="flex-1 min-w-0 bg-slate-950 border border-slate-800 focus-within:border-blue-500 rounded-2xl px-3.5 py-2 flex items-center transition">
+            <div className="flex-1 min-w-0 bg-slate-950 border border-slate-800 focus-within:border-blue-500 rounded-3xl px-4 py-2.5 flex items-center transition">
               <textarea
                 ref={textareaRef}
                 value={inputText}
@@ -1919,7 +1942,7 @@ export const FullScreenWhatsAppChat: React.FC<FullScreenWhatsAppChatProps> = ({
               <button
                 type="submit"
                 disabled={sendingMessage}
-                className="w-10 h-10 rounded-full bg-blue-600 hover:bg-blue-500 active:scale-95 disabled:opacity-50 text-white flex items-center justify-center shadow-lg shadow-blue-600/30 transition shrink-0 cursor-pointer"
+                className="w-10 h-10 rounded-full bg-blue-600 hover:bg-blue-500 active:scale-95 disabled:opacity-50 text-white flex items-center justify-center shadow-md transition shrink-0 cursor-pointer"
                 title="Send message (Enter)"
               >
                 {sendingMessage ? (

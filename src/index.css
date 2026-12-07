@@ -1559,3 +1559,7 @@ pre[data-lpre='g'] {
     scale: 0.96;
   }
 }
+
+/* Chat: sender-name lightness per mode (see senderNameColor in FullScreenWhatsAppChat) */
+html.dark { --venue-name-l: 68%; }
+html.light { --venue-name-l: 34%; }
