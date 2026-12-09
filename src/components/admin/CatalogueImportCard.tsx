@@ -129,45 +129,30 @@ export const CatalogueImportCard: React.FC = () => {
     }
   };
 
-  // Hide, for EVERY programme in every bundle, the courses that are not in its newest Prospectus
-  // (this removes the old made-up placeholder courses and old codes). Hidden, never deleted.
-  const hideOldAll = async () => {
+  // Hides ONLY the made-up placeholder courses (titles like "Foundation of Bachelor of Arts in X I"),
+  // and only in programmes that already have real Prospectus courses. Old real courses stay.
+  const hideMadeUp = async () => {
     setBusy('hideall');
     setMessage(null);
     try {
       const all = await Promise.all(BUNDLES.map((b) => b.load()));
-      const newest = new Map<string, { intake: string; bundle: ProspectusBundle; programme: ProspectusBundle['programmes'][number] }>();
-      for (const b of all) {
-        for (const p of b.programmes) {
-          const cur = newest.get(p.programmeId);
-          if (!cur || b.intake > cur.intake) newest.set(p.programmeId, { intake: b.intake, bundle: b, programme: p });
-          else if (b.intake === cur.intake)
-            newest.set(p.programmeId, { intake: b.intake, bundle: b, programme: { ...p, courses: [...cur.programme.courses, ...p.courses] } });
-        }
-      }
-      const byIntake = new Map<string, ProspectusBundle>();
-      for (const { intake, bundle: b, programme } of newest.values()) {
-        const syn = byIntake.get(intake) || { ...b, programmes: [] };
-        syn.programmes = [...syn.programmes, programme];
-        byIntake.set(intake, syn);
-      }
-      const stale: Awaited<ReturnType<typeof adminCatalogueService.findStaleProspectusCourses>> = [];
-      for (const syn of byIntake.values()) stale.push(...(await adminCatalogueService.findStaleProspectusCourses(syn)));
-      if (stale.length === 0) {
-        setMessage({ ok: true, text: 'No old courses to hide in any programme.' });
+      const covered = new Set(all.flatMap((b) => b.programmes.map((p) => p.programmeId)));
+      const fake = adminCatalogueService.findMadeUpCourses(covered);
+      if (fake.length === 0) {
+        setMessage({ ok: true, text: 'No made-up courses found in programmes that have Prospectus courses.' });
         return;
       }
-      const list = stale.slice(0, 40).map((x) => `${x.programmeId}: ${x.code}`).join('\n');
+      const list = fake.slice(0, 40).map((x) => `${x.programmeId}: ${x.code} ${x.title}`).join('\n');
       if (
         !window.confirm(
-          `Hide ${stale.length} courses in ${new Set(stale.map((x) => x.programmeId)).size} programmes that are not in the newest Prospectus?\n\n${list}${stale.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted.`
+          `Hide ${fake.length} made-up courses in ${new Set(fake.map((x) => x.programmeId)).size} programmes? They are not in the Prospectus.\n\n${list}${fake.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted. Real older courses are NOT touched.`
         )
       )
         return;
-      const res = await adminCatalogueService.hideStaleProspectusCourses(stale);
-      setMessage({ ok: res.failed === 0, text: `${res.hidden} old courses hidden${res.failed ? `, ${res.failed} failed - run again` : ''}.` });
+      const res = await adminCatalogueService.hideStaleProspectusCourses(fake);
+      setMessage({ ok: res.failed === 0, text: `${res.hidden} made-up courses hidden${res.failed ? `, ${res.failed} failed - run again` : ''}.` });
     } catch (e: any) {
-      setMessage({ ok: false, text: e?.message || 'Could not hide old courses.' });
+      setMessage({ ok: false, text: e?.message || 'Could not hide made-up courses.' });
     } finally {
       setBusy(null);
     }
@@ -262,11 +247,11 @@ export const CatalogueImportCard: React.FC = () => {
       </button>
 
       <button
-        onClick={hideOldAll}
+        onClick={hideMadeUp}
         disabled={busy !== null}
         className="w-full py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-xs font-bold text-slate-100 cursor-pointer disabled:opacity-40"
       >
-        {busy === 'hideall' ? <Loader2 className="w-4 h-4 animate-spin mx-auto" /> : '3b. Hide old courses (all colleges)'}
+        {busy === 'hideall' ? <Loader2 className="w-4 h-4 animate-spin mx-auto" /> : '3b. Hide made-up courses (all colleges)'}
       </button>
 
       <button
