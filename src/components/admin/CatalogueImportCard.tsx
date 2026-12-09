@@ -47,13 +47,28 @@ const BUNDLES: Array<{ id: string; label: string; load: () => Promise<Prospectus
     label: 'UDSM Prospectus 2026/2027 - CoHU (2 programmes)',
     load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-cohu.json')).default as ProspectusBundle,
   },
+  {
+    id: 'udsm-2026-2027-somg',
+    label: 'UDSM Prospectus 2026/2027 - SoMG (5 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-somg.json')).default as ProspectusBundle,
+  },
+  {
+    id: 'udsm-2026-2027-coict-2',
+    label: 'UDSM Prospectus 2026/2027 - CoICT (2) (2 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coict-2.json')).default as ProspectusBundle,
+  },
+  {
+    id: 'udsm-2026-2027-soed-2',
+    label: 'UDSM Prospectus 2026/2027 - SoED (2) (1 programme)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-soed-2.json')).default as ProspectusBundle,
+  },
 ];
 
 export const CatalogueImportCard: React.FC = () => {
   const [bundleId, setBundleId] = useState(BUNDLES[0].id);
   const [bundle, setBundle] = useState<ProspectusBundle | null>(null);
   const [preview, setPreview] = useState<ProspectusPreview | null>(null);
-  const [busy, setBusy] = useState<'check' | 'import' | 'hide' | 'dedupe' | null>(null);
+  const [busy, setBusy] = useState<'check' | 'import' | 'hide' | 'hideall' | 'dedupe' | null>(null);
   const [progress, setProgress] = useState<[number, number] | null>(null);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
 
@@ -107,6 +122,50 @@ export const CatalogueImportCard: React.FC = () => {
       if (!window.confirm(`Hide ${stale.length} courses that are not in the Prospectus?\n\n${list}${stale.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted.`)) return;
       const res = await adminCatalogueService.hideStaleProspectusCourses(stale);
       setMessage({ ok: res.failed === 0, text: `${res.hidden} old courses hidden${res.failed ? `, ${res.failed} failed — run again` : ''}.` });
+    } catch (e: any) {
+      setMessage({ ok: false, text: e?.message || 'Could not hide old courses.' });
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  // Hide, for EVERY programme in every bundle, the courses that are not in its newest Prospectus
+  // (this removes the old made-up placeholder courses and old codes). Hidden, never deleted.
+  const hideOldAll = async () => {
+    setBusy('hideall');
+    setMessage(null);
+    try {
+      const all = await Promise.all(BUNDLES.map((b) => b.load()));
+      const newest = new Map<string, { intake: string; bundle: ProspectusBundle; programme: ProspectusBundle['programmes'][number] }>();
+      for (const b of all) {
+        for (const p of b.programmes) {
+          const cur = newest.get(p.programmeId);
+          if (!cur || b.intake > cur.intake) newest.set(p.programmeId, { intake: b.intake, bundle: b, programme: p });
+          else if (b.intake === cur.intake)
+            newest.set(p.programmeId, { intake: b.intake, bundle: b, programme: { ...p, courses: [...cur.programme.courses, ...p.courses] } });
+        }
+      }
+      const byIntake = new Map<string, ProspectusBundle>();
+      for (const { intake, bundle: b, programme } of newest.values()) {
+        const syn = byIntake.get(intake) || { ...b, programmes: [] };
+        syn.programmes = [...syn.programmes, programme];
+        byIntake.set(intake, syn);
+      }
+      const stale: Awaited<ReturnType<typeof adminCatalogueService.findStaleProspectusCourses>> = [];
+      for (const syn of byIntake.values()) stale.push(...(await adminCatalogueService.findStaleProspectusCourses(syn)));
+      if (stale.length === 0) {
+        setMessage({ ok: true, text: 'No old courses to hide in any programme.' });
+        return;
+      }
+      const list = stale.slice(0, 40).map((x) => `${x.programmeId}: ${x.code}`).join('\n');
+      if (
+        !window.confirm(
+          `Hide ${stale.length} courses in ${new Set(stale.map((x) => x.programmeId)).size} programmes that are not in the newest Prospectus?\n\n${list}${stale.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted.`
+        )
+      )
+        return;
+      const res = await adminCatalogueService.hideStaleProspectusCourses(stale);
+      setMessage({ ok: res.failed === 0, text: `${res.hidden} old courses hidden${res.failed ? `, ${res.failed} failed - run again` : ''}.` });
     } catch (e: any) {
       setMessage({ ok: false, text: e?.message || 'Could not hide old courses.' });
     } finally {
@@ -200,6 +259,14 @@ export const CatalogueImportCard: React.FC = () => {
         className="w-full py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-xs font-bold text-slate-100 cursor-pointer disabled:opacity-40"
       >
         {busy === 'hide' ? <Loader2 className="w-4 h-4 animate-spin mx-auto" /> : '3. Hide old courses not in Prospectus'}
+      </button>
+
+      <button
+        onClick={hideOldAll}
+        disabled={busy !== null}
+        className="w-full py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-xs font-bold text-slate-100 cursor-pointer disabled:opacity-40"
+      >
+        {busy === 'hideall' ? <Loader2 className="w-4 h-4 animate-spin mx-auto" /> : '3b. Hide old courses (all colleges)'}
       </button>
 
       <button

@@ -1,0 +1,2472 @@
+{
+  "id": "udsm-2026-2027-somg",
+  "label": "UDSM Prospectus 2026/2027 - SoMG (5 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "somg",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bsc-geology",
+      "name": "Bachelor of Science in Geology",
+      "departmentId": "dept-geosciences",
+      "courses": [
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 100",
+          "title": "Introduction to Geology and Geological Processes",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CH 118",
+          "title": "Basic Analytical and Physical Chemistry",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non- Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 160",
+          "title": "Fundamentals of Geographical Information Systems",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PH 133",
+          "title": "Vibration and Waves",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 120",
+          "title": "Earth Materials (Rocks and Minerals)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 125",
+          "title": "Introduction to Survey and Mapping",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 120",
+          "title": "Earth Physics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PH 121",
+          "title": "Electricity and Magnetism",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 171",
+          "title": "Computer Programming for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ST 118",
+          "title": "Time Series and Index Numbers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 201",
+          "title": "Optical Mineralogy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 229",
+          "title": "Introduction to Geochemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 161",
+          "title": "Principles of Remote Sensing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 201",
+          "title": "Fundamentals of Engineering Geology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 211",
+          "title": "Rock Physics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 250",
+          "title": "Mineralogy and Crystallography",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 212",
+          "title": "Structural Geology 1",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 216",
+          "title": "Paleontology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 260",
+          "title": "Sedimentology and Sedimentary Petrology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PG 235",
+          "title": "Fossil Fuel",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Mathematics Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 299",
+          "title": "Geological Mapping I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GR 201",
+          "title": "Volcanology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GR 204",
+          "title": "Geothermal Systems",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 215",
+          "title": "Scientific Methods",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 315",
+          "title": "Stratigraphy",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 318",
+          "title": "Structural Geology II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 330",
+          "title": "Principles of Hydrogeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 361",
+          "title": "Magmatic Petrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 371",
+          "title": "Geotectonics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 311",
+          "title": "Metallic Mineral Deposits",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 317",
+          "title": "Mining Geology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 344",
+          "title": "Geomorphology and Soils",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 362",
+          "title": "Metamorphic Petrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 375",
+          "title": "Professional Communication for Geologists",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 333",
+          "title": "Applied Geophysics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GP 312",
+          "title": "Seismology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 356",
+          "title": "Applied Geochemistry",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 352",
+          "title": "Marine Geology",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 409",
+          "title": "Industrial Minerals and Rocks",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 411",
+          "title": "Geology and Mineral Resources of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 412",
+          "title": "Ore Microscopy",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 480",
+          "title": "Mineral Economics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 403",
+          "title": "Project Proposal Development",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MK 100",
+          "title": "Introduction to Business",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 427",
+          "title": "Remote Sensing and GIS II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GM 101",
+          "title": "Principles and Practice of Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 401",
+          "title": "History of the Earth",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 405",
+          "title": "Independent Project",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 446",
+          "title": "Environmental Geology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 231",
+          "title": "Mineral Processing, I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 410",
+          "title": "Advanced Hydrogeology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GP 402",
+          "title": "Seismic Hazard Analysis",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PG 418",
+          "title": "Sedimentary Basin and Petroleum Systems",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 375",
+          "title": "Gemology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    },
+    {
+      "programmeId": "bsc-eng-geology",
+      "name": "Bachelor of Science in Engineering Geology",
+      "departmentId": "dept-geosciences",
+      "courses": [
+        {
+          "code": "EE 171",
+          "title": "Computers Programming for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 100",
+          "title": "Introduction to Geology and Geological Processes",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 101",
+          "title": "Civil Engineering Drawing I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics Building, Setting Out, Formwork and Brick Work",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 107",
+          "title": " Skills",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 113",
+          "title": "Carpentry and Joinery",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 133",
+          "title": "Electrical Machines and Installation",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TW 152",
+          "title": "Welding and Fabrication",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 125",
+          "title": "Introduction to Survey and Mapping",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 120",
+          "title": "Earth Physics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 102",
+          "title": "Civil Engineering Drawing II",
+          "credits": 10,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 120",
+          "title": "Earth Materials (Minerals and Rocks)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EG 201",
+          "title": "Fundamentals of Engineering Geology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 111",
+          "title": "Engineering Surveying I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 201",
+          "title": "Optical Mineralogy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 229",
+          "title": "Introduction to Geochemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 231",
+          "title": "Geology for Civil Engineers",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 161",
+          "title": "Principles of Remote Sensing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 211",
+          "title": "Rock Physics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 112",
+          "title": "Engineering Surveying II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 232",
+          "title": "Soil Mechanics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 212",
+          "title": "Structural Geology I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Mathematics Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 260",
+          "title": "Sedimentology and Sedimentary Petrology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 112",
+          "title": "Construction Materials I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 299",
+          "title": "Geological Mapping I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 250",
+          "title": "Mineralogy and Crystallography",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 361",
+          "title": "Magmatic Petrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 311",
+          "title": "Metallic Mineral Deposits",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 301",
+          "title": "Fundamentals of Rock Mechanics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 334",
+          "title": "Foundation Engineering I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 350",
+          "title": "Engineering Geology Laboratory I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 211",
+          "title": "Construction Materials II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 321",
+          "title": "Applied Rock Mechanics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 362",
+          "title": "Metamorphic Petrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 325",
+          "title": "Geostatistics and Mineral Resource Estimation",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 335",
+          "title": "Foundation Engineering II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 324",
+          "title": "Pavement Design and Maintenance",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EG 300",
+          "title": "Practical Training I",
+          "credits": 4,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 312",
+          "title": "Fundamentals of Seismology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 317",
+          "title": "Mining Geology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 344",
+          "title": "Geomorphology and Soils",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EG 422",
+          "title": "Geotechnical Engineering of Dams",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 411",
+          "title": "Geology and Mineral Resources of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 330",
+          "title": "Principles of Hydrogeology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 409",
+          "title": "Industrial Minerals and Rocks",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 498",
+          "title": "Final Year Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 331",
+          "title": "Highway Materials",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 475",
+          "title": "Design of Mine Waste Management Facilities",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 318",
+          "title": "Structural Geology II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PG 235",
+          "title": "Fossil Fuels",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MN 480",
+          "title": "Mineral Economics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 412",
+          "title": "Ore Microscopy",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 436",
+          "title": "General Engineering Procedures and Ethics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EG 499",
+          "title": "Final Year Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 333",
+          "title": "Applied Geophysics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EG 450",
+          "title": "Engineering Geology Laboratory II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 401",
+          "title": "History of the Earth",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 427",
+          "title": "Remote Sensing and GIS II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GP 402",
+          "title": "Seismic Hazard Analysis",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 446",
+          "title": "Environmental Geology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 410",
+          "title": "Advanced Hydrogeology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    },
+    {
+      "programmeId": "bsc-geophysics",
+      "name": "Bachelor of Science in Geophysics",
+      "departmentId": "dept-geosciences",
+      "courses": [
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 100",
+          "title": "Introduction to Geology and Geological Processes",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 127",
+          "title": "Linear Algebra",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 100",
+          "title": "Foundations of Analysis",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PH 122",
+          "title": "Classical Mechanics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PH 133",
+          "title": "Vibration and Waves",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 160",
+          "title": "Fundamentals of Geographical Information Systems",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 120",
+          "title": "Earth Materials (Rocks and Minerals)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 125",
+          "title": "Introduction to Survey and Mapping",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 120",
+          "title": "Earth Physics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 136",
+          "title": "Ordinary Differential Equations",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 120",
+          "title": "Analysis 1: Functions of Single Variable",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PH 121",
+          "title": "Electricity and Magnetism",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 114",
+          "title": "Computer Programming",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PH 347",
+          "title": "Electromagnetism",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 200",
+          "title": "Calculus of Several Variables",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 211",
+          "title": "Rock Physics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 226",
+          "title": "Partial Differential Equations",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variables Calculus for Non- Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 161",
+          "title": "Principles of Remote Sensing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 299",
+          "title": "Geophysical Field School I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 201",
+          "title": "Fundamentals of Engineering Geology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 212",
+          "title": "Structural Geology 1",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 221",
+          "title": "Nuclear Geophysics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 260",
+          "title": "Sedimentology and Sedimentary Petrology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 229",
+          "title": "Introduction to Geochemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 250",
+          "title": "Mineralogy and Crystallography",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 201",
+          "title": "Optical Mineralogy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PG 235",
+          "title": "Fossil Fuels",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 375",
+          "title": "Professional Communication for Geologist",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 315",
+          "title": "Stratigraphy",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 314",
+          "title": "Igneous and Metamorphic Petrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 311",
+          "title": "Gravity and Magnetic Methods",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 312",
+          "title": "Seismology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PG 418",
+          "title": "Sedimentary Basin and Petroleum Systems",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 311",
+          "title": "Metallic Mineral Deposits",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 321",
+          "title": "Exploration Seismology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 322",
+          "title": "Electrical and Electromagnetic Methods",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 313",
+          "title": "Geophysical Time Series Analysis",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 318",
+          "title": "Structural Geology II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PH 204",
+          "title": "Mathematical Methods for Physics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 371",
+          "title": "Geotectonics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 330",
+          "title": "Principles of Hydrogeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PG 302",
+          "title": "Petroleum Geology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 411",
+          "title": "Geology and Mineral Resources of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 401",
+          "title": "Groundwater and Environmental Geophysics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 421",
+          "title": "Seismic Data Interpretation",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GP 414",
+          "title": "Inversion of Geophysical Data",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MK 100",
+          "title": "Principles of Management and Administration",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 412",
+          "title": "Borehole Geophysics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GM 101",
+          "title": "Principles and Practices of Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 435",
+          "title": "Geophysical Independent Project",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 402",
+          "title": "Seismic Hazard Analysis",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 446",
+          "title": "Environmental Geology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GP 413",
+          "title": "Mining Geophysics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 409",
+          "title": "Industrial Minerals and Rocks",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 401",
+          "title": "History of the Earth",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    },
+    {
+      "programmeId": "bsc-mining-eng",
+      "name": "Bachelor of Science in Mining Engineering",
+      "departmentId": "dept-mining",
+      "courses": [
+        {
+          "code": "EE 171",
+          "title": "Introduction to Computers and Programming for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 110",
+          "title": "Introduction to Geology and Geological Processes for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspective I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 101",
+          "title": "Engineering Drawing",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 101",
+          "title": "Bench Work Practice",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 133",
+          "title": "Electrical Machines and Installation",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 146",
+          "title": "Plumbing and Pipe Fittings Installation",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TW 108",
+          "title": "Building, Setting Out and Formwork",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 103",
+          "title": "Principles of Mining and Mineral Processing",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspective II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 106",
+          "title": "Strength of Materials I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 103",
+          "title": "Computer Aided Drafting",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 120",
+          "title": "Earth Materials (Rocks and Minerals)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus and Differential Equations for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variables Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 111",
+          "title": "Engineering Surveying I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 237",
+          "title": "Small-Scale Mining and Processing Techniques",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 211",
+          "title": "Fluid Mechanics for Civil Engineers",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 280",
+          "title": "Operations Research in Mining",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 220",
+          "title": "Mine Development",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 151",
+          "title": "Fundamentals of Electrical Engineering I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EN 202",
+          "title": "Thermodynamics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 112",
+          "title": "Engineering Surveying II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 232",
+          "title": "Soil Mechanics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 221",
+          "title": "Drilling and Blasting",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 212",
+          "title": "Structural Geology I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 200",
+          "title": "Practical Training in Industry I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GY 311",
+          "title": "Metallic Mineral Deposits",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 341",
+          "title": "Mine Transportation and Materials Handling",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 321",
+          "title": "Surface Mining Methods",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 324",
+          "title": "Rock Mechanics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 378",
+          "title": "Introduction to Data Analytics in Mining Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 322",
+          "title": "Mine Surveying",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 325",
+          "title": "Geostatistics and Mineral Resource Estimation",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 326",
+          "title": "Underground Mining Methods",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 350",
+          "title": "Mining Engineering Laboratory I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 351",
+          "title": "Technical and Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 327",
+          "title": "Coal Mining",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ME 206",
+          "title": "Strength of Materials II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 337",
+          "title": "Gemology",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MN 480",
+          "title": "Mineral Economics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 423",
+          "title": "Mine Ventilation and Air Conditioning",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 498",
+          "title": "Final Year Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 450",
+          "title": "Mining Engineering Laboratory II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 330",
+          "title": "Principles of Hydrogeology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 410",
+          "title": "Mine Safety and Environment",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 481",
+          "title": "Mine Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 436",
+          "title": "General Engineering Procedures and Ethics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 420",
+          "title": "Fundamentals of Mine Design",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 499",
+          "title": "Final Year Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 400",
+          "title": "Practical Training in Industry III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 475",
+          "title": "Design of Mine Waste Management Facilities",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 317",
+          "title": "Mining Geology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MN 478",
+          "title": "Computer Simulation of Mining Systems",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GY 409",
+          "title": "Industrial Minerals and Rocks",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 476",
+          "title": "Extractive Metallurgy of Gold",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 371",
+          "title": "Uranium Processing",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    },
+    {
+      "programmeId": "bsc-mineral-processing",
+      "name": "Bachelor of Science in Metallurgy and Mineral Processing Engineering",
+      "departmentId": "dept-mining",
+      "courses": [
+        {
+          "code": "EE 171",
+          "title": "Principles of Computer Programming",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 151",
+          "title": "Fundamentals of Electrical Engineering",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 101",
+          "title": "Engineering Drawing",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 119",
+          "title": "Fundamentals of Chemicals and Process",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 133",
+          "title": "Electrical Machines and Installation",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 110",
+          "title": "Introduction to Geology and Geological Processes for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 103",
+          "title": "Fundamentals of Mining and Mineral Processing",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TW 152",
+          "title": "Welding and Fabrication",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TW 146",
+          "title": "Plumbing and Pipe Fittings Installation",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus and Differential Equations for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 106",
+          "title": "Strength of Materials I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 103",
+          "title": "Computer Aided Drafting",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 201",
+          "title": "Materials and Energy Balance",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 218",
+          "title": "Materials Technology I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 237",
+          "title": "Small-Scale Mining and Processing Techniques",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CH 240",
+          "title": "Physical Chemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 211",
+          "title": "Chemical Engineering Fluid Mechanics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CH 175",
+          "title": "Basic Inorganic Chemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 231",
+          "title": "Mineral Processing I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CH 271",
+          "title": "Chemistry Practical for Mineral Processing",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 219",
+          "title": "Materials Technology II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 240",
+          "title": "Metallurgical Thermodynamics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 200",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 331",
+          "title": "Mineral Processing II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MN 341",
+          "title": "Mine Transportation and Materials Handling",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 335",
+          "title": "Coal Processing and Utilization",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 336",
+          "title": "Mineral Process Analysis",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 311",
+          "title": "Metallic Mineral Deposits",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 333",
+          "title": "Hydrometallurgy",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 332",
+          "title": "Pyrometallurgy",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 350",
+          "title": "Mineral Processing Laboratory I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 351",
+          "title": "Technical and Communication Skills for Engineers",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 337",
+          "title": "Gemology",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 327",
+          "title": "Chemical Reaction Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 300",
+          "title": "Practical Training II**",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 371",
+          "title": "Uranium Processing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 372",
+          "title": "Extractive Metallurgy of Nickel",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MN 480",
+          "title": "Mineral Economics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 450",
+          "title": "Mineral Processing Laboratory II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 420",
+          "title": "Design and Operation of Mineral Processes",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 426",
+          "title": "Process Dynamics and Control",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 498",
+          "title": "Final Year Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MP 434",
+          "title": "Metallurgical Accounting",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 499",
+          "title": "Final Year Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 436",
+          "title": "Engineering Ethics and Professional Conduct",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 481",
+          "title": "Mine Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MN 410",
+          "title": "Mine Safety and Environment",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 400",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MP 473",
+          "title": "Process Mineralogy",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 476",
+          "title": "Extractive Metallurgy of Gold",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MP 440",
+          "title": "Solidification of Metallic Solutions",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "MP 400 Practical Training III: status missing in prospectus, set to Core"
+      ]
+    }
+  ]
+}

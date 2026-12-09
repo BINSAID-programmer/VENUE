@@ -1,0 +1,1112 @@
+{
+  "id": "udsm-2026-2027-coict-2",
+  "label": "UDSM Prospectus 2026/2027 - CoICT (2) (2 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "coict",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bsc-esc",
+      "name": "Bachelor of Science in Electronic Science and Communication",
+      "departmentId": "dept-ete",
+      "courses": [
+        {
+          "code": "DS 112",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 113",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 215",
+          "title": "Science Methods",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "DS 211",
+          "title": "Entrepreneurship",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 102",
+          "title": "Practicals in Electronics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 110",
+          "title": "Analogue Electronics I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 115",
+          "title": "Electromagnetics and Optics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IS 136",
+          "title": "Programming in C",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 100",
+          "title": "Foundation of Analysis",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 127",
+          "title": "Linear Algebra I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "BM 100",
+          "title": "Principles of Management and Administration",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CL 107",
+          "title": "Communication Skills for Scientists",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 101",
+          "title": "Technical Drawing, Laboratory and W/shop Administration",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 105",
+          "title": "Fundamentals of Computer Architecture",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 120",
+          "title": "Digital Electronics I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 120",
+          "title": "Analysis I: Functions of a Single Variable",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 240",
+          "title": "Industrial Training",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IS 138",
+          "title": "Social-Culture Implication of Information Technology",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 137",
+          "title": "Data Structure and Algorithms",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 211",
+          "title": "Analogue Electronics II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 212",
+          "title": "Analogue Electronics Practical",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EV 200",
+          "title": "Environmental Sciences",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PH 201",
+          "title": "Mathematical Methods I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 233",
+          "title": "Mathematical Statistics I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IS 245",
+          "title": "Operating Systems I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 262",
+          "title": "Compiler Technology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 271",
+          "title": "Computer Networks",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 202",
+          "title": "Quantum Electronics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 221",
+          "title": "Digital Electronics II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 222",
+          "title": "Digital Electronics Practicals",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IS 292",
+          "title": "Object-Oriented Programming Concepts",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 340",
+          "title": "Industrial Training II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IS 281",
+          "title": "Network Design and Administration",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 263",
+          "title": "Database Concepts",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 300",
+          "title": "Computer Aided Design and Analysis",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PH 202",
+          "title": "Mathematical Methods II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PH 213",
+          "title": "Electromagnetism II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MT 274",
+          "title": "Numerical Analysis I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MT 227",
+          "title": "Linear Algebra II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 310",
+          "title": "Electronics Instrumentation I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 334",
+          "title": "Signal Processing I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 318",
+          "title": "Electronics Control",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 399",
+          "title": "Projects in Electronics I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 304",
+          "title": "Microelectronics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 311",
+          "title": "Electronics Instrumentation II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 322",
+          "title": "Industrial Electronics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 316",
+          "title": "PC Interfacing Techniques",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 412",
+          "title": "Introduction to Wireless Communications",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 335",
+          "title": "Signal Processing II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 330",
+          "title": "Telecommunication I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 332",
+          "title": "Opto-Electronics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 314",
+          "title": "Microprocessor Theory and Practices",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 320",
+          "title": "Nuclear Electronics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 337",
+          "title": "High Frequency Communication System Design",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 411",
+          "title": "Microwave Communications",
+          "credits": 16,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EV 300",
+          "title": "Environmental Science II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 306",
+          "title": "VLSI Circuit Design",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 319",
+          "title": "Communication Systems Design",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 339",
+          "title": "Ultra-Fast Electronics Techniques",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 341",
+          "title": "Communication Digital Signal Processing",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 343",
+          "title": "Emerging Electronics and Communication Technologies",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 364",
+          "title": "IT Security",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 383",
+          "title": "Internet Applications and Programming",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TM 400",
+          "title": "Engineering Ethics and Professional Conduct",
+          "credits": 4,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MG 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "ES 399 appears twice in the prospectus (Projects in Electronics I Y3S1 Core / Projects in Electronics II Y3S2 Core): kept the first",
+        "ES 300 appears twice in the prospectus (Computer Aided Design and Analysis Y2S2 Elective / Computer Aided Design and Analysis Y3S1 Elective): kept the first",
+        "ES 322 appears twice in the prospectus (Industrial Electronics Y3S2 Core / Industrial Electronics Y3S1 Elective): kept the first"
+      ]
+    },
+    {
+      "programmeId": "bsc-telecom",
+      "name": "Bachelor of Science in Telecommunications Engineering",
+      "departmentId": "dept-ete",
+      "courses": [
+        {
+          "code": "DS 112",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 113",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CS 174",
+          "title": "Programming in C",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 171",
+          "title": "Computer Aided Drafting and Design (CADD)",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 173",
+          "title": "Introduction to Electrical Circuits",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 101",
+          "title": "Engineering Drawing",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non- Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CS 175",
+          "title": "Programming in Java",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 110",
+          "title": "Analogue Electronics I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 120",
+          "title": "Digital Electronics I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IS 171",
+          "title": "Introduction to Computer Networks",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus & Diff. Eq. for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 101",
+          "title": "Introduction to Telecommunication",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 172",
+          "title": "Workshop Training",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 213",
+          "title": "Electronics Measurements and Instrumentation I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IS 274",
+          "title": "Object Oriented Analysis and Design",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IS 158",
+          "title": "Computer Hardware and System Maintenance",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CS 243",
+          "title": "Computer Network Design and Administration",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 253",
+          "title": "Engineering Electromagnetics I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 211",
+          "title": "Analogue Electronics II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ES 212",
+          "title": "Analogue Electronics Practical",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CS 234",
+          "title": "Object-Oriented Programming in Java",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 221",
+          "title": "Digital Electronics II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 222",
+          "title": "Digital Electronics Practical",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 231",
+          "title": "Fundamentals of Signals and Systems",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 254",
+          "title": "Engineering Electromagnetics II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CS 323",
+          "title": "Control Systems Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TE 331",
+          "title": "Principles of Analogue Telecommunications",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TE 380",
+          "title": "Digital Signal Processing (DSP)",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TE 332",
+          "title": "Principles of Digital Telecommunications",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 339",
+          "title": "Telecommunication Switching and Transmission",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 334",
+          "title": "Information Theory",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 371",
+          "title": "Introduction to Research Methods",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ES 324",
+          "title": "System Design and Implementation",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CS 348",
+          "title": "Network Switching and Routing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "EE 313",
+          "title": "Power Electronics I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 313",
+          "title": "Analogue Electronics III",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 312",
+          "title": "Digital Electronics III",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 441",
+          "title": "High Speed Network Technologies",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 336",
+          "title": "Satellite Communications",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 337",
+          "title": "Tele-traffic Engineering",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IE 354",
+          "title": "Engineering Project Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 238",
+          "title": "Mobile Applications Development",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 353",
+          "title": "Micro Computer Systems I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "EE 314",
+          "title": "Power Electronics II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 342",
+          "title": "LAN Switching",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ES 326",
+          "title": "Microelectronics I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 335",
+          "title": "Introduction to Analogue Filters",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 338",
+          "title": "Mobile Web Communication Services",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "DP 471",
+          "title": "Electrical Safety & Maintenance",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TE 411",
+          "title": "Microwave Communication",
+          "credits": 16,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TE 413",
+          "title": "Introduction to Telecommunications Networks",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TE 441",
+          "title": "Analogue Electronics for Engineers III",
+          "credits": 16,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TM 400",
+          "title": "Engineering Ethics and Professional Conduct",
+          "credits": 4,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TM 330",
+          "title": "General Engineering Procedures",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MG 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 412",
+          "title": "Introduction to Wireless Communication",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 442",
+          "title": "Digital Electronics for Engineers III",
+          "credits": 16,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TE 499",
+          "title": "Final Project",
+          "credits": 24,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CS 421",
+          "title": "Control Systems Engineering III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "DP 421",
+          "title": "Electrical Insulating Materials",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MG 440",
+          "title": "Engineering Economics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MG 441",
+          "title": "Human Resources Management",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 480",
+          "title": "Digital Signal Processing (DSP)",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 452",
+          "title": "Microcomputer Systems III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 471",
+          "title": "Introduction to VLSI",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 481",
+          "title": "Television Engineering",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "CS 441 appears twice in the prospectus (High Speed Network Technologies Y3S2 Elective / Wide Area Networks Y4S1 Elective): kept the first"
+      ]
+    }
+  ]
+}

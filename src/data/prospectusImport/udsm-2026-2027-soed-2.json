@@ -1,0 +1,332 @@
+{
+  "id": "udsm-2026-2027-soed-2",
+  "label": "UDSM Prospectus 2026/2027 - SoED (2) (1 programme)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "soed",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bed-ece",
+      "name": "Bachelor of Education in Early Childhood Education",
+      "departmentId": "dept-epcs",
+      "courses": [
+        {
+          "code": "EP 100",
+          "title": "Introduction to Psychology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CT 102",
+          "title": "Computer Literacy for Teachers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 102",
+          "title": "Methods of Studying Young Children’s Behaviour",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 103",
+          "title": "Human Development and Learning",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 124",
+          "title": "Foundations of Early Childhood Education",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EF 100",
+          "title": "Principles of Education",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 101",
+          "title": "Introduction to Educational Psychology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 125",
+          "title": "Early Childhood Education Practicum",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 112",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CT 100",
+          "title": "Introduction to Teaching",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CT 101",
+          "title": "Teaching Practice I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 113",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CT 200",
+          "title": "Principles of Curriculum Development and Teaching",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CT 201",
+          "title": "Educational Media and Technology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 200",
+          "title": "Human Development and School Learning",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 201",
+          "title": "Introduction to Social Psychology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 221",
+          "title": "Parenting Education",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 222",
+          "title": "Management of Early Childhood Educational Institutions",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 224",
+          "title": "Monitoring and Measurement of Childhood Development Processes",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EF 200",
+          "title": "History of Education in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CT 202",
+          "title": "Teaching Practice II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EA 300",
+          "title": "Management of Education and School Administration",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 300",
+          "title": "Educational Management and Evaluation",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 302",
+          "title": "Research Methods in Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 305",
+          "title": "Introduction to Gender Psychology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 307",
+          "title": "Psychology of Exceptionalities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 308",
+          "title": "Early Childhood Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 320",
+          "title": "Early Childhood Screening and Assessment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EF 303",
+          "title": "Professionalism and Ethics in Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 321",
+          "title": "Communication Methods in Early Childhood",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 322",
+          "title": "Pre-Literacy Development and Learning",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 323",
+          "title": "Childhood Development, Health and Nutrition",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EP 301",
+          "title": "Educational Statistics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EP 309",
+          "title": "Psychological Testing and Assessment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AE 301",
+          "title": "Human Rights Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EF 300",
+          "title": "Philosophy of Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EF 301",
+          "title": "Sociology of Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EF 302",
+          "title": "Comparative and International Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "EP 308 appears twice in the prospectus (Early Childhood Education Y3S1 Core / Early Childhood Education Y3S2 Elective): kept the first"
+      ]
+    }
+  ]
+}
