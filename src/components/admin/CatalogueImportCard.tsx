@@ -53,7 +53,7 @@ export const CatalogueImportCard: React.FC = () => {
   const [bundleId, setBundleId] = useState(BUNDLES[0].id);
   const [bundle, setBundle] = useState<ProspectusBundle | null>(null);
   const [preview, setPreview] = useState<ProspectusPreview | null>(null);
-  const [busy, setBusy] = useState<'check' | 'import' | 'hide' | null>(null);
+  const [busy, setBusy] = useState<'check' | 'import' | 'hide' | 'dedupe' | null>(null);
   const [progress, setProgress] = useState<[number, number] | null>(null);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
 
@@ -109,6 +109,36 @@ export const CatalogueImportCard: React.FC = () => {
       setMessage({ ok: res.failed === 0, text: `${res.hidden} old courses hidden${res.failed ? `, ${res.failed} failed — run again` : ''}.` });
     } catch (e: any) {
       setMessage({ ok: false, text: e?.message || 'Could not hide old courses.' });
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  // Same course stored twice in one programme under an old and a new code (e.g. DS 112 and DS 114): across ALL colleges at once.
+  const removeDuplicates = async () => {
+    setBusy('dedupe');
+    setMessage(null);
+    try {
+      const all = await Promise.all(BUNDLES.map((b) => b.load()));
+      const dups = await adminCatalogueService.findDuplicateCourses(all);
+      if (dups.length === 0) {
+        setMessage({ ok: true, text: 'No duplicate courses found in any programme.' });
+        return;
+      }
+      const list = dups
+        .slice(0, 40)
+        .map((d) => `${d.programmeId}: ${d.code} (${d.title}) -> keep ${d.keptCode}`)
+        .join('\n');
+      if (
+        !window.confirm(
+          `Found ${dups.length} duplicate courses in ${new Set(dups.map((d) => d.programmeId)).size} programmes (same course, same year and semester, old code).\n\nThe copy from the newest Prospectus stays. The old copy is hidden, not deleted:\n\n${list}${dups.length > 40 ? '\n...' : ''}`
+        )
+      )
+        return;
+      const res = await adminCatalogueService.hideStaleProspectusCourses(dups);
+      setMessage({ ok: res.failed === 0, text: `${res.hidden} duplicate courses hidden${res.failed ? `, ${res.failed} failed - run again` : ''}.` });
+    } catch (e: any) {
+      setMessage({ ok: false, text: e?.message || 'Could not check for duplicates.' });
     } finally {
       setBusy(null);
     }
@@ -170,6 +200,14 @@ export const CatalogueImportCard: React.FC = () => {
         className="w-full py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-xs font-bold text-slate-100 cursor-pointer disabled:opacity-40"
       >
         {busy === 'hide' ? <Loader2 className="w-4 h-4 animate-spin mx-auto" /> : '3. Hide old courses not in Prospectus'}
+      </button>
+
+      <button
+        onClick={removeDuplicates}
+        disabled={busy !== null}
+        className="w-full py-2.5 rounded-xl bg-amber-600/90 hover:bg-amber-500 text-xs font-bold text-white cursor-pointer disabled:opacity-40"
+      >
+        {busy === 'dedupe' ? <Loader2 className="w-4 h-4 animate-spin mx-auto" /> : '4. Remove duplicate courses (all colleges)'}
       </button>
 
       {message && (

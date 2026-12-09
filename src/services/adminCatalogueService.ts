@@ -4227,6 +4227,101 @@ class AdminCatalogueService {
     return out;
   }
 
+  /**
+   * Finds the SAME course stored twice in one programme under different codes (a renumbered course,
+   * e.g. DS 112 and DS 114 "Development Perspectives I"). For each programme the newest Prospectus
+   * among the given bundles decides which copy stays; only copies with the same title, year and semester
+   * that are NOT in that Prospectus are returned. Courses that are unique are never touched.
+   */
+  async findDuplicateCourses(
+    bundles: ProspectusBundle[]
+  ): Promise<
+    Array<{
+      programmeId: string;
+      code: string;
+      title: string;
+      keptCode: string;
+      yearOfStudy: number;
+      semester: number;
+      docIds: string[];
+    }>
+  > {
+    const norm = (c: string) => String(c || '').toUpperCase().replace(/[\s_-]+/g, ' ').trim();
+    const normTitle = (t: string) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+    // Newest Prospectus per programme decides what the current course list is.
+    const newest = new Map<string, { intake: string; keep: Map<string, { title: string; year: number; sem: number }> }>();
+    for (const b of bundles) {
+      for (const p of b.programmes) {
+        const cur = newest.get(p.programmeId);
+        const mine = p.courses.map((c) => [norm(c.code), { title: c.title, year: c.yearOfStudy, sem: c.semester }] as const);
+        if (!cur || b.intake > cur.intake) {
+          newest.set(p.programmeId, { intake: b.intake, keep: new Map(mine) });
+        } else if (b.intake === cur.intake) {
+          mine.forEach(([k, v]) => cur.keep.set(k, v)); // same intake in two files: both count
+        }
+      }
+    }
+
+    const out: Array<{ programmeId: string; code: string; title: string; keptCode: string; yearOfStudy: number; semester: number; docIds: string[] }> = [];
+    for (const [programmeId, info] of newest) {
+      type Entry = { code: string; title: string; year: number; sem: number; docIds: string[] };
+      const entries = new Map<string, Entry>();
+
+      let removed = new Set<string>();
+      let live: Array<{ id: string; data: any }> = [];
+      try {
+        const markers = await this.queryBothDatabases('programme_courses', (col) =>
+          query(col, where('programmeId', '==', programmeId))
+        );
+        removed = new Set(
+          markers.filter((m) => (m.data as any)?.deleted === true && (m.data as any)?.code).map((m) => norm((m.data as any).code))
+        );
+        live = (await this.queryBothDatabases('catalogue_courses', (col) =>
+          query(col, where('programmeId', '==', programmeId))
+        )) as any;
+      } catch {
+        continue; // cannot read this programme right now: leave it alone
+      }
+
+      for (const r of AUDITED_COURSE_RECORDS as any[]) {
+        if (String(r.programmeId).toLowerCase() !== programmeId) continue;
+        const code = norm(r.code || r.courseCode);
+        if (!code || removed.has(code)) continue;
+        entries.set(code, { code, title: String(r.title || r.courseTitle || ''), year: Number(r.yearOfStudy ?? r.year), sem: Number(r.semester), docIds: [] });
+      }
+      for (const d of live) {
+        const data = d.data as any;
+        if (data?.deleted === true || data?.active === false) continue;
+        const code = norm(data.code || data.courseCode);
+        if (!code) continue;
+        const e = entries.get(code) || { code, title: '', year: 0, sem: 0, docIds: [] };
+        e.title = String(data.title || data.courseTitle || e.title);
+        e.year = Number(data.yearOfStudy ?? data.year ?? e.year);
+        e.sem = Number(data.semester ?? e.sem);
+        e.docIds.push(d.id);
+        entries.set(code, e);
+      }
+
+      const groups = new Map<string, Entry[]>();
+      for (const e of entries.values()) {
+        if (!e.title) continue;
+        const k = `${normTitle(e.title)}|${e.year}|${e.sem}`;
+        (groups.get(k) || groups.set(k, []).get(k)!).push(e);
+      }
+      for (const g of groups.values()) {
+        if (g.length < 2) continue;
+        const keepers = g.filter((e) => info.keep.has(e.code));
+        if (keepers.length !== 1) continue; // no clear current copy: leave for a human
+        for (const e of g) {
+          if (e.code === keepers[0].code || info.keep.has(e.code)) continue;
+          out.push({ programmeId, code: e.code, title: e.title, keptCode: keepers[0].code, yearOfStudy: e.year, semester: e.sem, docIds: e.docIds });
+        }
+      }
+    }
+    return out;
+  }
+
   /** Hides stale courses (never deletes): stored docs get deleted:true/active:false, built-ins get removal markers. */
   async hideStaleProspectusCourses(
     stale: Array<{ programmeId: string; code: string; yearOfStudy: number; semester: number; docIds: string[]; duplicateOnly?: boolean }>
