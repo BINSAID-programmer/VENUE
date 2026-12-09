@@ -4322,6 +4322,31 @@ class AdminCatalogueService {
     return out;
   }
 
+  /**
+   * The old built-in catalogue filled many programmes with MADE-UP courses whose title is a template
+   * wrapped around the programme's own name ("Foundation of Bachelor of Arts in Anthropology I",
+   * "Senior Seminar in ..."). They are not in any Prospectus. Returns them for the given programmes
+   * (callers pass only programmes that now have real Prospectus courses, so no programme is left empty).
+   */
+  findMadeUpCourses(
+    programmeIds: Set<string>
+  ): Array<{ programmeId: string; code: string; title: string; yearOfStudy: number; semester: number; docIds: string[] }> {
+    const norm = (c: string) => String(c || '').toUpperCase().replace(/[\s_-]+/g, ' ').trim();
+    const flat = (t: string) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const names = new Map<string, string>();
+    for (const p of AUDITED_PROGRAMMES as any[]) names.set(String(p.id).toLowerCase(), flat(p.name));
+    const out: Array<{ programmeId: string; code: string; title: string; yearOfStudy: number; semester: number; docIds: string[] }> = [];
+    for (const r of AUDITED_COURSE_RECORDS as any[]) {
+      const pid = String(r.programmeId).toLowerCase();
+      if (!programmeIds.has(pid)) continue;
+      const pname = names.get(pid);
+      const title = String(r.title || r.courseTitle || '');
+      if (!pname || !flat(title).includes(pname)) continue;
+      out.push({ programmeId: pid, code: norm(r.code || r.courseCode), title, yearOfStudy: Number(r.yearOfStudy ?? r.year), semester: Number(r.semester), docIds: [] });
+    }
+    return out;
+  }
+
   /** Hides stale courses (never deletes): stored docs get deleted:true/active:false, built-ins get removal markers. */
   async hideStaleProspectusCourses(
     stale: Array<{ programmeId: string; code: string; yearOfStudy: number; semester: number; docIds: string[]; duplicateOnly?: boolean }>
