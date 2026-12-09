@@ -157,6 +157,8 @@ const STUDY_QUICK_ACTIONS: Array<{
   { id: 'show_formula', label: 'Show formula' },
   { id: 'ask_question', label: 'Ask me a question' },
   { id: 'test_understanding', label: 'Test my understanding' },
+  { id: 'teach_back', label: "I'll explain it" },
+  { id: 'exam_traps', label: 'Exam traps' },
   { id: 'show_diagram', label: 'Show diagram' },
   { id: 'next_subtopic', label: 'Next subtopic' },
   { id: 'summarize_learned', label: 'Summarize what we learned' },
