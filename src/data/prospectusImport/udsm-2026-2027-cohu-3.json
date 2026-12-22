@@ -1,0 +1,332 @@
+{
+  "id": "udsm-2026-2027-cohu-3",
+  "label": "UDSM Prospectus 2026/2027 - CoHU (3) (1 programme)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "cohu",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "ba-history",
+      "name": "Bachelor of Arts in History",
+      "departmentId": "dept-history",
+      "courses": [
+        {
+          "code": "HI 129",
+          "title": "Introduction to Archives",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 131",
+          "title": "Historical Concepts, Sources and Writing",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 133",
+          "title": "History of Archives and Records Management in Tanzania",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AS 102",
+          "title": "Introduction to Social Science Research Methods",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 100",
+          "title": "Introduction to Archaeology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 103",
+          "title": "Capitalism and Imperialism in World History",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 102",
+          "title": "Survey of World History to ca. 1500",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 130",
+          "title": "African History to ca.1880",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 134",
+          "title": "History of Archiving",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 136",
+          "title": "Ethics and Laws Governing Archives and Records Management",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 207",
+          "title": "Principles of Archiving and Records Management",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 241",
+          "title": "African History from 1880 to the 1950s",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 245",
+          "title": "History of Tanzania to ca 1960",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 273",
+          "title": "Research Methods in the Historical Scholarship",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 211",
+          "title": "Records Keeping and the Politics of Knowledge Creation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 224",
+          "title": "Tanzania and the History of Liberation Struggles",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 246",
+          "title": "African History Since Independence",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 270",
+          "title": "Health, Disease and Healing in African History",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 264",
+          "title": "Africa and World Religions",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 272",
+          "title": "Science and Technology in World History",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HU 301",
+          "title": "Entrepreneurship and Innovation in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 301",
+          "title": "Collection, Conservation and Security of Archival Records",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 308",
+          "title": "Theory and Practice in Archival Research",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 260",
+          "title": "Philosophies and Methodologies of History",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 368",
+          "title": "Oral Histories in Tanzania: Theory",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 345",
+          "title": "Modern History of Tanzania from 1961 to the Present",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 306",
+          "title": "Archives, Records and Governments",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 350",
+          "title": "Nation Building in Post-colonial Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 352",
+          "title": "Comparative Industrialization in World History",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 367",
+          "title": "Population and Urban History of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 380",
+          "title": "Evolution of Ethnic Identities in Tanzania",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 354",
+          "title": "History of African Diaspora",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 366",
+          "title": "Topics in African Environmental History",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 204",
+          "title": "Creation and Maintenance of Archives for Public and Private Institutions",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 210",
+          "title": "Changing Technologies in Archival Documentation and Records Management",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 336",
+          "title": "Regional Economic Integration and Contemporary Diplomacy in Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: HI 2017 The Science of Organizing Records (code looks mistyped) and HI 229 Etiquette, Protocol and Decorum (no credits in the PDF)"
+      ]
+    }
+  ]
+}
