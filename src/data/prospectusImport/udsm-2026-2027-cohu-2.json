@@ -1,6 +1,6 @@
 {
   "id": "udsm-2026-2027-cohu-2",
-  "label": "UDSM Prospectus 2026/2027 - CoHU (2) (2 programmes)",
+  "label": "UDSM Prospectus 2026/2027 - CoHU (2) (4 programmes)",
   "intake": "2026/2027",
   "universityId": "udsm",
   "academicUnitId": "cohu",
@@ -674,6 +674,666 @@
           "semester": 2,
           "status": "Elective"
         }
+      ]
+    },
+    {
+      "programmeId": "ba-music",
+      "name": "Bachelor of Arts in Music",
+      "departmentId": "dept-creative-arts",
+      "courses": [
+        {
+          "code": "DS 114",
+          "title": "Development Perspective I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Arts and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 100",
+          "title": "Creative Arts and Society",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 121",
+          "title": "Fundamentals of Music",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 122",
+          "title": "Piano Instruction",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 123",
+          "title": "Music Technology I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 141",
+          "title": "Fundamentals of Film",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspective II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 125",
+          "title": "Music Theory I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 126",
+          "title": "Selected Instruments I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 127",
+          "title": "Music Technology II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 128",
+          "title": "Foundations in Ethnomusicology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 144",
+          "title": "Cinematography",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 200",
+          "title": "Arts Communicationn and Social Mobilization",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 221",
+          "title": "Music Theory II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 222",
+          "title": "Selected Instrument II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 224",
+          "title": "Music Cultures of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 228",
+          "title": "Ngoma performance",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 223",
+          "title": "Music Technology III",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 244",
+          "title": "Cinematography II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HU 299",
+          "title": "Practical Training in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 229",
+          "title": "Music Culture of Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 225",
+          "title": "Music Theory III",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 226",
+          "title": "Selected Instrument III",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 227",
+          "title": "Music Technology and Production",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 246",
+          "title": "Film Sound",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HU 301",
+          "title": "Entrepreneurship and Innovation in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 300",
+          "title": "Management and Marketing of the Creative Arts",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 321",
+          "title": "Composition and Arranging",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 322",
+          "title": "Music Ensemble",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 323",
+          "title": "Sound Design",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 390",
+          "title": "Research in the Creative Arts",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 301",
+          "title": "Creative Art and Tourism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 302",
+          "title": "Creative Arts and Gender",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 324",
+          "title": "Music Documentation and Archiving",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 329",
+          "title": "Music Cultures of the World",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 327",
+          "title": "Project in Music Technology, Production and Sound Design",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Year Two rows were mislabelled as First Year in the PDF text; placed by the Year Two Semester I/II headings"
+      ]
+    },
+    {
+      "programmeId": "ba-theatre",
+      "name": "Bachelor of Arts in Theatre Arts",
+      "departmentId": "dept-creative-arts",
+      "courses": [
+        {
+          "code": "DS 114",
+          "title": "Development Studies I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for the Humanities and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 100",
+          "title": "Creative Arts and Society",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 130",
+          "title": "Theatre Arts History I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 135",
+          "title": "Play Writing I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 139",
+          "title": "Theatre for Children and Young People",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Studies II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 133",
+          "title": "Acting I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 136",
+          "title": "Applied Theatre",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 132",
+          "title": "Play Production and Design I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 137",
+          "title": "Radio Drama I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 200",
+          "title": "Art Communication and Social Mobilization",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 230",
+          "title": "Theatre Arts History II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 234",
+          "title": "Directing I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 236",
+          "title": "Theatre and Drama in Education",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 231",
+          "title": "Dance I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 235",
+          "title": "Play Writing II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 228",
+          "title": "Ngoma Performance",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 224",
+          "title": "Music Cultures of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HU 299",
+          "title": "Practical Training in Humanities",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 238",
+          "title": "Stand-up Comedy and Storytelling Performance I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 237",
+          "title": "Directing II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 232",
+          "title": "Dance II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 239",
+          "title": "Drama Therapy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 233",
+          "title": "Acting II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 241",
+          "title": "Screenplay Writing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 215",
+          "title": "Studies in African Arts",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 229",
+          "title": "Music Culture of Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 300",
+          "title": "Management and Marketing of the Creative Arts",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 390",
+          "title": "Research in the Creative Arts",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 330",
+          "title": "Theatre Arts History III",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HU 301",
+          "title": "Entrepreneurship and Innovation in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CR 331",
+          "title": "Dance III",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 332",
+          "title": "Play Production and Design II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 336",
+          "title": "Theatre for Development (TfD)",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 301",
+          "title": "Creative Arts and Tourism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 302",
+          "title": "Creative Arts and Gender",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 345",
+          "title": "Film for Development",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CR 348",
+          "title": "Television Drama",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 337",
+          "title": "Radio Drama II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 338",
+          "title": "Stand-up Comedy and Storytelling Performance II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Year 2 has two specialisations (Community Theatre; Theatre and Performance). Shown once: courses specific to one specialisation (CR 236, CR 239, CR 231, CR 233) are marked Elective"
       ]
     }
   ]
