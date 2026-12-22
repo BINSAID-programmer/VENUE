@@ -1,0 +1,268 @@
+{
+  "id": "udsm-2026-2027-udbs-3",
+  "label": "UDSM Prospectus 2026/2027 - UDBS (3) (1 programme)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "udbs",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bcom-finance",
+      "name": "Bachelor of Commerce in Finance",
+      "departmentId": "dept-finance",
+      "courses": [
+        {
+          "code": "AC 100",
+          "title": "Principles of Accounting I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 100",
+          "title": "Principles of Microeconomic Analysis",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 103",
+          "title": "Principles of Finance",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 104",
+          "title": "Quantitative Mathematics and Statistics in Finance",
+          "credits": 15,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 101",
+          "title": "Principles of Macroeconomics Analysis",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 105",
+          "title": "Programming for Finance",
+          "credits": 15,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 106",
+          "title": "Financial Management",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MK 103",
+          "title": "Business Communications",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 213",
+          "title": "Financial Econometrics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 214",
+          "title": "Financial Analysis",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 229",
+          "title": "Entrepreneurial Finance",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AC 206",
+          "title": "Financial Reporting",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AC 104",
+          "title": "Cost Accounting",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "FN 215",
+          "title": "Financial Modelling",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 216",
+          "title": "Advanced Financial Econometrics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 217",
+          "title": "Financial Technology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 322",
+          "title": "Business Ethics and Finance Professional",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GM 200",
+          "title": "Business Law",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AC 205",
+          "title": "Introduction to Auditing and Assurance",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AC 207",
+          "title": "Income Taxation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "FN 330",
+          "title": "Alternative and Responsible Investment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 332",
+          "title": "Behavioural Finance",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 333",
+          "title": "Industrial Attachment",
+          "credits": 36,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 302",
+          "title": "Security Analysis and Portfolio Management",
+          "credits": 15,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 328",
+          "title": "International Finance",
+          "credits": 15,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 329",
+          "title": "Fixed Income Securities and Markets",
+          "credits": 15,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FN 331",
+          "title": "Derivative and Risk Management",
+          "credits": 15,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AC 301",
+          "title": "Indirect Taxes",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AC 305",
+          "title": "Advanced Auditing and Assurance Services",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Prospectus gives units, not credits (some are 15 and 36). Left out: FN 20X Financial Markets and Institutions (code printed as FN 20X) and FN 250 Financial Literacy (no credits). FN 216 title \"Advanced Financial Econometric\" corrected to Econometrics; FN 322 title wraps onto a second line in the PDF and is copied as printed"
+      ]
+    }
+  ]
+}
