@@ -1,0 +1,268 @@
+{
+  "id": "udsm-2026-2027-udsol",
+  "label": "UDSM Prospectus 2026/2027 - UDSoL (1 programme)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "udsol",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "ba-law-enforcement",
+      "name": "Bachelor of Arts in Law Enforcement",
+      "departmentId": "dept-public-law",
+      "courses": [
+        {
+          "code": "LWE 103",
+          "title": "Legal Method",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 106",
+          "title": "Criminal Procedure",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 101",
+          "title": "Public Administration and Law Enforcement",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 109",
+          "title": "Communication Skills for Lawyers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 102",
+          "title": "Psychosocial Studies I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 100",
+          "title": "Constitutional Law I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 103",
+          "title": "Public Ethics and Law Enforcement",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LWE 105",
+          "title": "Administrative Law",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 104",
+          "title": "Psychosocial Studies II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 200",
+          "title": "Leadership in Law Enforcement",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 476",
+          "title": "International Humanitarian Law",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 204",
+          "title": "Research Methodology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 209",
+          "title": "Law of Evidence II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 202",
+          "title": "Public Health and Environment",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 208",
+          "title": "Basic Statistics and Law Enforcement",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LW 456",
+          "title": "Law of the Child",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LW 470",
+          "title": "Human Rights Law",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 205",
+          "title": "Logistics and Law Enforcement",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LW 204",
+          "title": "Law of Evidence I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 300",
+          "title": "Techno-mathematics in Law Enforcement",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 301",
+          "title": "Trans-national Crimes Law",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 302",
+          "title": "Communication Technology in Law Enforcement",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 303",
+          "title": "Security Procedures & Firearms Management",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 304",
+          "title": "Legal Aspects of Community Engagement",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LE 305",
+          "title": "Dissertation",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LWE 463",
+          "title": "Criminology and Penology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LWE 106",
+          "title": "Criminal Law and Procedure II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 306",
+          "title": "International Law Enforcement",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 307",
+          "title": "Law Enforcement Intelligence and Application",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LE 308",
+          "title": "Forensic Science and Law Enforcement",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        }
+      ],
+      "needsReview": [
+        "Left out: LE 400 \"Series from list of optional courses\" and LE 415 placeholders (optional courses are announced by the Dean each year); LWE 109 (same as LW 109 Communication Skills for Lawyers); LW 102 Criminal Law (credits missing in the PDF). LE 104 Psychosocial Studies II is listed in both semesters: kept in Semester 2"
+      ]
+    }
+  ]
+}
