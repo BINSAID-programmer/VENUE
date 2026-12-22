@@ -1,0 +1,1000 @@
+{
+  "id": "udsm-2026-2027-coss-2",
+  "label": "UDSM Prospectus 2026/2027 - CoSS (2) (2 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "coss",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "ba-anthropology",
+      "name": "Bachelor of Arts in Anthropology",
+      "departmentId": "dept-sociology",
+      "courses": [
+        {
+          "code": "AS 102",
+          "title": "Introduction to Social Science Research Methods",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 100",
+          "title": "Introduction to Anthropology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 101",
+          "title": "Introduction to Anthropological Methods",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 104",
+          "title": "The Anthropology of Magic, Witchcraft and Rituals",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Arts and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AS 103",
+          "title": "Introduction to Quantitative Research Methods",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 110",
+          "title": "Introduction to Anthropological Theories",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 102",
+          "title": "Introduction to Kinship, Sex and Gender",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SO 115",
+          "title": "Introduction to Culture and Society",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 118",
+          "title": "Introduction to Cultural Anthropology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 111",
+          "title": "Human Anthropology and Human Evolution",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 112",
+          "title": "Nomadic and Pastoral Societies in East Africa",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 202",
+          "title": "Introduction to Medical Anthropology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 250",
+          "title": "Contemporary Anthropological Theories",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 251",
+          "title": "Ethnography as a Research Method",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 253",
+          "title": "Introdution to Gender and Anthropology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SO 253",
+          "title": "Quantitative Research Methods",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SO 258",
+          "title": "Family and Gender Relations: A Sociological Perspective",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 250",
+          "title": "Financial Literacy",
+          "credits": 0,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 225",
+          "title": "Cultural Ecology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 226",
+          "title": "Introduction to Environmental Anthropology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 227",
+          "title": "Land Tenure and Water Tenure in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 228",
+          "title": "Mining and Conflict in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 235",
+          "title": "Introduction to Political Anthropology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 236",
+          "title": "Ethnicity, Identity and Politics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 237",
+          "title": "Conflict and Religion in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 238",
+          "title": "Pre-Industrial and Colonial Wars",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 239",
+          "title": "The Matrilineal Peoples of South Eastern Tanzania",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 220",
+          "title": "Urban Health",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 221",
+          "title": "Introduction to Gerontology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SO 284",
+          "title": "Qualitative Research Methods",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PTC 299",
+          "title": "Practical Training for Social Science",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 222",
+          "title": "The Anthropology of Hunger and Malnutrition in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 223",
+          "title": "Anthropology of Religion",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 224",
+          "title": "Sexuality and Reproductive Health",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 229",
+          "title": "People, the Environment and Development",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 230",
+          "title": "Environmental Resource Use and Management",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 231",
+          "title": "Environment, Social Monitoring and Assessment",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 232",
+          "title": "Horticultural and Peasant Communities in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 240",
+          "title": "The New Social movements in Urban Areas",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 241",
+          "title": "Culture and Politics in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 233",
+          "title": "Urbanization in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 243",
+          "title": "Introduction to Linguistic Anthropology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 300",
+          "title": "Ethnographic Research and Writing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 301",
+          "title": "Ageing, Health and Care",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SO 346",
+          "title": "Social Problems of Urbanization",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SO 393",
+          "title": "Society, Culture and Health",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SO 397",
+          "title": "Community Development, Theory and Practices",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 399",
+          "title": "Dissertation++",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 302",
+          "title": "Political Ecology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 398",
+          "title": "Anthropology of Development",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 304",
+          "title": "Migration and the Diaspora",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AT 303",
+          "title": "Primate Evolution",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SO 396",
+          "title": "Rural Cooperation in Tanzania",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 320",
+          "title": "Global Health from an Anthropological Perspectives",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 321",
+          "title": "Emerging Social Problems",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 395",
+          "title": "Anthropological Aspects of East African Population",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SO 384",
+          "title": "Occupation, Health and Safety",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 323",
+          "title": "The Anthropology of Poverty in East Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AT 324",
+          "title": "Children and Youth in Contemporary Ethnography",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SO 385",
+          "title": "Human Ecology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 329",
+          "title": "The Anthropology of Fishing Communities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 306",
+          "title": "People and Cultures in East Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AT 327",
+          "title": "Hunters and Gatherers in East Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "AT 250 appears twice in the prospectus (Contemporary Anthropological Theories Y2S1 Core / Contemporary Anthropologicasl Theories Y2S1 Core): kept the first",
+        "SO 346 appears twice in the prospectus (Social Problems of Urbanization Y3S1 Core / Social Problems and Urbanization Y3S1 Elective): kept the first",
+        "SO 397 appears twice in the prospectus (Community Development, Theory and Practices Y3S1 Core / Community Development, Theories and Practices Y3S1 Elective): kept the first",
+        "AT 323 appears twice in the prospectus (The Anthropology of Poverty in East Africa Y3S2 Elective / Anthropology of Poverty in East Africa Y3S2 Elective): kept the first",
+        "AT 323 appears twice in the prospectus (The Anthropology of Poverty in East Africa Y3S2 Elective / Anthropology of Poverty in East Africa Y3S2 Core): kept the first",
+        "SO 398 and SO 395 are the same courses as AT 398 and AT 395 (listed twice under two codes): kept the AT codes only"
+      ]
+    },
+    {
+      "programmeId": "ba-library",
+      "name": "Bachelor of Arts in Library and Information Studies",
+      "departmentId": "dept-info-studies",
+      "courses": [
+        {
+          "code": "LS 100",
+          "title": "Introduction n to Library and Information Studies",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 101",
+          "title": "ICT and its Applications I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 102",
+          "title": "Information Literacy Skills",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 112",
+          "title": "Collection Development and Management",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Arts and Social Sciences",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 104",
+          "title": "Information Resources and Services",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 105",
+          "title": "ICT and its Applications II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 106",
+          "title": "Principles of Organisation of Knowledge",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 107",
+          "title": "Information and Society",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 108",
+          "title": "Customer Care",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 109",
+          "title": "Practical Training",
+          "credits": 0,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 113",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 200",
+          "title": "Information and Communication Theory",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 203",
+          "title": "Qualitative Research Methods in Information Science",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 204",
+          "title": "Records Management and Archives Administration I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 210",
+          "title": "Digital Libraries",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 220",
+          "title": "Organization of Knowledge I: Cataloguing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 211",
+          "title": "Networking",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 213",
+          "title": "Digital Media and Society",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "DS 211",
+          "title": "Entrepreneurship, SME and Development",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CT 201",
+          "title": "Educational Media and Society",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "FN 250",
+          "title": "Financial Literacy",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 206",
+          "title": "Systems Analysis, Design and Evaluation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 208",
+          "title": "Quantitative Research Methods in Information Science",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 209",
+          "title": "Marketing of Library and Information Services",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 218",
+          "title": "Archives Administration",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 224",
+          "title": "Organization of Knowledge II: Classification",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PTC 299",
+          "title": "Practical Training for Social Science",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 212",
+          "title": "Information Services to Users with Special Needs",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 214",
+          "title": "Book Publishing",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "IS 258",
+          "title": "PC Maintenance",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 210",
+          "title": "Editing, layout and graphics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 301",
+          "title": "Database Management Systems",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 302",
+          "title": "Management of Libraries and Information Centres",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 303",
+          "title": "Organization of Knowledge III",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 304",
+          "title": "Legal and Professional Ethics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 309",
+          "title": "Preservation and Conservation of Library Resources",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LS 316",
+          "title": "Research Data Management",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 399",
+          "title": "Independent Study/Research Project",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 353",
+          "title": "Geographical Information System",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 303",
+          "title": "Introduction to Museum Studies",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 305",
+          "title": "New Media Technologies",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 305",
+          "title": "Information User Studies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 306",
+          "title": "Multimedia Librarianship",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 307",
+          "title": "Knowledge Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 308",
+          "title": "Management of Electronic Resources",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 310",
+          "title": "Automation of Library and Information Systems",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LS 312",
+          "title": "Public Librarianship",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 314",
+          "title": "Information, Knowledge and Entrepreneurship",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 318",
+          "title": "Website Designing for Libraries",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "LS 319",
+          "title": "Digital Content Creation",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 301",
+          "title": "Entrepreneurship Development",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 326",
+          "title": "Marketing of Services",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    }
+  ]
+}
