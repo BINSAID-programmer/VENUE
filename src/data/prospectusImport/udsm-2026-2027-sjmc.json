@@ -1,0 +1,976 @@
+{
+  "id": "udsm-2026-2027-sjmc",
+  "label": "UDSM Prospectus 2026/2027 - SJMC (2 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "sjmc",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "ba-journalism",
+      "name": "Bachelor of Arts in Journalism",
+      "departmentId": "dept-journalism",
+      "courses": [
+        {
+          "code": "JO 111",
+          "title": "Introduction to Journalism",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 112",
+          "title": "Media Ethics and Accountability",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 113",
+          "title": "English for the Media",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 114",
+          "title": "Kiswahili kwa Vyombo vya Habari",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspective ***",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 111",
+          "title": "Foundation of Mass Communication**",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PR 111",
+          "title": "Introduction to Corporate Communication**",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CM 105",
+          "title": "Chinese Language for Beginners 1*",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 121",
+          "title": "Writing and Reporting for Print Media",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 122",
+          "title": "Radio Production and Broadcasting",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 123",
+          "title": "Television Production and Broadcasting",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 124",
+          "title": "Online and Multimedia Journalism",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 125",
+          "title": "Introduction to Critical Thinking and Argumentation in Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspective II ***",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 202",
+          "title": "News Reporting and Writing for Print Media",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 208",
+          "title": "Television Production",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JR 203",
+          "title": "Mass Media Research",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 540",
+          "title": "Media Law",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 201",
+          "title": "Theories of Mass Communication",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PR 205",
+          "title": "Gender and the Media",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 210",
+          "title": "Production Management",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 211",
+          "title": "Media Management and Organisation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HR 200",
+          "title": "Organisational Behaviour",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 204",
+          "title": "Photojournalism",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 206",
+          "title": "Advanced Media Ethics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 203",
+          "title": "Issues in Mass Communication Research",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 210",
+          "title": "Editing, Layout and Graphics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 200",
+          "title": "Practicum",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MK 200",
+          "title": "Principles of Marketing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PS 222",
+          "title": "International Relations I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PE 200",
+          "title": "Theory and Methods of Sports Training",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PS 232",
+          "title": "Contemporary Politics in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SO 251",
+          "title": "Contemporary Sociological Theories",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 201",
+          "title": "Relationship Marketing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 209",
+          "title": "Advanced TV production",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 301",
+          "title": "Current Affairs and News Analysis",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 305",
+          "title": "New Media Technologies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 307",
+          "title": "Dissertation I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 303",
+          "title": "Specialised Writing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 317",
+          "title": "Children and the Media1",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 305",
+          "title": "Advanced Radio Broadcasting",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 313",
+          "title": "Introduction to Media Economics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 309",
+          "title": "Advanced TV Broadcasting",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 311",
+          "title": "Advanced Photojournalism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GM 300",
+          "title": "Strategic Marketing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 305",
+          "title": "Publicity and Public Relations",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 302",
+          "title": "Media Management and Organisation",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 304",
+          "title": "Media Criticism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 310",
+          "title": "Mass Media and Popular Culture",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 308",
+          "title": "Dissertation II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 314",
+          "title": "Digital Audio and Video Post-Production",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 310",
+          "title": "Relationship Marketing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 306",
+          "title": "Advanced Writing for Print Media",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PS 335",
+          "title": "Democracy and Elections",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 350",
+          "title": "Environmental Conservation Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SO 371",
+          "title": "Contemporary Social Change and Culture",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 301",
+          "title": "Small Business and Entrepreneurship",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PE 304",
+          "title": "Sports Marketing and Journalism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HK 304",
+          "title": "Leadership and Supervisory Skills",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    },
+    {
+      "programmeId": "ba-mass-comm",
+      "name": "Bachelor of Arts in Mass Communication",
+      "departmentId": "dept-mass-comm",
+      "courses": [
+        {
+          "code": "CO 111",
+          "title": "Foundation of Mass Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 112",
+          "title": "Communication Systems in Tanzania",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspective I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 113",
+          "title": "English for Journalists",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 114",
+          "title": "Technical Basis of Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JO 114",
+          "title": "Kiswahili kwa Vyombo vya Habari*",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 131",
+          "title": "Digital and Social Media Communication**",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 113",
+          "title": "Computer Application for Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 121",
+          "title": "Introduction to Digital Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 122",
+          "title": "Media and Society",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 123",
+          "title": "Media Ethics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 124",
+          "title": "Multimedia Audio Production",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspective II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 125",
+          "title": "Mediated Intercultural Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "JO 121",
+          "title": "Writing and Reporting for Print Media",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 201",
+          "title": "Theories of Mass Communication",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 205",
+          "title": "Mass Media and Society",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "JR 203",
+          "title": "Mass Media Research",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 540",
+          "title": "Media Law",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 211",
+          "title": "Media Management and Organisation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PR 205",
+          "title": "Gender and the Media",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 250",
+          "title": "Environmental Conservation Education",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 209",
+          "title": "Advanced TV Production",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 210",
+          "title": "Production Management",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 203",
+          "title": "Issues in Mass Communication Research",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 204",
+          "title": "Contemporary Mass Media in Tanzania",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 207",
+          "title": "Special Radio Production",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 208",
+          "title": "TV Production",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 200",
+          "title": "Practicum*",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "JO 206",
+          "title": "Advanced Media Ethics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MK 200",
+          "title": "Principles of Marketing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 201",
+          "title": "Relationship Marketing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PS 222",
+          "title": "International Relations I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PE 200",
+          "title": "Theory and Methods of Sports Training",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PS 232",
+          "title": "Contemporary Politics in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SO 251",
+          "title": "Contemporary Sociological Theories",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 301",
+          "title": "Audience Research",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 303",
+          "title": "Development Communication",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 305",
+          "title": "New Media Technologies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 307",
+          "title": "Dissertation I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CO 309",
+          "title": "Special Radio Production",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 311",
+          "title": "Special Television Production",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 313",
+          "title": "Introduction to Media Economics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 315",
+          "title": "Special Writing for the Media",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 317",
+          "title": "Children and the Media",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GM 300",
+          "title": "Strategic Marketing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "MK 305",
+          "title": "Publicity and Public Relations",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 311",
+          "title": "Professional Civics Ethics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 302",
+          "title": "International Mass Communication System",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 304",
+          "title": "Media Criticism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 308",
+          "title": "Dissertation II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 306",
+          "title": "Broadcast and Cable Programming",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CO 310",
+          "title": "Mass Media and Popular Culture",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CO 314",
+          "title": "Digital Audio and Video Post- Production",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PR 301",
+          "title": "Advertising and Public Relations Campaign",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PS 335",
+          "title": "Democracy and Elections",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 350",
+          "title": "Environmental Conservation Education",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SO 371",
+          "title": "Contemporary Social Change and Culture",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PE 304",
+          "title": "Sports Marketing",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HR 304",
+          "title": "Leadership and Supervisory Skills",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ]
+    }
+  ]
+}
