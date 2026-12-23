@@ -107,6 +107,16 @@ const BUNDLES: Array<{ id: string; label: string; load: () => Promise<Prospectus
     label: 'UDSM Prospectus 2026/2027 - UDBS (3) (1 programme)',
     load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-udbs-3.json')).default as ProspectusBundle,
   },
+  {
+    id: 'udsm-2026-2027-soed-3',
+    label: 'UDSM Prospectus 2026/2027 - SoED (3) (2 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-soed-3.json')).default as ProspectusBundle,
+  },
+  {
+    id: 'udsm-2026-2027-coaf-3',
+    label: 'UDSM Prospectus 2026/2027 - CoAF (3) (1 programme)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coaf-3.json')).default as ProspectusBundle,
+  },
 ];
 
 export const CatalogueImportCard: React.FC = () => {

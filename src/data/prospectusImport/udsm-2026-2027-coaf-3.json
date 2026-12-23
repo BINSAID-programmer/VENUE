@@ -1,0 +1,405 @@
+{
+  "id": "udsm-2026-2027-coaf-3",
+  "label": "UDSM Prospectus 2026/2027 - CoAF (3) (1 programme)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "coaf",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bsc-fst",
+      "name": "Bachelor of Science in Food Science and Technology",
+      "departmentId": "dept-coaf-fst",
+      "courses": [
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 111",
+          "title": "Mathematics for Biological and Chemical Sciences",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CH 118",
+          "title": "Basic Analytical and Physical Chemistry",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CH 121",
+          "title": "Chemistry Practical I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AB 102",
+          "title": "Fundamentals of Biochemistry",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 101",
+          "title": "Engineering Drawing",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 103",
+          "title": "Computer Applications in Food Science and Technology",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 100",
+          "title": "Fundamentals of Food Science and Technology",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 101",
+          "title": "Food Microbiology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 102",
+          "title": "Practicals in Food Microbiology",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 103",
+          "title": "Computer Aided Drafting",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CL 107",
+          "title": "Communication Skills for Science Students",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CH 117",
+          "title": "Organic Chemistry",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "FS 200",
+          "title": "Food Chemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 201",
+          "title": "Food Engineering",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 203",
+          "title": "Food Laws",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 204",
+          "title": "Food Toxicology and Forensics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 206",
+          "title": "Food Biotechnology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 213",
+          "title": "Industrial Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 205",
+          "title": "Dairy Processing Technology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 207",
+          "title": "Human Nutrition and Dietetics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 208",
+          "title": "Food Safety and Quality Control",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 209",
+          "title": "Food Analysis and Instrumentation",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 210",
+          "title": "Practical in Food Science and Technology I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EB 103",
+          "title": "Enterpreneurship and Innovation I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 300",
+          "title": "Post-Harvest Technology of Fruits and Vegetables",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 301",
+          "title": "Seafood Processing Technology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 302",
+          "title": "Food Product Development",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 303",
+          "title": "Consumer Behaviour and Sensory Evaluation",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 313",
+          "title": "Practical Training II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 214",
+          "title": "Biostatistics and Research Methods",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EB 312",
+          "title": "Entepreneurship and Innovation II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 304",
+          "title": "Spices and Alcoholic Beverage Technology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 305",
+          "title": "Food Fermentation Technology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 306",
+          "title": "Functional Foods and Nutraceuticals",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 310",
+          "title": "Practical Applications in Food Science and Technology II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 307",
+          "title": "Food Colloids and Nanoparticles Technology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "FS 402",
+          "title": "Baking Science and Technology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 403",
+          "title": "Food Plant Design, Sanitation and Waste Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 404",
+          "title": "Meat and Poultry Processing",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 405",
+          "title": "Cereals, Legumes and Oilseed Processing Technology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 412",
+          "title": "Research Project",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 413",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FS 400",
+          "title": "Food Packaging Technology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 401",
+          "title": "Sugar Technology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 414",
+          "title": "Industrial Placement",
+          "credits": 40,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "FS 411",
+          "title": "Animal Feed Technology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: FN 250 Financial Literacy (no credits) and FS 102 Food Additives (the code FS 102 is also used for Practicals in Food Microbiology: probably a typo for another code)",
+        "DS 114/DS 115 are listed under Common Courses: placed in Year 1"
+      ]
+    }
+  ]
+}
