@@ -1,3 +1,4 @@
+import { clearPersistentCache } from './persistentCache';
 import {
   collection,
   query,
@@ -4128,6 +4129,7 @@ class AdminCatalogueService {
     const nowIso = new Date().toISOString();
     const jobs: Array<{ id: string; payload: Record<string, any> }> = [];
     for (const prog of bundle.programmes) {
+    clearPersistentCache();
       for (const c of prog.courses) {
         const id = this.prospectusCourseId(prog.programmeId, c.code, bundle.intake);
         jobs.push({
@@ -4355,6 +4357,7 @@ class AdminCatalogueService {
     let hidden = 0;
     let failed = 0;
     for (const s of stale) {
+    clearPersistentCache();
       try {
         for (const id of s.docIds) {
           await this.setDocInBothDatabases('catalogue_courses', id, { deleted: true, active: false, deletedAt: nowIso, deletedBy: auth.currentUser?.uid || '', reason: 'not_in_prospectus' }, { merge: true });
