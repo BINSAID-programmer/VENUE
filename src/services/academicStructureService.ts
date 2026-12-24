@@ -31,6 +31,7 @@ import {
   OFFICIAL_UDSM_UNIVERSITY,
 } from '../data/udsmAuditedCatalogue2025';
 import { ProgrammeRecord, DegreeLevel, CountryRecord } from '../types';
+import { readCache, writeCache } from './persistentCache';
 import { degreeProgrammeService, normalizeProgrammeRecord } from './degreeProgrammeService';
 export type { ProgrammeRecord, DegreeLevel, CountryRecord };
 
@@ -1708,6 +1709,12 @@ class AcademicStructureService {
       return this.unitsByUniversityCache.get(cleanId)!;
     }
 
+    const persistedUnits = readCache<AcademicUnitRecord[]>(`units:${cleanId}`);
+    if (persistedUnits && persistedUnits.length > 0) {
+      this.unitsByUniversityCache.set(cleanId, persistedUnits);
+      return persistedUnits;
+    }
+
     try {
       const q = query(
         collection(db, 'academic_units'),
@@ -1739,6 +1746,7 @@ class AcademicStructureService {
         });
 
         this.unitsByUniversityCache.set(cleanId, units);
+        writeCache(`units:${cleanId}`, units);
         return units;
       }
     } catch (err) {
@@ -1783,6 +1791,12 @@ class AcademicStructureService {
       return this.departmentsByUnitCache.get(cleanUnitId)!;
     }
 
+    const persistedDepts = readCache<DepartmentRecord[]>(`depts:${cleanUnitId}`);
+    if (persistedDepts && persistedDepts.length > 0) {
+      this.departmentsByUnitCache.set(cleanUnitId, persistedDepts);
+      return persistedDepts;
+    }
+
     try {
       const q = query(
         collection(db, 'departments'),
@@ -1803,6 +1817,7 @@ class AcademicStructureService {
         const depts = Array.from(deptsMap.values());
         depts.sort((a, b) => a.name.localeCompare(b.name));
         this.departmentsByUnitCache.set(cleanUnitId, depts);
+        writeCache(`depts:${cleanUnitId}`, depts);
         return depts;
       }
     } catch (err) {
