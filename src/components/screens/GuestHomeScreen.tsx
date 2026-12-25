@@ -1,7 +1,10 @@
 import React, { Suspense, useEffect, useState } from 'react';
-import { BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
+import { Newspaper, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
+import { AdSlot } from '../sponsors/AdSlot';
+import { announcementsService } from '../../services/announcementsService';
+import type { AnnouncementRecord } from '../../types';
 import { LEARN_TRACKS } from '../../data/learnLessons';
 import { opportunitiesService, PostedOpportunity } from '../../services/opportunitiesService';
 
@@ -30,6 +33,32 @@ const LOCKED_FEATURES = [
 export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSignup }) => {
   const [tab, setTab] = useState<GuestTab>('home');
   const [opps, setOpps] = useState<PostedOpportunity[] | null>(null);
+  const [news, setNews] = useState<AnnouncementRecord[]>([]);
+  const [openNews, setOpenNews] = useState<string | null>(null);
+
+  // Public news = published announcements meant for everyone (not targeted at one programme) and not expired.
+  useEffect(() => {
+    let alive = true;
+    announcementsService
+      .getPublishedAnnouncements(10, 'ALL')
+      .then((list) => {
+        if (!alive) return;
+        const now = Date.now();
+        setNews(
+          (list || [])
+            .filter(
+              (a) =>
+                (!a.audienceType || a.audienceType === 'everyone') &&
+                (!a.expiresAt || new Date(a.expiresAt).getTime() > now)
+            )
+            .slice(0, 5)
+        );
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -121,6 +150,37 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
             <SponsorBanner />
 
+            {/* News */}
+            {news.length > 0 && (
+              <section className="space-y-2.5">
+                <h2 className="text-base font-bold flex items-center gap-1.5">
+                  <Newspaper className="w-4 h-4 text-blue-400" /> News
+                </h2>
+                <div className="space-y-2.5">
+                  {news.map((a) => {
+                    const open = openNews === a.id;
+                    return (
+                      <button
+                        key={a.id}
+                        type="button"
+                        onClick={() => setOpenNews(open ? null : a.id)}
+                        className="w-full text-left rounded-2xl border border-slate-800 bg-slate-900/70 p-3.5 cursor-pointer"
+                      >
+                        <p className="text-[11px] font-semibold text-blue-400">{a.type}</p>
+                        <p className="text-sm font-bold mt-0.5">{a.title}</p>
+                        <p className={`text-xs text-slate-300 mt-1 whitespace-pre-line ${open ? '' : 'line-clamp-2'}`}>
+                          {open ? a.content : a.summary || a.content}
+                        </p>
+                      </button>
+                    );
+                  })}
+                </div>
+              </section>
+            )}
+
+            <AdSlot />
+
+
             {/* Free Learn */}
             <section className="space-y-2.5">
               <div className="flex items-center justify-between">
@@ -158,6 +218,19 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                 {oppList(opps.slice(0, 3))}
               </section>
             )}
+
+            {/* Premium */}
+            <section className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 space-y-1.5">
+              <h2 className="text-base font-bold flex items-center gap-1.5">
+                <Crown className="w-4 h-4 text-amber-400" /> VENUE Premium
+              </h2>
+              <p className="text-xs text-slate-300">
+                More AI Tutor questions each day, more downloads, all career paths and no sponsor banners. Choose a day, week, month or semester plan after you sign up.
+              </p>
+              <button type="button" onClick={onSignup} className="text-xs font-bold text-amber-300 cursor-pointer">
+                Create a free account to see plans
+              </button>
+            </section>
 
             {/* Locked features */}
             <section className="space-y-2.5">
