@@ -159,6 +159,7 @@ const STUDY_QUICK_ACTIONS: Array<{
   { id: 'test_understanding', label: 'Test my understanding' },
   { id: 'teach_back', label: "I'll explain it" },
   { id: 'exam_traps', label: 'Exam traps' },
+  { id: 'weak_spots', label: 'Drill my weak spots' },
   { id: 'show_diagram', label: 'Show diagram' },
   { id: 'next_subtopic', label: 'Next subtopic' },
   { id: 'summarize_learned', label: 'Summarize what we learned' },
