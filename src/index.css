@@ -1563,3 +1563,24 @@ pre[data-lpre='g'] {
 /* Chat: sender-name lightness per mode (see senderNameColor in FullScreenWhatsAppChat) */
 html.dark { --venue-name-l: 68%; }
 html.light { --venue-name-l: 34%; }
+
+/* ---- Guest home motion (all disabled when the phone asks for reduced motion) ---- */
+@keyframes gh-drift-a { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-22px,18px) scale(1.12); } }
+@keyframes gh-drift-b { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(18px,-16px) scale(0.92); } }
+@keyframes gh-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes gh-phrase { 0% { opacity: 0; transform: translateY(8px); } 12%,88% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-8px); } }
+@keyframes gh-sheen { 0% { transform: translateX(-120%) skewX(-18deg); } 40%,100% { transform: translateX(260%) skewX(-18deg); } }
+@keyframes gh-pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.45); } 70%,100% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } }
+.gh-drift-a { animation: gh-drift-a 13s ease-in-out infinite; }
+.gh-drift-b { animation: gh-drift-b 17s ease-in-out infinite; }
+.gh-rise { opacity: 0; animation: gh-rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
+.gh-phrase { animation: gh-phrase 2.8s ease-in-out infinite; }
+.gh-sheen::after { content: ''; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.65), transparent); animation: gh-sheen 5s ease-in-out infinite; pointer-events: none; }
+.gh-press { transition: transform 0.15s ease, box-shadow 0.2s ease; }
+.gh-press:active { transform: scale(0.97); }
+.gh-row .gh-chev { transition: transform 0.2s ease; }
+.gh-row:active .gh-chev, .gh-row:hover .gh-chev { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) {
+  .gh-drift-a, .gh-drift-b, .gh-phrase, .gh-sheen::after { animation: none; }
+  .gh-rise { animation: none; opacity: 1; }
+}

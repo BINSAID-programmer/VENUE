@@ -1,4 +1,5 @@
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense, useEffect, useRef, useState } from 'react';
+import { motion, useReducedMotion } from 'motion/react';
 import { Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
@@ -35,6 +36,31 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
   const [opps, setOpps] = useState<PostedOpportunity[] | null>(null);
   const [news, setNews] = useState<AnnouncementRecord[]>([]);
   const [openNews, setOpenNews] = useState<string | null>(null);
+  const reduceMotion = useReducedMotion();
+
+  // Rotating line in the hero
+  const PHRASES = ['Learn Python and web for free', 'Find internships and scholarships', 'Study with your own AI tutor'];
+  const [phraseIdx, setPhraseIdx] = useState(0);
+  useEffect(() => {
+    const t = setInterval(() => setPhraseIdx((i) => (i + 1) % PHRASES.length), 2800);
+    return () => clearInterval(t);
+  }, []);
+
+  // News carousel: slides on its own every 5s until the visitor touches it
+  const newsRef = useRef<HTMLDivElement | null>(null);
+  const [newsIdx, setNewsIdx] = useState(0);
+  const newsPaused = useRef(false);
+  useEffect(() => {
+    if (news.length < 2 || reduceMotion) return;
+    const t = setInterval(() => {
+      const el = newsRef.current;
+      if (!el || newsPaused.current) return;
+      const next = (Math.round(el.scrollLeft / (el.firstElementChild as HTMLElement).offsetWidth) + 1) % news.length;
+      const card = el.children[next] as HTMLElement;
+      el.scrollTo({ left: card.offsetLeft - 20, behavior: 'smooth' });
+    }, 5000);
+    return () => clearInterval(t);
+  }, [news.length, reduceMotion]);
 
   // Public news = published announcements meant for everyone (not targeted at one programme) and not expired.
   useEffect(() => {
@@ -106,11 +132,16 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         className="flex-1 flex flex-col items-center gap-1 pt-2 pb-1.5 text-[11px] font-semibold cursor-pointer focus-visible:outline-2"
         style={{ color: on ? C.accentText : C.muted }}
       >
-        <span
-          className="flex items-center justify-center h-7 w-14 rounded-full transition-colors"
-          style={{ background: on ? C.accentSoft : 'transparent' }}
-        >
-          <Icon className="w-[18px] h-[18px]" />
+        <span className="relative flex items-center justify-center h-7 w-14 rounded-full">
+          {on && (
+            <motion.span
+              layoutId="gh-nav-pill"
+              className="absolute inset-0 rounded-full"
+              style={{ background: C.accentSoft }}
+              transition={reduceMotion ? { duration: 0 } : { type: 'spring', stiffness: 420, damping: 32 }}
+            />
+          )}
+          <Icon className="relative w-[18px] h-[18px]" />
         </span>
         {label}
       </button>
@@ -124,7 +155,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           key={o.id}
           type="button"
           onClick={() => openOpp(o)}
-          className="w-full text-left rounded-2xl p-4 cursor-pointer"
+          className="gh-press w-full text-left rounded-2xl p-4 cursor-pointer"
           style={cardStyle}
         >
           <div className="flex items-start justify-between gap-3">
@@ -191,10 +222,16 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
       </header>
 
       <main className="flex-1 min-h-0 overflow-y-auto">
+        <motion.div
+          key={tab}
+          initial={reduceMotion ? false : { opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.25, ease: 'easeOut' }}
+        >
         {tab === 'home' && (
           <div className="pb-8 max-w-2xl mx-auto w-full">
             {/* Hero */}
-            <section className="px-5 pt-2">
+            <section className="gh-rise px-5 pt-2" style={{ animationDelay: '0ms' }}>
               <div
                 className="relative overflow-hidden rounded-3xl p-6 text-white"
                 style={{
@@ -203,25 +240,28 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               >
                 <div
                   aria-hidden="true"
-                  className="absolute -right-10 -top-10 h-44 w-44 rounded-full"
+                  className="gh-drift-a absolute -right-10 -top-10 h-44 w-44 rounded-full"
                   style={{ background: 'rgba(255,255,255,0.10)' }}
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute -right-2 top-20 h-28 w-28 rounded-full"
+                  className="gh-drift-b absolute -right-2 top-20 h-28 w-28 rounded-full"
                   style={{ background: 'rgba(255,255,255,0.07)' }}
                 />
                 <h1 className="relative text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
                   Study smarter at university.
                 </h1>
-                <p className="relative text-sm mt-2.5 text-white/80 max-w-[32ch] leading-relaxed">
+                <p key={phraseIdx} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold text-white">
+                  {PHRASES[phraseIdx]}
+                </p>
+                <p className="relative text-sm mt-1.5 text-white/80 max-w-[32ch] leading-relaxed">
                   Free lessons in programming, plus internships and scholarships. Sign in when you want your courses and AI tutor.
                 </p>
                 <div className="relative flex flex-wrap gap-2.5 mt-5">
                   <button
                     type="button"
                     onClick={() => setTab('learn')}
-                    className="px-4 py-2.5 rounded-xl bg-white text-[13px] font-bold cursor-pointer"
+                    className="gh-sheen gh-press relative overflow-hidden px-4 py-2.5 rounded-xl bg-white text-[13px] font-bold cursor-pointer"
                     style={{ color: '#0b1220' }}
                   >
                     Start learning free
@@ -229,7 +269,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   <button
                     type="button"
                     onClick={onSignup}
-                    className="px-4 py-2.5 rounded-xl text-[13px] font-bold text-white cursor-pointer border border-white/40"
+                    className="gh-press px-4 py-2.5 rounded-xl text-[13px] font-bold text-white cursor-pointer border border-white/40"
                   >
                     Create account
                   </button>
@@ -239,9 +279,18 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
             {/* News */}
             {news.length > 0 && (
-              <section className="mt-8 space-y-3">
+              <section className="gh-rise mt-8 space-y-3" style={{ animationDelay: '90ms' }}>
                 <div className="px-5">{sectionTitle('News')}</div>
-                <div className="flex gap-3 overflow-x-auto snap-x snap-mandatory scroll-px-5 px-5 pb-1 no-scrollbar">
+                <div
+                  ref={newsRef}
+                  onTouchStart={() => { newsPaused.current = true; }}
+                  onScroll={(e) => {
+                    const el = e.currentTarget;
+                    const w = (el.firstElementChild as HTMLElement | null)?.offsetWidth || 1;
+                    setNewsIdx(Math.min(news.length - 1, Math.max(0, Math.round(el.scrollLeft / (w + 12)))));
+                  }}
+                  className="flex gap-3 overflow-x-auto snap-x snap-mandatory scroll-px-5 px-5 pb-1 no-scrollbar"
+                >
                   {news.map((a) => {
                     const open = openNews === a.id;
                     return (
@@ -249,7 +298,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                         key={a.id}
                         type="button"
                         onClick={() => setOpenNews(open ? null : a.id)}
-                        className="snap-start shrink-0 w-[78%] max-w-xs text-left rounded-3xl p-5 text-white cursor-pointer"
+                        className="gh-press snap-start shrink-0 w-[78%] max-w-xs text-left rounded-3xl p-5 text-white cursor-pointer"
                         style={{ background: 'linear-gradient(160deg, #1e1b4b, #312e81 55%, #1d4ed8)' }}
                       >
                         <span className="inline-block rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold">{a.type}</span>
@@ -262,17 +311,28 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     );
                   })}
                 </div>
+                {news.length > 1 && (
+                  <div className="flex justify-center gap-1.5" aria-hidden="true">
+                    {news.map((_, i) => (
+                      <span
+                        key={i}
+                        className="h-1.5 rounded-full transition-all duration-300"
+                        style={{ width: i === newsIdx ? 18 : 6, background: i === newsIdx ? C.accent : C.border }}
+                      />
+                    ))}
+                  </div>
+                )}
               </section>
             )}
 
             {/* Sponsors / ads */}
-            <div className="px-5 mt-8 space-y-4">
+            <div className="gh-rise px-5 mt-8 space-y-4" style={{ animationDelay: '150ms' }}>
               <SponsorBanner />
               <AdSlot />
             </div>
 
             {/* Free Learn */}
-            <section className="px-5 mt-8 space-y-3">
+            <section className="gh-rise px-5 mt-8 space-y-3" style={{ animationDelay: '210ms' }}>
               {sectionTitle('Learn programming', { label: 'Open Learn', onClick: () => setTab('learn') })}
               <div className="rounded-3xl overflow-hidden" style={cardStyle}>
                 {LEARN_TRACKS.map((t, i) => (
@@ -280,7 +340,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     key={t.id}
                     type="button"
                     onClick={() => setTab('learn')}
-                    className="w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
+                    className="gh-row w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
                     style={i > 0 ? { borderTop: `1px solid ${C.border}` } : undefined}
                   >
                     <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border ${t.color}`}>
@@ -294,7 +354,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                         {t.lessons.length} lessons. {t.tagline}
                       </span>
                     </span>
-                    <ChevronRight className="w-4 h-4 shrink-0" style={{ color: C.muted }} />
+                    <ChevronRight className="gh-chev w-4 h-4 shrink-0" style={{ color: C.muted }} />
                   </button>
                 ))}
               </div>
@@ -302,14 +362,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
             {/* Opportunities preview */}
             {opps && opps.length > 0 && (
-              <section className="px-5 mt-8 space-y-3">
+              <section className="gh-rise px-5 mt-8 space-y-3" style={{ animationDelay: '270ms' }}>
                 {sectionTitle('Opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}
                 {oppList(opps.slice(0, 3))}
               </section>
             )}
 
             {/* Premium */}
-            <section className="px-5 mt-8">
+            <section className="gh-rise px-5 mt-8" style={{ animationDelay: '330ms' }}>
               <div className="rounded-3xl p-5" style={{ background: C.subtle, border: `1px solid ${C.border}` }}>
                 <div className="flex items-center gap-2.5">
                   <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: C.accentSoft, color: C.accentText }}>
@@ -324,7 +384,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             </section>
 
             {/* Account features */}
-            <section className="px-5 mt-8 space-y-3">
+            <section className="gh-rise px-5 mt-8 space-y-3" style={{ animationDelay: '390ms' }}>
               {sectionTitle('Included with a free account')}
               <div className="rounded-3xl overflow-hidden" style={cardStyle}>
                 {LOCKED_FEATURES.map(({ icon: Icon, label }, i) => (
@@ -344,7 +404,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               <button
                 type="button"
                 onClick={onSignup}
-                className="w-full py-3.5 rounded-2xl text-sm font-bold text-white cursor-pointer"
+                className="gh-press w-full py-3.5 rounded-2xl text-sm font-bold text-white cursor-pointer"
                 style={{ background: C.accent }}
               >
                 Create a free account
@@ -381,6 +441,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             )}
           </div>
         )}
+        </motion.div>
       </main>
 
       {/* Bottom bar */}
