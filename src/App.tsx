@@ -55,6 +55,7 @@ import { BottomNav } from './components/layout/BottomNav';
 
 // Screen Components
 import { SplashScreen } from './components/screens/SplashScreen';
+import { GuestHomeScreen } from './components/screens/GuestHomeScreen';
 import { WelcomeScreen } from './components/screens/WelcomeScreen';
 import { LoginScreen } from './components/screens/LoginScreen';
 import { CreateAccountScreen } from './components/screens/CreateAccountScreen';
@@ -390,6 +391,7 @@ export const App: React.FC = () => {
               // Redirect unverified users to verify-email
               const screensToIntercept: ScreenId[] = [
                 'splash',
+                'guest',
                 'welcome',
                 'login',
                 'signup',
@@ -426,7 +428,7 @@ export const App: React.FC = () => {
             }
 
             // If verified, advance returning user from landing/auth/verify screens
-            if (['splash', 'welcome', 'login', 'signup', 'auth', 'verify-email'].includes(prevScreen)) {
+            if (['splash', 'guest', 'welcome', 'login', 'signup', 'auth', 'verify-email'].includes(prevScreen)) {
               if (isLinkedLecturer) {
                 return 'lecturer';
               }
@@ -759,7 +761,7 @@ export const App: React.FC = () => {
       console.warn('Error during logout:', err);
     }
     setNavigationHistory([]);
-    setCurrentScreen('welcome');
+    setCurrentScreen('guest');
   };
 
   const handleGoogleSignIn = async () => {
@@ -839,6 +841,7 @@ export const App: React.FC = () => {
   // Header & BottomNav display conditions
   const authScreens = [
     'splash',
+    'guest',
     'welcome',
     'login',
     'signup',
@@ -967,7 +970,15 @@ export const App: React.FC = () => {
       <main className="flex-1 w-full min-h-0 relative venue-screen-host">
         {/* Step 1: Splash Screen */}
         {currentScreen === 'splash' && (
-          <SplashScreen onContinue={() => handleNavigate('welcome')} />
+          <SplashScreen onContinue={() => handleNavigate('guest')} />
+        )}
+
+        {/* Free public home: visible before login, so sponsors and free learning are seen by everyone */}
+        {currentScreen === 'guest' && (
+          <GuestHomeScreen
+            onLogin={() => handleNavigate('login')}
+            onSignup={() => handleNavigate('signup')}
+          />
         )}
 
         {/* Step 2: Welcome Screen */}
@@ -1352,7 +1363,7 @@ export const App: React.FC = () => {
         )}
 
         {profile?.uid &&
-          !['splash', 'welcome', 'login', 'signup', 'auth', 'verify-email', 'onboarding'].includes(currentScreen) && (
+          !['splash', 'guest', 'welcome', 'login', 'signup', 'auth', 'verify-email', 'onboarding'].includes(currentScreen) && (
             <ChatNotificationHost
               uid={profile.uid}
               onCommunityScreen={currentScreen === 'community'}
