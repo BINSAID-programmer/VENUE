@@ -1,5 +1,6 @@
 export type ScreenId =
   | 'splash'
+  | 'guest'
   | 'welcome'
   | 'login'
   | 'signup'
