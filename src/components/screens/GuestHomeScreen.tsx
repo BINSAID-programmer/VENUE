@@ -1,5 +1,5 @@
 import React, { Suspense, useEffect, useState } from 'react';
-import { Newspaper, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
+import { Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { AdSlot } from '../sponsors/AdSlot';
@@ -77,19 +77,45 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
     window.open(o.applyUrl, '_blank', 'noopener,noreferrer');
   };
 
-  const navBtn = (id: GuestTab, label: string, Icon: React.ElementType) => (
-    <button
-      key={id}
-      type="button"
-      onClick={() => setTab(id)}
-      className={`flex-1 flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold cursor-pointer ${
-        tab === id ? 'text-blue-400' : 'text-slate-400'
-      }`}
-    >
-      <Icon className="w-5 h-5" />
-      {label}
-    </button>
-  );
+  const C = {
+    page: 'var(--venue-bg-page)',
+    card: 'var(--venue-bg-card-elevated)',
+    subtle: 'var(--venue-bg-subtle)',
+    border: 'var(--venue-border-subtle)',
+    text: 'var(--venue-text-primary)',
+    text2: 'var(--venue-text-secondary)',
+    muted: 'var(--venue-text-muted)',
+    accent: 'var(--venue-accent-primary)',
+    accentSoft: 'var(--venue-accent-subtle)',
+    accentText: 'var(--venue-accent-text)',
+  };
+  const cardStyle: React.CSSProperties = { background: C.card, border: `1px solid ${C.border}` };
+  const when = (a: AnnouncementRecord) => {
+    const d = new Date((a.publishedAt || a.createdAt) as string);
+    return isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  };
+
+  const navBtn = (id: GuestTab, label: string, Icon: React.ElementType) => {
+    const on = tab === id;
+    return (
+      <button
+        key={id}
+        type="button"
+        onClick={() => setTab(id)}
+        aria-current={on ? 'page' : undefined}
+        className="flex-1 flex flex-col items-center gap-1 pt-2 pb-1.5 text-[11px] font-semibold cursor-pointer focus-visible:outline-2"
+        style={{ color: on ? C.accentText : C.muted }}
+      >
+        <span
+          className="flex items-center justify-center h-7 w-14 rounded-full transition-colors"
+          style={{ background: on ? C.accentSoft : 'transparent' }}
+        >
+          <Icon className="w-[18px] h-[18px]" />
+        </span>
+        {label}
+      </button>
+    );
+  };
 
   const oppList = (items: PostedOpportunity[]) => (
     <div className="space-y-2.5">
@@ -98,40 +124,66 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           key={o.id}
           type="button"
           onClick={() => openOpp(o)}
-          className="w-full text-left rounded-2xl border border-slate-800 bg-slate-900/70 p-3.5 cursor-pointer"
+          className="w-full text-left rounded-2xl p-4 cursor-pointer"
+          style={cardStyle}
         >
-          <p className="text-[11px] font-semibold text-blue-400">{o.type}</p>
-          <p className="text-sm font-bold text-white mt-0.5">{o.title}</p>
-          <p className="text-xs text-slate-400 mt-0.5">
-            {o.organization}
-            {o.location ? ` · ${o.location}` : ''}
-          </p>
-          {o.deadline && <p className="text-[11px] text-amber-400 mt-1">Deadline: {o.deadline}</p>}
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0">
+              <p className="text-[15px] font-bold leading-snug" style={{ color: C.text }}>
+                {o.title}
+              </p>
+              <p className="text-xs mt-1" style={{ color: C.muted }}>
+                {o.organization}
+                {o.location ? `, ${o.location}` : ''}
+              </p>
+            </div>
+            <span
+              className="shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold"
+              style={{ background: C.accentSoft, color: C.accentText }}
+            >
+              {o.type}
+            </span>
+          </div>
+          {o.deadline && (
+            <p className="text-xs mt-2.5 font-medium" style={{ color: 'var(--venue-status-warning)' }}>
+              Apply by {o.deadline}
+            </p>
+          )}
         </button>
       ))}
     </div>
   );
 
+  const sectionTitle = (title: string, action?: { label: string; onClick: () => void }) => (
+    <div className="flex items-baseline justify-between">
+      <h2 className="text-[17px] font-bold tracking-tight" style={{ color: C.text }}>
+        {title}
+      </h2>
+      {action && (
+        <button type="button" onClick={action.onClick} className="text-[13px] font-semibold cursor-pointer" style={{ color: C.accentText }}>
+          {action.label}
+        </button>
+      )}
+    </div>
+  );
+
   return (
-    <div className="flex-1 min-h-0 h-[100dvh] max-h-[100dvh] flex flex-col bg-[#070b14] text-white">
+    <div className="flex-1 min-h-0 h-[100dvh] max-h-[100dvh] flex flex-col" style={{ background: C.page, color: C.text }}>
       {/* Top bar */}
-      <header className="shrink-0 flex items-center justify-between gap-2 px-4 pt-4 pb-3 border-b border-slate-800/80">
-        <div className="flex items-center gap-2">
-          <VenueLogo size={32} />
-          <span className="text-lg font-extrabold tracking-wide font-['Space_Grotesk']">VENUE</span>
+      <header className="shrink-0 flex items-center justify-between gap-2 px-5 pt-4 pb-3">
+        <div className="flex items-center gap-2.5">
+          <VenueLogo size={30} />
+          <span className="text-[17px] font-extrabold tracking-tight font-['Space_Grotesk']">VENUE</span>
         </div>
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onLogin}
-            className="px-3.5 py-1.5 rounded-xl border border-white/30 text-xs font-bold hover:bg-white/10 cursor-pointer"
-          >
+        <div className="flex items-center gap-1.5">
+          <button type="button" onClick={onLogin} className="px-3.5 py-2 rounded-xl text-[13px] font-bold cursor-pointer" style={{ color: C.text }}>
             Log in
           </button>
           <button
             type="button"
             onClick={onSignup}
-            className="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-xs font-bold cursor-pointer"
+            className="px-4 py-2 rounded-xl text-[13px] font-bold text-white cursor-pointer"
+            style={{ background: C.accent }}
           >
             Sign up
           </button>
@@ -140,23 +192,56 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
       <main className="flex-1 min-h-0 overflow-y-auto">
         {tab === 'home' && (
-          <div className="px-4 py-5 space-y-6 max-w-2xl mx-auto w-full">
-            <div>
-              <h1 className="text-2xl font-extrabold tracking-tight">Your academic space</h1>
-              <p className="text-sm text-slate-400 mt-1">
-                Learn programming for free, find internships and scholarships. Log in only when you want your courses and AI tutor.
-              </p>
-            </div>
-
-            <SponsorBanner />
+          <div className="pb-8 max-w-2xl mx-auto w-full">
+            {/* Hero */}
+            <section className="px-5 pt-2">
+              <div
+                className="relative overflow-hidden rounded-3xl p-6 text-white"
+                style={{
+                  background: `linear-gradient(135deg, ${C.accent}, color-mix(in srgb, ${C.accent} 50%, #020617))`,
+                }}
+              >
+                <div
+                  aria-hidden="true"
+                  className="absolute -right-10 -top-10 h-44 w-44 rounded-full"
+                  style={{ background: 'rgba(255,255,255,0.10)' }}
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute -right-2 top-20 h-28 w-28 rounded-full"
+                  style={{ background: 'rgba(255,255,255,0.07)' }}
+                />
+                <h1 className="relative text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
+                  Study smarter at university.
+                </h1>
+                <p className="relative text-sm mt-2.5 text-white/80 max-w-[32ch] leading-relaxed">
+                  Free lessons in programming, plus internships and scholarships. Sign in when you want your courses and AI tutor.
+                </p>
+                <div className="relative flex flex-wrap gap-2.5 mt-5">
+                  <button
+                    type="button"
+                    onClick={() => setTab('learn')}
+                    className="px-4 py-2.5 rounded-xl bg-white text-[13px] font-bold cursor-pointer"
+                    style={{ color: '#0b1220' }}
+                  >
+                    Start learning free
+                  </button>
+                  <button
+                    type="button"
+                    onClick={onSignup}
+                    className="px-4 py-2.5 rounded-xl text-[13px] font-bold text-white cursor-pointer border border-white/40"
+                  >
+                    Create account
+                  </button>
+                </div>
+              </div>
+            </section>
 
             {/* News */}
             {news.length > 0 && (
-              <section className="space-y-2.5">
-                <h2 className="text-base font-bold flex items-center gap-1.5">
-                  <Newspaper className="w-4 h-4 text-blue-400" /> News
-                </h2>
-                <div className="space-y-2.5">
+              <section className="mt-8 space-y-3">
+                <div className="px-5">{sectionTitle('News')}</div>
+                <div className="flex gap-3 overflow-x-auto snap-x snap-mandatory scroll-px-5 px-5 pb-1 no-scrollbar">
                   {news.map((a) => {
                     const open = openNews === a.id;
                     return (
@@ -164,13 +249,15 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                         key={a.id}
                         type="button"
                         onClick={() => setOpenNews(open ? null : a.id)}
-                        className="w-full text-left rounded-2xl border border-slate-800 bg-slate-900/70 p-3.5 cursor-pointer"
+                        className="snap-start shrink-0 w-[78%] max-w-xs text-left rounded-3xl p-5 text-white cursor-pointer"
+                        style={{ background: 'linear-gradient(160deg, #1e1b4b, #312e81 55%, #1d4ed8)' }}
                       >
-                        <p className="text-[11px] font-semibold text-blue-400">{a.type}</p>
-                        <p className="text-sm font-bold mt-0.5">{a.title}</p>
-                        <p className={`text-xs text-slate-300 mt-1 whitespace-pre-line ${open ? '' : 'line-clamp-2'}`}>
+                        <span className="inline-block rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold">{a.type}</span>
+                        <p className="text-[17px] font-bold leading-snug mt-3">{a.title}</p>
+                        <p className={`text-[13px] text-white/75 mt-2 leading-relaxed whitespace-pre-line ${open ? '' : 'line-clamp-3'}`}>
                           {open ? a.content : a.summary || a.content}
                         </p>
+                        <p className="text-[11px] text-white/60 mt-3">{when(a)}</p>
                       </button>
                     );
                   })}
@@ -178,29 +265,36 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               </section>
             )}
 
-            <AdSlot />
-
+            {/* Sponsors / ads */}
+            <div className="px-5 mt-8 space-y-4">
+              <SponsorBanner />
+              <AdSlot />
+            </div>
 
             {/* Free Learn */}
-            <section className="space-y-2.5">
-              <div className="flex items-center justify-between">
-                <h2 className="text-base font-bold">Learn for free</h2>
-                <button type="button" onClick={() => setTab('learn')} className="text-xs font-semibold text-blue-400 cursor-pointer">
-                  See all
-                </button>
-              </div>
-              <div className="flex gap-3 overflow-x-auto pb-1 -mx-4 px-4 no-scrollbar">
-                {LEARN_TRACKS.map((t) => (
+            <section className="px-5 mt-8 space-y-3">
+              {sectionTitle('Learn programming', { label: 'Open Learn', onClick: () => setTab('learn') })}
+              <div className="rounded-3xl overflow-hidden" style={cardStyle}>
+                {LEARN_TRACKS.map((t, i) => (
                   <button
                     key={t.id}
                     type="button"
                     onClick={() => setTab('learn')}
-                    className="shrink-0 w-44 text-left rounded-2xl border border-slate-800 bg-slate-900/70 p-3.5 cursor-pointer"
+                    className="w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
+                    style={i > 0 ? { borderTop: `1px solid ${C.border}` } : undefined}
                   >
-                    <BookOpen className="w-5 h-5 text-blue-400" />
-                    <p className="text-sm font-bold mt-2">{t.title}</p>
-                    <p className="text-[11px] text-slate-400 mt-0.5 line-clamp-2">{t.tagline}</p>
-                    <p className="text-[11px] text-slate-500 mt-1.5">{t.lessons.length} lessons</p>
+                    <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border ${t.color}`}>
+                      <BookOpen className="w-5 h-5" />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[15px] font-bold" style={{ color: C.text }}>
+                        {t.title}
+                      </span>
+                      <span className="block text-xs mt-0.5 line-clamp-1" style={{ color: C.muted }}>
+                        {t.lessons.length} lessons. {t.tagline}
+                      </span>
+                    </span>
+                    <ChevronRight className="w-4 h-4 shrink-0" style={{ color: C.muted }} />
                   </button>
                 ))}
               </div>
@@ -208,53 +302,52 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
             {/* Opportunities preview */}
             {opps && opps.length > 0 && (
-              <section className="space-y-2.5">
-                <div className="flex items-center justify-between">
-                  <h2 className="text-base font-bold">Opportunities</h2>
-                  <button type="button" onClick={() => setTab('opportunities')} className="text-xs font-semibold text-blue-400 cursor-pointer">
-                    See all
-                  </button>
-                </div>
+              <section className="px-5 mt-8 space-y-3">
+                {sectionTitle('Opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}
                 {oppList(opps.slice(0, 3))}
               </section>
             )}
 
             {/* Premium */}
-            <section className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 space-y-1.5">
-              <h2 className="text-base font-bold flex items-center gap-1.5">
-                <Crown className="w-4 h-4 text-amber-400" /> VENUE Premium
-              </h2>
-              <p className="text-xs text-slate-300">
-                More AI Tutor questions each day, more downloads, all career paths and no sponsor banners. Choose a day, week, month or semester plan after you sign up.
-              </p>
-              <button type="button" onClick={onSignup} className="text-xs font-bold text-amber-300 cursor-pointer">
-                Create a free account to see plans
-              </button>
+            <section className="px-5 mt-8">
+              <div className="rounded-3xl p-5" style={{ background: C.subtle, border: `1px solid ${C.border}` }}>
+                <div className="flex items-center gap-2.5">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: C.accentSoft, color: C.accentText }}>
+                    <Crown className="w-[18px] h-[18px]" />
+                  </span>
+                  <h2 className="text-[17px] font-bold tracking-tight">VENUE Premium</h2>
+                </div>
+                <p className="text-[13px] mt-3 leading-relaxed" style={{ color: C.text2 }}>
+                  More AI Tutor questions each day, more downloads, every career path and no sponsor banners. Pick a day, week, month or semester plan after you sign up.
+                </p>
+              </div>
             </section>
 
-            {/* Locked features */}
-            <section className="space-y-2.5">
-              <h2 className="text-base font-bold">With a free account</h2>
-              <div className="grid grid-cols-2 gap-2.5">
-                {LOCKED_FEATURES.map(({ icon: Icon, label }) => (
+            {/* Account features */}
+            <section className="px-5 mt-8 space-y-3">
+              {sectionTitle('Included with a free account')}
+              <div className="rounded-3xl overflow-hidden" style={cardStyle}>
+                {LOCKED_FEATURES.map(({ icon: Icon, label }, i) => (
                   <button
                     key={label}
                     type="button"
                     onClick={onLogin}
-                    className="relative text-left rounded-2xl border border-slate-800 bg-slate-900/50 p-3.5 cursor-pointer"
+                    className="w-full flex items-center gap-3.5 px-4 py-3.5 text-left cursor-pointer"
+                    style={i > 0 ? { borderTop: `1px solid ${C.border}` } : undefined}
                   >
-                    <Lock className="absolute top-3 right-3 w-3.5 h-3.5 text-slate-500" />
-                    <Icon className="w-5 h-5 text-slate-300" />
-                    <p className="text-xs font-semibold mt-2 text-slate-200">{label}</p>
+                    <Icon className="w-5 h-5 shrink-0" style={{ color: C.accentText }} />
+                    <span className="flex-1 text-sm font-semibold">{label}</span>
+                    <Lock className="w-3.5 h-3.5" style={{ color: C.muted }} />
                   </button>
                 ))}
               </div>
               <button
                 type="button"
                 onClick={onSignup}
-                className="w-full mt-1 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-sm font-bold flex items-center justify-center gap-1.5 cursor-pointer"
+                className="w-full py-3.5 rounded-2xl text-sm font-bold text-white cursor-pointer"
+                style={{ background: C.accent }}
               >
-                Create a free account <ChevronRight className="w-4 h-4" />
+                Create a free account
               </button>
             </section>
           </div>
@@ -263,7 +356,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         {tab === 'learn' && (
           <Suspense
             fallback={
-              <div className="flex items-center justify-center py-20 text-slate-400">
+              <div className="flex items-center justify-center py-20" style={{ color: C.muted }}>
                 <Loader2 className="w-5 h-5 animate-spin" />
               </div>
             }
@@ -273,14 +366,16 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         )}
 
         {tab === 'opportunities' && (
-          <div className="px-4 py-5 space-y-4 max-w-2xl mx-auto w-full">
-            <h2 className="text-xl font-extrabold">Opportunities</h2>
+          <div className="px-5 py-4 space-y-4 max-w-2xl mx-auto w-full">
+            <h2 className="text-2xl font-extrabold tracking-tight">Opportunities</h2>
             {opps === null ? (
-              <div className="flex justify-center py-10 text-slate-400">
+              <div className="flex justify-center py-10" style={{ color: C.muted }}>
                 <Loader2 className="w-5 h-5 animate-spin" />
               </div>
             ) : opps.length === 0 ? (
-              <p className="text-sm text-slate-400">No opportunities posted right now. Check back soon.</p>
+              <p className="text-sm" style={{ color: C.muted }}>
+                No opportunities are posted right now. Check back soon.
+              </p>
             ) : (
               oppList(opps)
             )}
@@ -289,16 +384,22 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
       </main>
 
       {/* Bottom bar */}
-      <nav className="shrink-0 flex border-t border-slate-800/80 bg-[#0b1220] pb-[env(safe-area-inset-bottom)]">
+      <nav
+        className="shrink-0 flex px-2 pb-[env(safe-area-inset-bottom)]"
+        style={{ background: 'var(--venue-nav-bg)', borderTop: `1px solid ${C.border}` }}
+      >
         {navBtn('home', 'Home', HomeIcon)}
         {navBtn('learn', 'Learn', BookOpen)}
         {navBtn('opportunities', 'Opportunities', Briefcase)}
         <button
           type="button"
           onClick={onLogin}
-          className="flex-1 flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold text-slate-400 cursor-pointer"
+          className="flex-1 flex flex-col items-center gap-1 pt-2 pb-1.5 text-[11px] font-semibold cursor-pointer"
+          style={{ color: C.muted }}
         >
-          <LogIn className="w-5 h-5" />
+          <span className="flex items-center justify-center h-7 w-14 rounded-full">
+            <LogIn className="w-[18px] h-[18px]" />
+          </span>
           Log in
         </button>
       </nav>
