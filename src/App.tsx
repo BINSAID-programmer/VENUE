@@ -122,6 +122,7 @@ export const App: React.FC = () => {
   const [showInactiveNoticeModal, setShowInactiveNoticeModal] = useState<boolean>(false);
 
   // Application Data State
+  const [resumeScreen, setResumeScreen] = useState<ScreenId | null>(null);
   const [profile, setProfile] = useState<StudentProfile>(mockStudentProfile);
   // Strictly loaded from authenticated user profile and curriculum; never default to math
   const [courses, setCourses] = useState<Course[]>([]);
@@ -386,12 +387,19 @@ export const App: React.FC = () => {
 
           // Requirements 3, 9, 10: Check real verification status for returning users
           // Do NOT allow an unverified user to access the main VENUE Dashboard.
+          const resumeTarget: ScreenId = !isVerified
+            ? 'verify-email'
+            : isLinkedLecturer
+              ? 'lecturer'
+              : loaded?.isProfileComplete ? 'home' : 'onboarding';
+          setResumeScreen(resumeTarget);
           const applyScreen = () => setCurrentScreen((prevScreen) => {
+            // Always open on the free public home; the user continues from there.
+            if (prevScreen === 'splash') return 'guest';
+            if (prevScreen === 'guest') return 'guest';
             if (!isVerified) {
               // Redirect unverified users to verify-email
               const screensToIntercept: ScreenId[] = [
-                'splash',
-                'guest',
                 'welcome',
                 'login',
                 'signup',
@@ -428,7 +436,7 @@ export const App: React.FC = () => {
             }
 
             // If verified, advance returning user from landing/auth/verify screens
-            if (['splash', 'guest', 'welcome', 'login', 'signup', 'auth', 'verify-email'].includes(prevScreen)) {
+            if (['welcome', 'login', 'signup', 'auth', 'verify-email'].includes(prevScreen)) {
               if (isLinkedLecturer) {
                 return 'lecturer';
               }
@@ -761,6 +769,7 @@ export const App: React.FC = () => {
       console.warn('Error during logout:', err);
     }
     setNavigationHistory([]);
+    setResumeScreen(null);
     setCurrentScreen('guest');
   };
 
@@ -978,6 +987,8 @@ export const App: React.FC = () => {
           <GuestHomeScreen
             onLogin={() => handleNavigate('login')}
             onSignup={() => handleNavigate('signup')}
+            signedInName={resumeScreen ? (profile.name || 'Student').split(' ')[0] : undefined}
+            onContinue={resumeScreen ? () => handleNavigate(resumeScreen) : undefined}
           />
         )}
 
