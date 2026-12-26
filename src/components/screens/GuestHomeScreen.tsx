@@ -17,6 +17,9 @@ const LearnScreen = React.lazy(() =>
 interface GuestHomeScreenProps {
   onLogin: () => void;
   onSignup: () => void;
+  /** Set when a user is already signed in: shows a "Continue as" card. */
+  signedInName?: string;
+  onContinue?: () => void;
 }
 
 type GuestTab = 'home' | 'learn' | 'opportunities';
@@ -89,7 +92,7 @@ const TypingCode: React.FC<{ still: boolean }> = ({ still }) => {
  * Free public home: opens before any login so visitors can see sponsors, learn programming and
  * browse opportunities. Everything personal (courses, AI tutor, chat) asks the visitor to log in.
  */
-export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSignup }) => {
+export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSignup, signedInName, onContinue }) => {
   const [tab, setTab] = useState<GuestTab>('home');
   const [opps, setOpps] = useState<PostedOpportunity[] | null>(null);
   const [news, setNews] = useState<AnnouncementRecord[]>([]);
@@ -306,6 +309,23 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           </button>
         </div>
       </header>
+
+      {signedInName && onContinue && (
+        <div className="shrink-0 px-5 pb-3">
+          <button
+            type="button"
+            onClick={onContinue}
+            className="w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left text-white cursor-pointer"
+            style={{ background: C.accent }}
+          >
+            <span className="min-w-0">
+              <span className="block text-[12px] opacity-80">Umeingia tayari</span>
+              <span className="block text-[15px] font-bold truncate">Endelea kama {signedInName}</span>
+            </span>
+            <span className="text-[20px] font-bold" aria-hidden="true">›</span>
+          </button>
+        </div>
+      )}
 
       <main ref={hostRef as any} className="flex-1 min-h-0 overflow-y-auto">
         <motion.div
