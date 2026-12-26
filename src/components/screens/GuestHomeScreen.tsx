@@ -1,7 +1,8 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
+import { Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
+import { ThemeToggle } from '../ThemeToggle';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { CountUp } from '../ui/CountUp';
 import { AdSlot } from '../sponsors/AdSlot';
@@ -30,6 +31,52 @@ const LOCKED_FEATURES = [
   { icon: FileText, label: 'Past Papers & Notes' },
   { icon: Users, label: 'Community Chat' },
 ];
+
+const DAILY_TIPS = [
+  { tag: 'Maths', text: 'The derivative of sin x is cos x, and the derivative of cos x is −sin x.' },
+  { tag: 'Study', text: 'Study in 25-minute blocks with 5-minute breaks. Short sprints beat long, tired sessions.' },
+  { tag: 'Python', text: 'Use enumerate(items) to get the index and the value in one loop.' },
+  { tag: 'Statistics', text: 'The standard deviation is the square root of the variance, so it is in the same units as your data.' },
+  { tag: 'Study', text: 'Test yourself instead of re-reading. Past papers show you what you really know.' },
+  { tag: 'Maths', text: 'Integration by parts: ∫u dv = uv − ∫v du. Pick u so that it gets simpler when differentiated.' },
+  { tag: 'Python', text: 'List comprehensions turn a loop into one line: [x*x for x in range(5)].' },
+  { tag: 'Career', text: 'Apply early. Many internships and scholarships fill up before the deadline.' },
+  { tag: 'Statistics', text: 'Correlation does not prove causation. Look for a lurking variable first.' },
+  { tag: 'Study', text: 'Sleep before an exam beats a late-night cram. Memory is stored while you sleep.' },
+  { tag: 'Maths', text: 'To check a limit, try substituting first. Only use L’Hôpital when you get 0/0 or ∞/∞.' },
+  { tag: 'HTML', text: 'Use semantic tags like <header>, <nav> and <main>. They help screen readers and search engines.' },
+  { tag: 'CSS', text: 'Flexbox is for one direction (a row or a column). Grid is for rows and columns together.' },
+  { tag: 'Career', text: 'Keep your CV to one page and put your strongest projects at the top.' },
+];
+
+const dayKey = (d = new Date()) => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+
+/** Counts consecutive days this phone has opened the free home. Stored locally, never sent anywhere. */
+function useGuestStreak(): number {
+  const [streak, setStreak] = useState(1);
+  useEffect(() => {
+    try {
+      const now = new Date();
+      const today = dayKey(now);
+      const y = new Date(now);
+      y.setDate(y.getDate() - 1);
+      const raw = localStorage.getItem('venue_guest_streak');
+      const prev = raw ? (JSON.parse(raw) as { last: string; count: number }) : null;
+      let count = 1;
+      if (prev && prev.last === today) count = prev.count;
+      else if (prev && prev.last === dayKey(y)) count = prev.count + 1;
+      localStorage.setItem('venue_guest_streak', JSON.stringify({ last: today, count }));
+      setStreak(count);
+    } catch {
+      /* storage unavailable: show day 1 */
+    }
+  }, []);
+  return streak;
+}
+
+const Skeleton: React.FC<{ className?: string }> = ({ className = '' }) => (
+  <div className={`gh-skeleton rounded-2xl ${className}`} aria-hidden="true" />
+);
 
 const MARQUEE = ['Python', 'Statistics', 'Calculus', 'HTML', 'CSS', 'JavaScript', 'Internships', 'Scholarships', 'Past papers', 'AI tutor', 'GPA tracker'];
 
@@ -96,6 +143,9 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
   const [tab, setTab] = useState<GuestTab>('home');
   const [opps, setOpps] = useState<PostedOpportunity[] | null>(null);
   const [news, setNews] = useState<AnnouncementRecord[]>([]);
+  const [newsLoaded, setNewsLoaded] = useState(false);
+  const streak = useGuestStreak();
+  const tip = DAILY_TIPS[Math.floor(Date.now() / 86400000) % DAILY_TIPS.length];
   const [openNews, setOpenNews] = useState<string | null>(null);
   const reduceMotion = useReducedMotion();
 
@@ -169,7 +219,8 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             .slice(0, 5)
         );
       })
-      .catch(() => {});
+      .catch(() => {})
+      .finally(() => alive && setNewsLoaded(true));
     return () => {
       alive = false;
     };
@@ -296,13 +347,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           <span className="text-[17px] font-extrabold tracking-tight font-['Space_Grotesk']">VENUE</span>
         </div>
         <div className="flex items-center gap-1.5">
+          <ThemeToggle variant="icon" />
           <button type="button" onClick={onLogin} className="px-3.5 py-2 rounded-xl text-[13px] font-bold cursor-pointer" style={{ color: C.text }}>
             Log in
           </button>
           <button
             type="button"
             onClick={onSignup}
-            className="px-4 py-2 rounded-xl text-[13px] font-bold text-white cursor-pointer"
+            className="px-4 py-2 rounded-xl text-[13px] font-bold gh-white cursor-pointer"
             style={{ background: C.accent }}
           >
             Sign up
@@ -315,7 +367,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           <button
             type="button"
             onClick={onContinue}
-            className="gh-slide-in gh-pulse-glow gh-sheen gh-press relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left text-white cursor-pointer"
+            className="gh-slide-in gh-pulse-glow gh-sheen gh-press relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left gh-white cursor-pointer"
             style={{ background: C.accent }}
           >
             <span className="min-w-0">
@@ -339,7 +391,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             {/* Hero */}
             <section className="gh-rise px-5 pt-2" style={{ animationDelay: '0ms' }}>
               <div
-                className="gh-hero-shift relative overflow-hidden rounded-3xl p-6 text-white"
+                className="gh-hero-shift relative overflow-hidden rounded-3xl p-6 gh-white"
                 style={{
                   background: `linear-gradient(135deg, ${C.accent}, color-mix(in srgb, ${C.accent} 50%, #020617))`,
                 }}
@@ -371,13 +423,13 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     {g}
                   </span>
                 ))}
-                <h1 style={{ color: '#fff' }} className="relative text-white text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
+                <h1 style={{ color: '#fff' }} className="relative gh-white text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
                   Study smarter at university.
                 </h1>
-                <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold text-white">
+                <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold gh-white">
                   {PHRASES[phraseIdx]}
                 </p>
-                <p className="relative text-sm mt-1.5 text-white/80 max-w-[32ch] leading-relaxed">
+                <p className="relative text-sm mt-1.5 gh-w80 max-w-[32ch] leading-relaxed">
                   Free lessons in programming, plus internships and scholarships. Sign in when you want your courses and AI tutor.
                 </p>
                 <div className="relative flex flex-wrap gap-2.5 mt-5">
@@ -392,7 +444,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   <button
                     type="button"
                     onClick={onSignup}
-                    className="gh-press px-4 py-2.5 rounded-xl text-[13px] font-bold text-white cursor-pointer border border-white/40"
+                    className="gh-press px-4 py-2.5 rounded-xl text-[13px] font-bold gh-white cursor-pointer border border-white/40"
                   >
                     Create account
                   </button>
@@ -431,7 +483,36 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               </div>
             </div>
 
+            {/* Daily tip + streak */}
+            <section className="gh-reveal px-5 mt-8">
+              <div className="rounded-3xl p-4 flex gap-3.5" style={cardStyle}>
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl" style={{ background: C.accentSoft, color: C.accentText }}>
+                  <Lightbulb size={22} />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <h2 className="text-[15px] font-bold tracking-tight">Tip of the day · {tip.tag}</h2>
+                    <span className="gh-streak inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-bold shrink-0" style={{ background: C.accentSoft, color: C.accentText }}>
+                      <Flame size={14} /> Day {streak}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-[13.5px] leading-relaxed" style={{ color: C.text2 }}>{tip.text}</p>
+                  {streak > 1 && (
+                    <p className="mt-2 text-[12px]" style={{ color: C.muted }}>
+                      You have visited {streak} days in a row. Create an account to keep your streak and progress.
+                    </p>
+                  )}
+                </div>
+              </div>
+            </section>
+
             {/* News */}
+            {!newsLoaded && news.length === 0 && (
+              <section className="mt-8 px-5 space-y-3">
+                {sectionTitle('News')}
+                <Skeleton className="h-36 w-full" />
+              </section>
+            )}
             {news.length > 0 && (
               <section className="gh-rise mt-8 space-y-3" style={{ animationDelay: '90ms' }}>
                 <div className="px-5">{sectionTitle('News')}</div>
@@ -452,15 +533,15 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                         key={a.id}
                         type="button"
                         onClick={() => setOpenNews(open ? null : a.id)}
-                        className="gh-press snap-start shrink-0 w-[78%] max-w-xs text-left rounded-3xl p-5 text-white cursor-pointer"
+                        className="gh-press snap-start shrink-0 w-[78%] max-w-xs text-left rounded-3xl p-5 gh-white cursor-pointer"
                         style={{ background: 'linear-gradient(160deg, #1e1b4b, #312e81 55%, #1d4ed8)' }}
                       >
                         <span className="inline-block rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold">{a.type}</span>
                         <p className="text-[17px] font-bold leading-snug mt-3">{a.title}</p>
-                        <p className={`text-[13px] text-white/75 mt-2 leading-relaxed whitespace-pre-line ${open ? '' : 'line-clamp-3'}`}>
+                        <p className={`text-[13px] gh-w75 mt-2 leading-relaxed whitespace-pre-line ${open ? '' : 'line-clamp-3'}`}>
                           {open ? a.content : a.summary || a.content}
                         </p>
-                        <p className="text-[11px] text-white/60 mt-3">{when(a)}</p>
+                        <p className="text-[11px] gh-w60 mt-3">{when(a)}</p>
                       </button>
                     );
                   })}
@@ -516,6 +597,13 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             </section>
 
             {/* Opportunities preview */}
+            {opps === null && (
+              <section className="px-5 mt-8 space-y-3">
+                {sectionTitle('Opportunities')}
+                <Skeleton className="h-16 w-full" />
+                <Skeleton className="h-16 w-full" />
+              </section>
+            )}
             {opps && opps.length > 0 && (
               <section className="gh-reveal px-5 mt-8 space-y-3">
                 {sectionTitle('Opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}
@@ -564,7 +652,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               <button
                 type="button"
                 onClick={onSignup}
-                className="gh-press w-full py-3.5 rounded-2xl text-sm font-bold text-white cursor-pointer"
+                className="gh-press w-full py-3.5 rounded-2xl text-sm font-bold gh-white cursor-pointer"
                 style={{ background: C.accent }}
               >
                 Create a free account
@@ -589,8 +677,10 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           <div className="px-5 py-4 space-y-4 max-w-2xl mx-auto w-full">
             <h2 className="text-2xl font-extrabold tracking-tight">Opportunities</h2>
             {opps === null ? (
-              <div className="flex justify-center py-10" style={{ color: C.muted }}>
-                <Loader2 className="w-5 h-5 animate-spin" />
+              <div className="space-y-3">
+                <Skeleton className="h-20 w-full" />
+                <Skeleton className="h-20 w-full" />
+                <Skeleton className="h-20 w-full" />
               </div>
             ) : opps.length === 0 ? (
               <p className="text-sm" style={{ color: C.muted }}>
