@@ -357,9 +357,9 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                 {[
                   ['π', '80%', '46%', '-10deg', '0s', 26],
                   ['Σ', '70%', '4%', '8deg', '1.2s', 24],
-                  ['</>', '66%', '80%', '0deg', '2.1s', 20],
+                  ['</>', '72%', '14%', '0deg', '2.1s', 18],
                   ['∫', '89%', '24%', '12deg', '0.7s', 30],
-                  ['{ }', '84%', '86%', '-6deg', '3s', 18],
+                  ['{ }', '86%', '40%', '-6deg', '3s', 18],
                   ['λ', '91%', '64%', '10deg', '1.8s', 22],
                 ].map(([g, left, top, r, delay, size]) => (
                   <span
@@ -371,10 +371,10 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     {g}
                   </span>
                 ))}
-                <h1 className="relative text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
+                <h1 style={{ color: '#fff' }} className="relative text-white text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
                   Study smarter at university.
                 </h1>
-                <p key={phraseIdx} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold text-white">
+                <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold text-white">
                   {PHRASES[phraseIdx]}
                 </p>
                 <p className="relative text-sm mt-1.5 text-white/80 max-w-[32ch] leading-relaxed">

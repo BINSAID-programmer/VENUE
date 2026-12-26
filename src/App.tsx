@@ -1004,6 +1004,7 @@ export const App: React.FC = () => {
         {/* Step 3: Login Screen */}
         {currentScreen === 'login' && (
           <LoginScreen
+            onBack={() => handleNavigate('guest')}
             onGoogleSignIn={handleGoogleSignIn}
             onSuccess={async (data) => {
               if (data?.email) {
@@ -1064,6 +1065,7 @@ export const App: React.FC = () => {
         {/* Step 4: Create Account Screen */}
         {(currentScreen === 'signup' || currentScreen === 'auth') && (
           <CreateAccountScreen
+            onBack={() => handleNavigate('guest')}
             onGoogleSignIn={handleGoogleSignIn}
             onSuccess={async (data) => {
               const uid = getStudentUid(data.email, data?.uid);
