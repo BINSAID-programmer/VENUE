@@ -57,10 +57,29 @@ export async function authenticatedFetch(
   init?: RequestInit
 ): Promise<Response> {
   const headers = await buildAuthenticatedHeaders(init?.headers);
-  return fetch(input, {
+  const res = await fetch(input, {
     ...init,
     headers,
   });
+  if (res.status !== 401) return res;
+  // Token may have just expired: refresh it once and retry.
+  const fresh = await getFirebaseIdToken(true);
+  if (!fresh) return res;
+  return fetch(input, { ...init, headers: { ...headers, Authorization: `Bearer ${fresh}` } });
+}
+
+/** Turns a failed response into a message that says what went wrong and what to do. */
+export function describeApiFailure(res: Response, data: any, fallback: string): string {
+  if (data?.message) return String(data.message);
+  const code = data?.error ? ` ${data.error}` : '';
+  const why =
+    res.status === 401 ? 'Your session expired. Log out and log in again.'
+    : res.status === 403 ? 'This account is not the owner account. Log in with the owner email.'
+    : res.status === 404 ? 'The server does not have this feature yet. Redeploy the server on Render.'
+    : res.status === 413 ? 'The picture is too big. Choose a smaller one.'
+    : res.status >= 500 ? 'The server is waking up or down. Wait a minute and try again.'
+    : '';
+  return `${fallback} (${res.status}${code}). ${why}`.trim();
 }
 
 // [TEMPORARY STAGE 1 DIAGNOSTIC HELPER — REMOVE AFTER VERIFICATION]

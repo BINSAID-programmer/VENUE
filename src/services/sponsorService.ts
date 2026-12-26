@@ -1,4 +1,4 @@
-import { authenticatedFetch } from './apiClient';
+import { authenticatedFetch, describeApiFailure } from './apiClient';
 
 export interface SponsorPublic {
   id: string;
@@ -42,7 +42,7 @@ export const sponsorService = {
   async adminList(): Promise<SponsorAdmin[]> {
     const res = await authenticatedFetch('/api/sponsors/admin/list', { cache: 'no-store' });
     const data = await json(res);
-    if (!res.ok) throw new Error(data?.message || 'Could not load sponsors.');
+    if (!res.ok) throw new Error(describeApiFailure(res, data, 'Could not load sponsors.'));
     return data.sponsors || [];
   },
 
@@ -53,12 +53,12 @@ export const sponsorService = {
       body: JSON.stringify(input),
     });
     const data = await json(res);
-    if (!res.ok) throw new Error(data?.message || 'Could not save the sponsor.');
+    if (!res.ok) throw new Error(describeApiFailure(res, data, 'Could not save the sponsor.'));
   },
 
   async remove(id: string): Promise<void> {
     const res = await authenticatedFetch(`/api/sponsors/admin/${encodeURIComponent(id)}`, { method: 'DELETE' });
-    if (!res.ok) throw new Error('Could not delete.');
+    if (!res.ok) throw new Error(describeApiFailure(res, await json(res), 'Could not delete.'));
   },
 
   /** Shrinks a chosen picture to a small JPEG data URL (max 900px wide). */

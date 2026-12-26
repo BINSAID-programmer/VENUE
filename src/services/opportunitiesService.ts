@@ -1,4 +1,4 @@
-import { authenticatedFetch } from './apiClient';
+import { authenticatedFetch, describeApiFailure } from './apiClient';
 import { CareerOpportunityRecord, EvaluatedCareerOpportunity } from '../types';
 
 export interface PostedOpportunity {
@@ -49,7 +49,7 @@ export const opportunitiesService = {
   async adminList(): Promise<PostedOpportunity[]> {
     const res = await authenticatedFetch('/api/opportunities/admin/list', { cache: 'no-store' });
     const data = await json(res);
-    if (!res.ok) throw new Error(data?.message || 'Could not load opportunities.');
+    if (!res.ok) throw new Error(describeApiFailure(res, data, 'Could not load opportunities.'));
     return data.opportunities || [];
   },
 
@@ -60,12 +60,12 @@ export const opportunitiesService = {
       body: JSON.stringify(input),
     });
     const data = await json(res);
-    if (!res.ok) throw new Error(data?.message || 'Could not save.');
+    if (!res.ok) throw new Error(describeApiFailure(res, data, 'Could not save.'));
   },
 
   async remove(id: string): Promise<void> {
     const res = await authenticatedFetch(`/api/opportunities/admin/${encodeURIComponent(id)}`, { method: 'DELETE' });
-    if (!res.ok) throw new Error('Could not delete.');
+    if (!res.ok) throw new Error(describeApiFailure(res, await json(res), 'Could not delete.'));
   },
 
   /** Convert a posted opportunity to the shape the Scholarships screen already renders. */
