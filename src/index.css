@@ -1621,3 +1621,15 @@ html.light { --venue-name-l: 34%; }
 @media (prefers-reduced-motion: reduce) {
   .gh-slide-in, .gh-nudge, .gh-hero-shift, .gh-row-in { animation: none !important; }
 }
+
+/* Skeleton shimmer + streak flame */
+@keyframes gh-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@keyframes gh-flame { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18) rotate(-6deg); } }
+.gh-skeleton { background: linear-gradient(90deg, var(--venue-bg-subtle) 25%, var(--venue-border-subtle) 50%, var(--venue-bg-subtle) 75%); background-size: 200% 100%; animation: gh-shimmer 1.4s linear infinite; }
+.gh-streak svg { animation: gh-flame 1.6s ease-in-out infinite; transform-origin: 50% 80%; }
+@media (prefers-reduced-motion: reduce) { .gh-skeleton, .gh-streak svg { animation: none; } }
+/* Guest home: text on coloured surfaces stays white in every theme */
+.gh-white { color: #fff !important; }
+.gh-w80 { color: rgba(255,255,255,.82) !important; }
+.gh-w75 { color: rgba(255,255,255,.75) !important; }
+.gh-w60 { color: rgba(255,255,255,.62) !important; }
