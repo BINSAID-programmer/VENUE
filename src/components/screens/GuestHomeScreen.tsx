@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from 'motion/react';
 import { Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
+import { CountUp } from '../ui/CountUp';
 import { AdSlot } from '../sponsors/AdSlot';
 import { announcementsService } from '../../services/announcementsService';
 import type { AnnouncementRecord } from '../../types';
@@ -27,6 +28,63 @@ const LOCKED_FEATURES = [
   { icon: Users, label: 'Community Chat' },
 ];
 
+const MARQUEE = ['Python', 'Statistics', 'Calculus', 'HTML', 'CSS', 'JavaScript', 'Internships', 'Scholarships', 'Past papers', 'AI tutor', 'GPA tracker'];
+
+const CODE_LINES = ['>>> name = "VENUE"', '>>> print("Habari,", name)'];
+const CODE_OUT = 'Habari, VENUE';
+
+/** A small terminal that types a Python line, shows the result, then starts again. */
+const TypingCode: React.FC<{ still: boolean }> = ({ still }) => {
+  const full = CODE_LINES.join('\n');
+  const [n, setN] = useState(still ? full.length : 0);
+  const [out, setOut] = useState(still);
+  useEffect(() => {
+    if (still) return;
+    let alive = true;
+    let timer: ReturnType<typeof setTimeout>;
+    const tick = (i: number) => {
+      if (!alive) return;
+      if (i <= full.length) {
+        setN(i);
+        timer = setTimeout(() => tick(i + 1), full[i - 1] === '\n' ? 380 : 55);
+      } else {
+        setOut(true);
+        timer = setTimeout(() => {
+          if (!alive) return;
+          setOut(false);
+          setN(0);
+          tick(1);
+        }, 3200);
+      }
+    };
+    timer = setTimeout(() => tick(1), 700);
+    return () => {
+      alive = false;
+      clearTimeout(timer);
+    };
+  }, [still, full]);
+  const shown = full.slice(0, n).split('\n');
+  return (
+    <div className="rounded-2xl overflow-hidden" style={{ background: '#0b1220', border: '1px solid rgba(255,255,255,0.08)' }}>
+      <div className="flex items-center gap-1.5 px-3.5 py-2.5" style={{ background: 'rgba(255,255,255,0.04)' }}>
+        <span className="h-2.5 w-2.5 rounded-full" style={{ background: '#fb7185' }} />
+        <span className="h-2.5 w-2.5 rounded-full" style={{ background: '#fbbf24' }} />
+        <span className="h-2.5 w-2.5 rounded-full" style={{ background: '#34d399' }} />
+        <span className="ml-2 text-[11px] text-slate-400">python</span>
+      </div>
+      <pre className="px-4 py-3 text-[13px] leading-6 text-emerald-300 font-mono min-h-[96px] whitespace-pre-wrap">
+        {shown.map((l, i) => (
+          <div key={i}>
+            {l}
+            {i === shown.length - 1 && !out && <span className="gh-cursor" />}
+          </div>
+        ))}
+        {out && <div className="text-sky-300">{CODE_OUT}<span className="gh-cursor" /></div>}
+      </pre>
+    </div>
+  );
+};
+
 /**
  * Free public home: opens before any login so visitors can see sponsors, learn programming and
  * browse opportunities. Everything personal (courses, AI tutor, chat) asks the visitor to log in.
@@ -45,6 +103,34 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
     const t = setInterval(() => setPhraseIdx((i) => (i + 1) % PHRASES.length), 2800);
     return () => clearInterval(t);
   }, []);
+
+  // Sections below the first screen rise into view as the visitor scrolls to them
+  const hostRef = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    const root = hostRef.current;
+    if (!root) return;
+    const els: HTMLElement[] = [];
+    root.querySelectorAll('.gh-reveal:not(.gh-in)').forEach((n) => els.push(n as HTMLElement));
+    if (typeof IntersectionObserver === 'undefined') {
+      els.forEach((e: HTMLElement) => e.classList.add('gh-in'));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((en: IntersectionObserverEntry) => {
+          if (en.isIntersecting) {
+            en.target.classList.add('gh-in');
+            io.unobserve(en.target);
+          }
+        });
+      },
+      { root, threshold: 0.12 }
+    );
+    els.forEach((e: HTMLElement) => io.observe(e));
+    return () => io.disconnect();
+  }, [tab, news.length, opps]);
+
+  const totalLessons = LEARN_TRACKS.reduce((n, t) => n + t.lessons.length, 0);
 
   // News carousel: slides on its own every 5s until the visitor touches it
   const newsRef = useRef<HTMLDivElement | null>(null);
@@ -221,7 +307,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         </div>
       </header>
 
-      <main className="flex-1 min-h-0 overflow-y-auto">
+      <main ref={hostRef as any} className="flex-1 min-h-0 overflow-y-auto">
         <motion.div
           key={tab}
           initial={reduceMotion ? false : { opacity: 0, y: 10 }}
@@ -248,6 +334,23 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   className="gh-drift-b absolute -right-2 top-20 h-28 w-28 rounded-full"
                   style={{ background: 'rgba(255,255,255,0.07)' }}
                 />
+                {[
+                  ['π', '80%', '46%', '-10deg', '0s', 26],
+                  ['Σ', '70%', '4%', '8deg', '1.2s', 24],
+                  ['</>', '66%', '80%', '0deg', '2.1s', 20],
+                  ['∫', '89%', '24%', '12deg', '0.7s', 30],
+                  ['{ }', '84%', '86%', '-6deg', '3s', 18],
+                  ['λ', '91%', '64%', '10deg', '1.8s', 22],
+                ].map(([g, left, top, r, delay, size]) => (
+                  <span
+                    key={String(g)}
+                    aria-hidden="true"
+                    className="gh-float"
+                    style={{ left: left as string, top: top as string, fontSize: size as number, animationDelay: delay as string, ['--r' as any]: r as string }}
+                  >
+                    {g}
+                  </span>
+                ))}
                 <h1 className="relative text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
                   Study smarter at university.
                 </h1>
@@ -276,6 +379,37 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                 </div>
               </div>
             </section>
+
+            {/* Numbers */}
+            <section className="gh-rise px-5 mt-4" style={{ animationDelay: '60ms' }}>
+              <div className="grid grid-cols-3 rounded-2xl py-3.5 text-center" style={cardStyle}>
+                {[
+                  [<CountUp key="a" value={totalLessons} />, 'free lessons'],
+                  [<CountUp key="b" value={LEARN_TRACKS.length} />, 'learning tracks'],
+                  [<span key="c">Free</span>, 'to start'],
+                ].map(([v, l], i) => (
+                  <div key={i} style={i > 0 ? { borderLeft: `1px solid ${C.border}` } : undefined}>
+                    <p className="text-xl font-extrabold tracking-tight" style={{ color: C.accentText }}>{v}</p>
+                    <p className="text-[11px] mt-0.5" style={{ color: C.muted }}>{l as string}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Topics strip */}
+            <div className="mt-5 overflow-hidden" aria-hidden="true">
+              <div className="gh-marquee-track gap-2.5 pl-2.5">
+                {[...MARQUEE, ...MARQUEE].map((m, i) => (
+                  <span
+                    key={i}
+                    className="shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold"
+                    style={{ background: C.accentSoft, color: C.accentText }}
+                  >
+                    {m}
+                  </span>
+                ))}
+              </div>
+            </div>
 
             {/* News */}
             {news.length > 0 && (
@@ -332,8 +466,9 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             </div>
 
             {/* Free Learn */}
-            <section className="gh-rise px-5 mt-8 space-y-3" style={{ animationDelay: '210ms' }}>
+            <section className="gh-reveal px-5 mt-8 space-y-3">
               {sectionTitle('Learn programming', { label: 'Open Learn', onClick: () => setTab('learn') })}
+              <TypingCode still={!!reduceMotion} />
               <div className="rounded-3xl overflow-hidden" style={cardStyle}>
                 {LEARN_TRACKS.map((t, i) => (
                   <button
@@ -362,15 +497,19 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
             {/* Opportunities preview */}
             {opps && opps.length > 0 && (
-              <section className="gh-rise px-5 mt-8 space-y-3" style={{ animationDelay: '270ms' }}>
+              <section className="gh-reveal px-5 mt-8 space-y-3">
                 {sectionTitle('Opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}
                 {oppList(opps.slice(0, 3))}
               </section>
             )}
 
             {/* Premium */}
-            <section className="gh-rise px-5 mt-8" style={{ animationDelay: '330ms' }}>
-              <div className="rounded-3xl p-5" style={{ background: C.subtle, border: `1px solid ${C.border}` }}>
+            <section className="gh-reveal px-5 mt-8">
+              <div
+                className="gh-glow-border rounded-3xl p-[1.5px]"
+                style={{ backgroundImage: `linear-gradient(90deg, ${C.accent}, #f59e0b, #ec4899, ${C.accent})` }}
+              >
+              <div className="rounded-[22px] p-5" style={{ background: C.subtle }}>
                 <div className="flex items-center gap-2.5">
                   <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: C.accentSoft, color: C.accentText }}>
                     <Crown className="w-[18px] h-[18px]" />
@@ -381,10 +520,11 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   More AI Tutor questions each day, more downloads, every career path and no sponsor banners. Pick a day, week, month or semester plan after you sign up.
                 </p>
               </div>
+              </div>
             </section>
 
             {/* Account features */}
-            <section className="gh-rise px-5 mt-8 space-y-3" style={{ animationDelay: '390ms' }}>
+            <section className="gh-reveal px-5 mt-8 space-y-3">
               {sectionTitle('Included with a free account')}
               <div className="rounded-3xl overflow-hidden" style={cardStyle}>
                 {LOCKED_FEATURES.map(({ icon: Icon, label }, i) => (
@@ -397,7 +537,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   >
                     <Icon className="w-5 h-5 shrink-0" style={{ color: C.accentText }} />
                     <span className="flex-1 text-sm font-semibold">{label}</span>
-                    <Lock className="w-3.5 h-3.5" style={{ color: C.muted }} />
+                    <Lock className="gh-wiggle w-3.5 h-3.5" style={{ color: C.muted }} />
                   </button>
                 ))}
               </div>
