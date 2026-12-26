@@ -33,8 +33,8 @@ const LOCKED_FEATURES = [
 
 const MARQUEE = ['Python', 'Statistics', 'Calculus', 'HTML', 'CSS', 'JavaScript', 'Internships', 'Scholarships', 'Past papers', 'AI tutor', 'GPA tracker'];
 
-const CODE_LINES = ['>>> name = "VENUE"', '>>> print("Habari,", name)'];
-const CODE_OUT = 'Habari, VENUE';
+const CODE_LINES = ['>>> name = "VENUE"', '>>> print("Hello,", name)'];
+const CODE_OUT = 'Hello, VENUE';
 
 /** A small terminal that types a Python line, shows the result, then starts again. */
 const TypingCode: React.FC<{ still: boolean }> = ({ still }) => {
@@ -315,14 +315,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           <button
             type="button"
             onClick={onContinue}
-            className="w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left text-white cursor-pointer"
+            className="gh-slide-in gh-pulse-glow gh-sheen gh-press relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left text-white cursor-pointer"
             style={{ background: C.accent }}
           >
             <span className="min-w-0">
-              <span className="block text-[12px] opacity-80">Umeingia tayari</span>
-              <span className="block text-[15px] font-bold truncate">Endelea kama {signedInName}</span>
+              <span className="block text-[12px] opacity-80">You are signed in</span>
+              <span className="block text-[15px] font-bold truncate">Continue as {signedInName}</span>
             </span>
-            <span className="text-[20px] font-bold" aria-hidden="true">›</span>
+            <span className="gh-nudge text-[22px] font-bold" aria-hidden="true">›</span>
           </button>
         </div>
       )}
@@ -339,7 +339,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             {/* Hero */}
             <section className="gh-rise px-5 pt-2" style={{ animationDelay: '0ms' }}>
               <div
-                className="relative overflow-hidden rounded-3xl p-6 text-white"
+                className="gh-hero-shift relative overflow-hidden rounded-3xl p-6 text-white"
                 style={{
                   background: `linear-gradient(135deg, ${C.accent}, color-mix(in srgb, ${C.accent} 50%, #020617))`,
                 }}
@@ -495,7 +495,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     key={t.id}
                     type="button"
                     onClick={() => setTab('learn')}
-                    className="gh-row w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
+                    className="gh-row gh-row-in w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
                     style={i > 0 ? { borderTop: `1px solid ${C.border}` } : undefined}
                   >
                     <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border ${t.color}`}>
