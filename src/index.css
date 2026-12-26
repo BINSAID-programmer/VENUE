@@ -1603,3 +1603,21 @@ html.light { --venue-name-l: 34%; }
   .gh-float { opacity: .35; }
   .gh-reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Guest home: extra motion */
+@keyframes gh-slide-in { from { opacity: 0; transform: translateY(-14px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes gh-pulse-glow { 0%,100% { box-shadow: 0 0 0 0 rgba(99,102,241,.45); } 50% { box-shadow: 0 0 0 9px rgba(99,102,241,0); } }
+@keyframes gh-nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+@keyframes gh-hue { 0%,100% { filter: hue-rotate(0deg) saturate(1); } 50% { filter: hue-rotate(18deg) saturate(1.15); } }
+@keyframes gh-row-in { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+.gh-slide-in { animation: gh-slide-in .6s cubic-bezier(.2,.8,.2,1) both, gh-pulse-glow 2.6s ease-in-out 1s infinite; }
+.gh-nudge { display: inline-block; animation: gh-nudge 1.2s ease-in-out infinite; }
+.gh-hero-shift { animation: gh-hue 9s ease-in-out infinite; }
+.gh-reveal.gh-in .gh-row-in { animation: gh-row-in .5s cubic-bezier(.2,.8,.2,1) both; }
+.gh-reveal.gh-in .gh-row-in:nth-child(2) { animation-delay: .08s; }
+.gh-reveal.gh-in .gh-row-in:nth-child(3) { animation-delay: .16s; }
+.gh-reveal.gh-in .gh-row-in:nth-child(4) { animation-delay: .24s; }
+.gh-reveal.gh-in .gh-row-in:nth-child(5) { animation-delay: .32s; }
+@media (prefers-reduced-motion: reduce) {
+  .gh-slide-in, .gh-nudge, .gh-hero-shift, .gh-row-in { animation: none !important; }
+}
