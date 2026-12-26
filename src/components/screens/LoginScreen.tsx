@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Lock, Eye, EyeOff, ArrowRight, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
+import { ArrowLeft, Mail, Lock, Eye, EyeOff, ArrowRight, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 import {
   loginWithEmailPassword,
   signInWithGoogle,
@@ -9,12 +9,13 @@ import {
 } from '../../services/firebase';
 
 interface LoginScreenProps {
+  onBack?: () => void;
   onSuccess: (data?: { email: string; uid?: string; emailVerified?: boolean }) => void;
   onGoToSignup: () => void;
   onGoogleSignIn?: () => Promise<void> | void;
 }
 
-export const LoginScreen: React.FC<LoginScreenProps> = ({ onSuccess, onGoToSignup, onGoogleSignIn }) => {
+export const LoginScreen: React.FC<LoginScreenProps> = ({ onSuccess, onGoToSignup, onGoogleSignIn, onBack }) => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -122,6 +123,16 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onSuccess, onGoToSignu
     <div className="min-h-full min-h-screen sm:min-h-full flex-1 flex flex-col justify-between p-5 sm:p-7 bg-gradient-to-b from-[#070b14] via-[#091122] to-[#070b14] overflow-y-auto overflow-x-hidden pb-8">
       {/* Top Header */}
       <div className="pt-2">
+        {onBack && (
+          <button
+            type="button"
+            onClick={onBack}
+            aria-label="Back"
+            className="mb-3 inline-flex items-center gap-1.5 text-sm font-semibold text-slate-300 hover:text-white cursor-pointer"
+          >
+            <ArrowLeft size={18} /> Back
+          </button>
+        )}
         <div className="flex items-center gap-2 mb-2">
           <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-sky-400 flex items-center justify-center shadow-md shadow-blue-600/30">
             <span className="font-extrabold text-white text-base font-['Space_Grotesk']">V</span>

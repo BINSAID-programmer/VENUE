@@ -33,8 +33,8 @@ const LOCKED_FEATURES = [
 
 const MARQUEE = ['Python', 'Statistics', 'Calculus', 'HTML', 'CSS', 'JavaScript', 'Internships', 'Scholarships', 'Past papers', 'AI tutor', 'GPA tracker'];
 
-const CODE_LINES = ['>>> name = "VENUE"', '>>> print("Habari,", name)'];
-const CODE_OUT = 'Habari, VENUE';
+const CODE_LINES = ['>>> name = "VENUE"', '>>> print("Hello,", name)'];
+const CODE_OUT = 'Hello, VENUE';
 
 /** A small terminal that types a Python line, shows the result, then starts again. */
 const TypingCode: React.FC<{ still: boolean }> = ({ still }) => {
@@ -315,14 +315,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           <button
             type="button"
             onClick={onContinue}
-            className="w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left text-white cursor-pointer"
+            className="gh-slide-in gh-pulse-glow gh-sheen gh-press relative overflow-hidden w-full flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left text-white cursor-pointer"
             style={{ background: C.accent }}
           >
             <span className="min-w-0">
-              <span className="block text-[12px] opacity-80">Umeingia tayari</span>
-              <span className="block text-[15px] font-bold truncate">Endelea kama {signedInName}</span>
+              <span className="block text-[12px] opacity-80">You are signed in</span>
+              <span className="block text-[15px] font-bold truncate">Continue as {signedInName}</span>
             </span>
-            <span className="text-[20px] font-bold" aria-hidden="true">›</span>
+            <span className="gh-nudge text-[22px] font-bold" aria-hidden="true">›</span>
           </button>
         </div>
       )}
@@ -339,7 +339,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             {/* Hero */}
             <section className="gh-rise px-5 pt-2" style={{ animationDelay: '0ms' }}>
               <div
-                className="relative overflow-hidden rounded-3xl p-6 text-white"
+                className="gh-hero-shift relative overflow-hidden rounded-3xl p-6 text-white"
                 style={{
                   background: `linear-gradient(135deg, ${C.accent}, color-mix(in srgb, ${C.accent} 50%, #020617))`,
                 }}
@@ -357,9 +357,9 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                 {[
                   ['π', '80%', '46%', '-10deg', '0s', 26],
                   ['Σ', '70%', '4%', '8deg', '1.2s', 24],
-                  ['</>', '66%', '80%', '0deg', '2.1s', 20],
+                  ['</>', '72%', '14%', '0deg', '2.1s', 18],
                   ['∫', '89%', '24%', '12deg', '0.7s', 30],
-                  ['{ }', '84%', '86%', '-6deg', '3s', 18],
+                  ['{ }', '86%', '40%', '-6deg', '3s', 18],
                   ['λ', '91%', '64%', '10deg', '1.8s', 22],
                 ].map(([g, left, top, r, delay, size]) => (
                   <span
@@ -371,10 +371,10 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     {g}
                   </span>
                 ))}
-                <h1 className="relative text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
+                <h1 style={{ color: '#fff' }} className="relative text-white text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
                   Study smarter at university.
                 </h1>
-                <p key={phraseIdx} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold text-white">
+                <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold text-white">
                   {PHRASES[phraseIdx]}
                 </p>
                 <p className="relative text-sm mt-1.5 text-white/80 max-w-[32ch] leading-relaxed">
@@ -495,7 +495,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     key={t.id}
                     type="button"
                     onClick={() => setTab('learn')}
-                    className="gh-row w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
+                    className="gh-row gh-row-in w-full flex items-center gap-3.5 p-4 text-left cursor-pointer"
                     style={i > 0 ? { borderTop: `1px solid ${C.border}` } : undefined}
                   >
                     <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border ${t.color}`}>
