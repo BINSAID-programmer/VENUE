@@ -5,6 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 import { saveStoreFile } from './persistence';
+import { getSupabase } from './supabaseClient';
 
 export interface Sponsor {
   id: string;
@@ -57,20 +58,45 @@ export function isLive(s: Sponsor, now = Date.now()): boolean {
   return true;
 }
 
-export function listPublic() {
-  return Object.values(readAll())
+type Row = {
+  id: string; name: string; title: string; text: string; image_data: string; link_url: string;
+  active: boolean; starts_at: string; ends_at: string; clicks: number; created_at: string; updated_at: string;
+};
+const fromRow = (r: Row): Sponsor => ({
+  id: r.id, name: r.name, title: r.title, text: r.text, imageData: r.image_data, linkUrl: r.link_url,
+  active: r.active, startsAt: r.starts_at, endsAt: r.ends_at, clicks: r.clicks || 0,
+  createdAt: r.created_at, updatedAt: r.updated_at,
+});
+const toRow = (s: Sponsor): Row => ({
+  id: s.id, name: s.name, title: s.title, text: s.text, image_data: s.imageData, link_url: s.linkUrl,
+  active: s.active, starts_at: s.startsAt, ends_at: s.endsAt, clicks: s.clicks,
+  created_at: s.createdAt, updated_at: s.updatedAt,
+});
+
+async function loadAll(): Promise<Record<string, Sponsor>> {
+  const db = getSupabase();
+  if (!db) return readAll();
+  const { data, error } = await db.from('sponsors').select('*');
+  if (error) throw new Error(`Supabase: ${error.message}`);
+  const out: Record<string, Sponsor> = {};
+  for (const r of (data || []) as Row[]) out[r.id] = fromRow(r);
+  return out;
+}
+
+export async function listPublic() {
+  return Object.values(await loadAll())
     .filter((s) => isLive(s))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
     .slice(0, 6)
     .map(({ id, name, title, text, imageData, linkUrl }) => ({ id, name, title, text, imageData, linkUrl }));
 }
 
-export function listAdmin(): Sponsor[] {
-  return Object.values(readAll()).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+export async function listAdmin(): Promise<Sponsor[]> {
+  return Object.values(await loadAll()).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
-export function upsert(input: Record<string, unknown>): { ok: true; sponsor: Sponsor } | { ok: false; error: string } {
-  const all = readAll();
+export async function upsert(input: Record<string, unknown>): Promise<{ ok: true; sponsor: Sponsor } | { ok: false; error: string }> {
+  const all = await loadAll();
   const existing = input.id ? all[String(input.id)] : undefined;
   const now = new Date().toISOString();
   const image = String(input.imageData ?? existing?.imageData ?? '');
@@ -94,12 +120,23 @@ export function upsert(input: Record<string, unknown>): { ok: true; sponsor: Spo
   if (s.name.length < 2) return { ok: false, error: 'Enter the sponsor name.' };
   if (!s.title && !s.imageData) return { ok: false, error: 'Add a title or an image.' };
   if (String(input.linkUrl || '').trim() && !s.linkUrl) return { ok: false, error: 'The link must start with https://' };
-  all[s.id] = s;
-  saveStoreFile(file(), all);
+  const db = getSupabase();
+  if (db) {
+    const { error } = await db.from('sponsors').upsert(toRow(s));
+    if (error) return { ok: false, error: `Could not save to Supabase: ${error.message}` };
+  } else {
+    all[s.id] = s;
+    saveStoreFile(file(), all);
+  }
   return { ok: true, sponsor: s };
 }
 
-export function remove(id: string): boolean {
+export async function remove(id: string): Promise<boolean> {
+  const db = getSupabase();
+  if (db) {
+    const { error, count } = await db.from('sponsors').delete({ count: 'exact' }).eq('id', id);
+    return !error && (count || 0) > 0;
+  }
   const all = readAll();
   if (!all[id]) return false;
   delete all[id];
@@ -107,11 +144,13 @@ export function remove(id: string): boolean {
   return true;
 }
 
-export function recordClick(id: string): string | null {
-  const all = readAll();
+export async function recordClick(id: string): Promise<string | null> {
+  const all = await loadAll();
   const s = all[id];
   if (!s || !isLive(s)) return null;
   s.clicks = (s.clicks || 0) + 1;
-  saveStoreFile(file(), all);
+  const db = getSupabase();
+  if (db) await db.from('sponsors').update({ clicks: s.clicks }).eq('id', id);
+  else saveStoreFile(file(), all);
   return s.linkUrl || null;
 }

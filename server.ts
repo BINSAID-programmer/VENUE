@@ -19,6 +19,7 @@ import * as payments from './payments';
 import * as push from './push';
 import * as lecApps from './lecturerApplications';
 import * as sponsors from './sponsors';
+import { isSupabaseReady } from './supabaseClient';
 import * as daily from './daily';
 import * as opps from './opportunities';
 import { initPersistence, hydrateFromFirestore, saveStoreFile, flushPersistence, getPersistenceStatus } from './persistence';
@@ -863,6 +864,7 @@ app.get('/api/health', (_req, res) => {
     firebaseAdminReady: isFirebaseAdminReady(),
     projectId: FIREBASE_PROJECT_ID,
     persistence: getPersistenceStatus(),
+    supabaseReady: isSupabaseReady(),
     dbReconcile: getReconcileStatus(),
     features: { premium: true, tutorLimits: true, push: push.isPushReady(), uptimeSeconds: Math.round(process.uptime()) },
   });
@@ -1043,37 +1045,45 @@ app.post('/api/daily/submit', requireAuth, (req, res) => {
 
 // ---- Sponsor banners ----
 const sponsorClickLog = new Map<string, number>();
-app.get('/api/sponsors', (_req, res) => {
+app.get('/api/sponsors', async (_req, res) => {
   res.set('Cache-Control', 'public, max-age=60');
-  return res.json({ success: true, sponsors: sponsors.listPublic() });
+  try {
+    return res.json({ success: true, sponsors: await sponsors.listPublic() });
+  } catch {
+    return res.json({ success: true, sponsors: [] });
+  }
 });
 
-app.post('/api/sponsors/:id/click', (req, res) => {
+app.post('/api/sponsors/:id/click', async (req, res) => {
   // Light per-IP throttle so counts are not trivially inflated.
   const key = `${req.ip}:${req.params.id}`;
   const last = sponsorClickLog.get(key) || 0;
   if (Date.now() - last < 30_000) return res.json({ success: true });
   sponsorClickLog.set(key, Date.now());
   if (sponsorClickLog.size > 5000) sponsorClickLog.clear();
-  sponsors.recordClick(req.params.id);
+  try { await sponsors.recordClick(req.params.id); } catch { /* ignore */ }
   return res.json({ success: true });
 });
 
-app.get('/api/sponsors/admin/list', requireAuth, (req, res) => {
+app.get('/api/sponsors/admin/list', requireAuth, async (req, res) => {
   if (!req.user?.isOwner) return res.status(403).json({ success: false, error: 'FORBIDDEN' });
-  return res.json({ success: true, sponsors: sponsors.listAdmin() });
+  try {
+    return res.json({ success: true, sponsors: await sponsors.listAdmin() });
+  } catch (e: any) {
+    return res.status(500).json({ success: false, error: 'STORE_ERROR', message: e?.message || 'Could not load sponsors.' });
+  }
 });
 
-app.post('/api/sponsors/admin', requireAuth, largePayloadJson, (req, res) => {
+app.post('/api/sponsors/admin', requireAuth, largePayloadJson, async (req, res) => {
   if (!req.user?.isOwner) return res.status(403).json({ success: false, error: 'FORBIDDEN' });
-  const r = sponsors.upsert(req.body || {});
+  const r = await sponsors.upsert(req.body || {}).catch((e: any) => ({ ok: false as const, error: String(e?.message || 'Could not save.') }));
   if (!r.ok) return res.status(400).json({ success: false, error: 'INVALID_REQUEST', message: r.error });
   return res.json({ success: true, sponsor: r.sponsor });
 });
 
-app.delete('/api/sponsors/admin/:id', requireAuth, (req, res) => {
+app.delete('/api/sponsors/admin/:id', requireAuth, async (req, res) => {
   if (!req.user?.isOwner) return res.status(403).json({ success: false, error: 'FORBIDDEN' });
-  return res.json({ success: sponsors.remove(req.params.id) });
+  return res.json({ success: await sponsors.remove(req.params.id).catch(() => false) });
 });
 
 // ---- Lecturer self-service applications ----
