@@ -3090,6 +3090,32 @@ app.delete('/api/materials/file', requireAuth, requireRoles(['admin', 'super_adm
 // sign-out/sign-in, admin Materials Management, lecturer workspace, and student courses
 // ============================================================================
 
+// Public teaser for the free home: counts and a few titles only (no files, no uploader details).
+app.get('/api/public/materials-preview', (_req, res) => {
+  res.set('Cache-Control', 'public, max-age=300');
+  try {
+    const list = (Object.values(readAllMaterialsMetadata()) as any[]).filter(
+      (m) => (m.status || 'active') === 'active' && (m.fileName || m.storagePath)
+    );
+    const byType: Record<string, number> = {};
+    list.forEach((m) => {
+      const t = String(m.materialType || 'Notes').slice(0, 40);
+      byType[t] = (byType[t] || 0) + 1;
+    });
+    const recent = list
+      .sort((a, b) => new Date(b.createdAt || b.updatedAt || 0).getTime() - new Date(a.createdAt || a.updatedAt || 0).getTime())
+      .slice(0, 6)
+      .map((m) => ({
+        title: String(m.title || m.fileName || 'Study material').slice(0, 90),
+        courseCode: String(m.courseCode || '').slice(0, 20),
+        materialType: String(m.materialType || 'Notes').slice(0, 40),
+      }));
+    return res.json({ success: true, total: list.length, byType, recent });
+  } catch {
+    return res.json({ success: true, total: 0, byType: {}, recent: [] });
+  }
+});
+
 app.get('/api/materials/metadata', (req, res) => {
   try {
     const {
@@ -9563,9 +9589,11 @@ app.get('/api/admin/analytics/overview', ...requireAdminAuth, (req, res) => {
     }
 
     // 5. Determine verified baseline counts
-    const totalStudents = Math.max(profiles.length, 2);
-    const totalLecturers = 2; // Verified faculty directory
-    const totalAdministrators = 2; // Super Admin + Dept Coordinator
+    // Real counts only (no placeholder minimums), so a new app shows its true size.
+    const roleOf = (p: any) => String(p.role || p.userRole || '').toLowerCase();
+    const totalLecturers = profiles.filter((p) => roleOf(p).includes('lecturer')).length;
+    const totalAdministrators = profiles.filter((p) => roleOf(p).includes('admin')).length;
+    const totalStudents = Math.max(profiles.length - totalLecturers - totalAdministrators, 0);
     const totalUsers = totalStudents + totalLecturers + totalAdministrators;
 
     // Academic Catalogue real counts
