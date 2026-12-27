@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { CountUp } from '../ui/CountUp';
+import { todaysTip } from '../guest/dailyTips';
 import PremiumBanner from '../premium/PremiumBanner';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { DailyChallenge } from '../daily/DailyChallenge';
@@ -29,6 +30,8 @@ import {
   Brain,
   Check,
   Loader2,
+  Lightbulb,
+  Bot,
 } from 'lucide-react';
 import {
   Course,
@@ -593,6 +596,46 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </button>
         </div>
       </section>
+
+      {/* Shortcuts */}
+      <section aria-label="Shortcuts" className="-mx-4 sm:mx-0">
+        <div className="flex gap-2.5 overflow-x-auto px-4 sm:px-0 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {([
+            ['ai-tutor', 'AI Tutor', Bot],
+            ['courses', 'My courses', BookOpen],
+            ['past-papers', 'Past papers', FileText],
+            ['gpa', 'GPA', Calculator],
+            ['learn', 'Learn to code', Brain],
+            ['career', 'Career', Briefcase],
+            ['community', 'Community', Users],
+          ] as const).map(([id, label, Icon]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => onNavigate(id)}
+              className="shrink-0 inline-flex items-center gap-2 rounded-2xl border border-slate-800 bg-slate-900/70 px-4 py-2.5 text-[13px] font-semibold text-slate-100 hover:border-sky-500/40 hover:bg-slate-900 active:scale-[0.97] transition cursor-pointer"
+            >
+              <Icon className="w-4 h-4 text-sky-400" /> {label}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      {/* Tip of the day */}
+      {(() => {
+        const tip = todaysTip();
+        return (
+          <section className="flex gap-3.5 rounded-2xl border border-amber-500/20 bg-amber-500/5 p-4">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+              <Lightbulb className="w-5 h-5" />
+            </span>
+            <div className="min-w-0">
+              <h3 className="text-[14px] font-bold text-white">Tip of the day · {tip.tag}</h3>
+              <p className="mt-1 text-[13px] leading-relaxed text-slate-300">{tip.text}</p>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* 2. Real Exam Countdown Banner (Shown only when student has scheduled an exam) */}
       {nextExam && (
