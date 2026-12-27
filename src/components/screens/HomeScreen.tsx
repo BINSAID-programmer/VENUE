@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { CountUp } from '../ui/CountUp';
 import { todaysTip } from '../guest/dailyTips';
+import { InviteFriendsCard } from '../referral/InviteFriendsCard';
 import PremiumBanner from '../premium/PremiumBanner';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { DailyChallenge } from '../daily/DailyChallenge';
@@ -620,6 +621,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           ))}
         </div>
       </section>
+
+      <InviteFriendsCard />
 
       {/* Tip of the day */}
       {(() => {

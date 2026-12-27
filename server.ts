@@ -19,6 +19,7 @@ import * as payments from './payments';
 import * as push from './push';
 import * as lecApps from './lecturerApplications';
 import * as sponsors from './sponsors';
+import * as referrals from './referrals';
 import { isSupabaseReady } from './supabaseClient';
 import * as daily from './daily';
 import * as opps from './opportunities';
@@ -61,6 +62,7 @@ const ANALYTICS_EVENTS_FILE = path.join(PROFILES_DIR, 'analytics_events.json');
 const AUDIT_LOGS_FILE = path.join(PROFILES_DIR, 'audit_logs.json');
 initPersistence(PROFILES_DIR);
 subs.initSubscriptions(PROFILES_DIR);
+referrals.initReferrals(PROFILES_DIR);
 payments.initPayments(PROFILES_DIR);
 lecApps.initLecturerApplications(PROFILES_DIR);
 sponsors.initSponsors(PROFILES_DIR);
@@ -883,6 +885,20 @@ const requireAuthDiagnostic = requireAuth;
 // ---------------------------------------------------------------------------
 app.get('/api/subscription/status', requireAuth, (req, res) => {
   return res.json({ success: true, ...subs.getStatus(req.user!.uid, Boolean(req.user!.isOwner)) });
+});
+
+// ---- Invite a friend (free Premium days for both) ----
+app.get('/api/referral/me', requireAuth, (req, res) => {
+  return res.json({ success: true, ...referrals.getMine(req.user!.uid) });
+});
+
+app.post('/api/referral/claim', requireAuth, (req, res) => {
+  const r = referrals.claim(
+    { uid: req.user!.uid, email: req.user!.email, emailVerified: Boolean(req.user!.emailVerified) },
+    req.body?.code
+  );
+  if (!r.ok) return res.status(400).json({ success: false, error: r.error, message: r.message });
+  return res.json({ success: true, days: r.days });
 });
 
 app.post('/api/subscription/request', requireAuth, (req, res) => {
