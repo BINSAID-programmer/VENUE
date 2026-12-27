@@ -15,7 +15,7 @@ const UPDATED = 'December 2026';
 const H: React.FC<{ children: React.ReactNode }> = ({ children }) => <h3 className="mt-6 text-[16px] font-bold">{children}</h3>;
 
 export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSignup }) => {
-  const p = (t: string) => <p className="mt-2 text-[14px] leading-relaxed" style={{ color: C.text2 }}>{t}</p>;
+  const p = (t: string) => <p className="mt-2 text-[13px] leading-relaxed" style={{ color: C.text2 }}>{t}</p>;
   return (
     <article className="px-5 py-4 max-w-2xl mx-auto w-full">
       <button type="button" onClick={onBack} className="mb-3 inline-flex items-center gap-1.5 text-sm font-semibold cursor-pointer" style={{ color: C.accentText }}>
@@ -24,7 +24,7 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
 
       {page === 'about' && (
         <>
-          <h2 className="text-2xl font-extrabold tracking-tight">About VENUE</h2>
+          <h2 className="text-xl font-extrabold tracking-tight">About VENUE</h2>
           {p('VENUE is a study platform for university students. It brings an AI tutor, course and GPA tools, past papers, community chat, free programming lessons, and internship and scholarship listings into one app.')}
           <H>Free to start</H>
           {p('The programming lessons, news and opportunity listings are open to everyone without an account. A free account adds your own courses, results and AI study help. Premium plans add higher daily limits and remove sponsor banners.')}
@@ -36,7 +36,7 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
 
       {page === 'privacy' && (
         <>
-          <h2 className="text-2xl font-extrabold tracking-tight">Privacy Policy</h2>
+          <h2 className="text-xl font-extrabold tracking-tight">Privacy Policy</h2>
           <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
           {p('This policy explains what VENUE collects, why, and the choices you have. Using the free pages without an account collects very little. Creating an account collects more, as described below.')}
           <H>What we collect</H>
@@ -62,7 +62,7 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
 
       {page === 'terms' && (
         <>
-          <h2 className="text-2xl font-extrabold tracking-tight">Terms of Use</h2>
+          <h2 className="text-xl font-extrabold tracking-tight">Terms of Use</h2>
           <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
           {p('By using VENUE you agree to these terms. If you do not agree, please do not use the app.')}
           <H>Your account</H>

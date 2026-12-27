@@ -876,6 +876,7 @@ export const App: React.FC = () => {
         </div>
       )}
       <DeviceWrapper
+        bare={!showBottomNav}
         fullWidth={
           currentScreen === 'admin' ||
           currentScreen === 'lecturer' ||
