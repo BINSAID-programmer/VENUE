@@ -5,9 +5,11 @@ import { useTheme } from '../../context/ThemeContext';
 interface DeviceWrapperProps {
   children: React.ReactNode;
   fullWidth?: boolean;
+  /** No bottom navigation on this screen: do not reserve space for it. */
+  bare?: boolean;
 }
 
-export const DeviceWrapper: React.FC<DeviceWrapperProps> = ({ children, fullWidth = false }) => {
+export const DeviceWrapper: React.FC<DeviceWrapperProps> = ({ children, fullWidth = false, bare = false }) => {
   const { isDark } = useTheme();
   // Allow toggling between Smartphone Frame and Expanded responsive view
   const [deviceMode, setDeviceMode] = useState<'mobile-frame' | 'fluid'>('mobile-frame');
@@ -131,7 +133,7 @@ export const DeviceWrapper: React.FC<DeviceWrapperProps> = ({ children, fullWidt
         )}
 
         {/* Inner Scrollable Screen Content */}
-        <div className="flex-1 w-full min-h-0 flex flex-col overflow-y-auto relative custom-scrollbar pb-20">
+        <div className={`flex-1 w-full min-h-0 flex flex-col overflow-y-auto relative custom-scrollbar ${bare ? '' : 'pb-20'}`}>
           {children}
         </div>
       </div>
