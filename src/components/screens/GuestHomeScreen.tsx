@@ -1,8 +1,10 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
+import { User, Compass, Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { ThemeToggle } from '../ThemeToggle';
+import { GuestCareerTab } from '../guest/GuestCareerTab';
+import { GuestProfileTab } from '../guest/GuestProfileTab';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { CountUp } from '../ui/CountUp';
 import { AdSlot } from '../sponsors/AdSlot';
@@ -23,7 +25,7 @@ interface GuestHomeScreenProps {
   onContinue?: () => void;
 }
 
-type GuestTab = 'home' | 'learn' | 'opportunities';
+type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities';
 
 const LOCKED_FEATURES = [
   { icon: Bot, label: 'AI Tutor & Study Mode' },
@@ -77,6 +79,14 @@ function useGuestStreak(): number {
 const Skeleton: React.FC<{ className?: string }> = ({ className = '' }) => (
   <div className={`gh-skeleton rounded-2xl ${className}`} aria-hidden="true" />
 );
+
+const TOPICS = [
+  { label: 'Programming', query: 'python', icon: BookOpen },
+  { label: 'Web', query: 'html', icon: Compass },
+  { label: 'Internships', query: 'internship', icon: Briefcase },
+  { label: 'Scholarships', query: 'scholarship', icon: GraduationCap },
+  { label: 'Jobs', query: 'job', icon: Briefcase },
+];
 
 const MARQUEE = ['Python', 'Statistics', 'Calculus', 'HTML', 'CSS', 'JavaScript', 'Internships', 'Scholarships', 'Past papers', 'AI tutor', 'GPA tracker'];
 
@@ -469,51 +479,40 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               </div>
             </section>
 
-            {/* Search */}
+            {/* Search shortcut */}
             <section className="px-5 mt-5">
-              <label className="flex items-center gap-2.5 rounded-2xl px-4 py-3" style={cardStyle}>
+              <button type="button" onClick={() => setTab('search')} className="gh-press w-full flex items-center gap-2.5 rounded-2xl px-4 py-3 text-left cursor-pointer" style={cardStyle}>
                 <Search size={18} style={{ color: C.muted }} aria-hidden="true" />
-                <input
-                  type="search"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search lessons and opportunities"
-                  aria-label="Search lessons and opportunities"
-                  className="min-w-0 flex-1 bg-transparent text-[14px] outline-none"
-                  style={{ color: C.text }}
-                />
-              </label>
-              {query.trim().length >= 2 && (() => {
-                const q = query.trim().toLowerCase();
-                const trackHits = LEARN_TRACKS.filter((t) => `${t.title} ${t.tagline}`.toLowerCase().includes(q)).slice(0, 3);
-                const oppHits = (opps || []).filter((o) => `${o.title} ${o.organization} ${o.type}`.toLowerCase().includes(q)).slice(0, 3);
-                return (
-                  <div className="mt-2 rounded-2xl overflow-hidden" style={cardStyle}>
-                    {trackHits.map((t) => (
-                      <button key={t.id} type="button" onClick={() => setTab('learn')} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer">
-                        <BookOpen size={16} style={{ color: C.accentText }} />
-                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{t.title}</span>
-                        <span className="text-[11px]" style={{ color: C.muted }}>Lessons</span>
-                      </button>
-                    ))}
-                    {oppHits.map((o) => (
-                      <button key={o.id} type="button" onClick={() => openOpp(o)} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
-                        <Briefcase size={16} style={{ color: C.accentText }} />
-                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{o.title}</span>
-                        <span className="text-[11px]" style={{ color: C.muted }}>{o.type}</span>
-                      </button>
-                    ))}
-                    {trackHits.length + oppHits.length === 0 && (
-                      <p className="px-4 py-3 text-[13px]" style={{ color: C.muted }}>No free lessons or opportunities match "{query.trim()}".</p>
-                    )}
-                    <button type="button" onClick={onLogin} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
-                      <Lock size={16} style={{ color: C.muted }} />
-                      <span className="min-w-0 flex-1 text-[13px]" style={{ color: C.text2 }}>Log in to search your courses, past papers and notes</span>
-                      <ChevronRight size={16} style={{ color: C.muted }} />
-                    </button>
-                  </div>
-                );
-              })()}
+                <span className="text-[14px]" style={{ color: C.muted }}>Search lessons and opportunities</span>
+              </button>
+            </section>
+
+            {/* Topics */}
+            <section className="mt-6">
+              <div className="px-5">{sectionTitle('Topics')}</div>
+              <div className="mt-3 flex gap-2.5 overflow-x-auto px-5 pb-1 gh-hide-scroll">
+                {TOPICS.map((t) => (
+                  <button
+                    key={t.label}
+                    type="button"
+                    onClick={() => { setQuery(t.query); setTab('search'); }}
+                    className="gh-press shrink-0 inline-flex items-center gap-2 rounded-2xl px-4 py-3 text-[13.5px] font-semibold cursor-pointer"
+                    style={cardStyle}
+                  >
+                    <t.icon size={17} style={{ color: C.accentText }} /> {t.label}
+                  </button>
+                ))}
+              </div>
+            </section>
+
+            {/* Premium promo */}
+            <section className="px-5 mt-6">
+              <button type="button" onClick={() => setTab('profile')} className="gh-press w-full rounded-3xl p-5 text-left cursor-pointer" style={{ background: C.subtle, border: `1.5px solid ${C.accent}` }}>
+                <span className="inline-flex items-center gap-1.5 text-[13px] font-bold" style={{ color: C.accentText }}><Crown size={16} /> VENUE Premium</span>
+                <span className="mt-1.5 block text-[20px] font-extrabold tracking-tight">Study without limits from TZS 300</span>
+                <span className="mt-1 block text-[13px]" style={{ color: C.text2 }}>Pay for a day, a week, a month or a semester.</span>
+                <span className="mt-3 inline-block rounded-xl px-4 py-2 text-[13px] font-bold gh-white" style={{ background: C.accent }}>See plans</span>
+              </button>
             </section>
 
             {/* Topics strip */}
@@ -709,6 +708,70 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           </div>
         )}
 
+        {tab === 'search' && (
+          <div className="px-5 py-4 max-w-2xl mx-auto w-full space-y-4">
+            <h2 className="text-2xl font-extrabold tracking-tight">Search</h2>
+            
+            <section>
+              <label className="flex items-center gap-2.5 rounded-2xl px-4 py-3" style={cardStyle}>
+                <Search size={18} style={{ color: C.muted }} aria-hidden="true" />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Search lessons and opportunities"
+                  aria-label="Search lessons and opportunities"
+                  className="min-w-0 flex-1 bg-transparent text-[14px] outline-none"
+                  style={{ color: C.text }}
+                />
+              </label>
+              {query.trim().length >= 2 && (() => {
+                const q = query.trim().toLowerCase();
+                const trackHits = LEARN_TRACKS.filter((t) => `${t.title} ${t.tagline}`.toLowerCase().includes(q)).slice(0, 3);
+                const oppHits = (opps || []).filter((o) => `${o.title} ${o.organization} ${o.type}`.toLowerCase().includes(q)).slice(0, 3);
+                return (
+                  <div className="mt-2 rounded-2xl overflow-hidden" style={cardStyle}>
+                    {trackHits.map((t) => (
+                      <button key={t.id} type="button" onClick={() => setTab('learn')} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer">
+                        <BookOpen size={16} style={{ color: C.accentText }} />
+                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{t.title}</span>
+                        <span className="text-[11px]" style={{ color: C.muted }}>Lessons</span>
+                      </button>
+                    ))}
+                    {oppHits.map((o) => (
+                      <button key={o.id} type="button" onClick={() => openOpp(o)} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
+                        <Briefcase size={16} style={{ color: C.accentText }} />
+                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{o.title}</span>
+                        <span className="text-[11px]" style={{ color: C.muted }}>{o.type}</span>
+                      </button>
+                    ))}
+                    {trackHits.length + oppHits.length === 0 && (
+                      <p className="px-4 py-3 text-[13px]" style={{ color: C.muted }}>No free lessons or opportunities match "{query.trim()}".</p>
+                    )}
+                    <button type="button" onClick={onLogin} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
+                      <Lock size={16} style={{ color: C.muted }} />
+                      <span className="min-w-0 flex-1 text-[13px]" style={{ color: C.text2 }}>Log in to search your courses, past papers and notes</span>
+                      <ChevronRight size={16} style={{ color: C.muted }} />
+                    </button>
+                  </div>
+                );
+              })()}
+            </section>
+
+            <div className="flex flex-wrap gap-2">
+              {TOPICS.map((t) => (
+                <button key={t.label} type="button" onClick={() => setQuery(t.query)} className="gh-press rounded-full px-3.5 py-1.5 text-[13px] font-semibold cursor-pointer" style={{ background: C.accentSoft, color: C.accentText }}>{t.label}</button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {tab === 'career' && (
+          <GuestCareerTab colors={C} onOpenLearn={() => setTab('learn')} onOpenOpportunities={() => setTab('opportunities')} onSignup={onSignup} />
+        )}
+
+        {tab === 'profile' && <GuestProfileTab colors={C} onLogin={onLogin} onSignup={onSignup} />}
+
         {tab === 'learn' && (
           <Suspense
             fallback={
@@ -747,20 +810,11 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         className="shrink-0 flex px-2 pb-[env(safe-area-inset-bottom)]"
         style={{ background: 'var(--venue-nav-bg)', borderTop: `1px solid ${C.border}` }}
       >
-        {navBtn('home', 'Home', HomeIcon)}
+        {navBtn('home', 'Explore', Compass)}
+        {navBtn('career', 'Career', GraduationCap)}
         {navBtn('learn', 'Learn', BookOpen)}
-        {navBtn('opportunities', 'Opportunities', Briefcase)}
-        <button
-          type="button"
-          onClick={onLogin}
-          className="flex-1 flex flex-col items-center gap-1 pt-2 pb-1.5 text-[11px] font-semibold cursor-pointer"
-          style={{ color: C.muted }}
-        >
-          <span className="flex items-center justify-center h-7 w-14 rounded-full">
-            <LogIn className="w-[18px] h-[18px]" />
-          </span>
-          Log in
-        </button>
+        {navBtn('search', 'Search', Search)}
+        {navBtn('profile', 'Profile', User)}
       </nav>
     </div>
   );
