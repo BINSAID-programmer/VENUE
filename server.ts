@@ -940,35 +940,44 @@ app.post('/api/subscription/admin/requests/:id/decision', requireAuth, (req, res
 
 // ---- Posted opportunities (internships, attachments, jobs...) ----
 const oppClickLog = new Map<string, number>();
-app.get('/api/opportunities', (_req, res) => {
+app.get('/api/opportunities', async (_req, res) => {
   res.set('Cache-Control', 'public, max-age=60');
-  return res.json({ success: true, opportunities: opps.listPublic().map(({ clicks, active, ...o }) => o) });
+  try {
+    const list = await opps.listPublic();
+    return res.json({ success: true, opportunities: list.map(({ clicks, active, ...o }) => o) });
+  } catch {
+    return res.json({ success: true, opportunities: [] });
+  }
 });
 
-app.post('/api/opportunities/:id/click', (req, res) => {
+app.post('/api/opportunities/:id/click', async (req, res) => {
   const key = `${req.ip}:${req.params.id}`;
   if (Date.now() - (oppClickLog.get(key) || 0) < 30_000) return res.json({ success: true });
   oppClickLog.set(key, Date.now());
   if (oppClickLog.size > 5000) oppClickLog.clear();
-  opps.recordClick(req.params.id);
+  try { await opps.recordClick(req.params.id); } catch { /* ignore */ }
   return res.json({ success: true });
 });
 
-app.get('/api/opportunities/admin/list', requireAuth, (req, res) => {
+app.get('/api/opportunities/admin/list', requireAuth, async (req, res) => {
   if (!req.user?.isOwner) return res.status(403).json({ success: false, error: 'FORBIDDEN' });
-  return res.json({ success: true, opportunities: opps.listAdmin() });
+  try {
+    return res.json({ success: true, opportunities: await opps.listAdmin() });
+  } catch (e: any) {
+    return res.status(500).json({ success: false, error: 'STORE_ERROR', message: e?.message || 'Could not load opportunities.' });
+  }
 });
 
-app.post('/api/opportunities/admin', requireAuth, (req, res) => {
+app.post('/api/opportunities/admin', requireAuth, async (req, res) => {
   if (!req.user?.isOwner) return res.status(403).json({ success: false, error: 'FORBIDDEN' });
-  const r = opps.upsert(req.body || {});
+  const r = await opps.upsert(req.body || {}).catch((e: any) => ({ ok: false as const, error: String(e?.message || 'Could not save.') }));
   if (!r.ok) return res.status(400).json({ success: false, error: 'INVALID_REQUEST', message: r.error });
   return res.json({ success: true, opportunity: r.item });
 });
 
-app.delete('/api/opportunities/admin/:id', requireAuth, (req, res) => {
+app.delete('/api/opportunities/admin/:id', requireAuth, async (req, res) => {
   if (!req.user?.isOwner) return res.status(403).json({ success: false, error: 'FORBIDDEN' });
-  return res.json({ success: opps.remove(req.params.id) });
+  return res.json({ success: await opps.remove(req.params.id).catch(() => false) });
 });
 
 // ---- Daily Challenge (XP + streak) ----
