@@ -1,10 +1,13 @@
-# Pings the VENUE backend (Render) every 10 minutes so the free instance does not go to sleep.
+# PAUSED: pinging every 10 minutes keeps the instance on 24/7, which used up Render's free monthly
+# hours (shared by all services) and got the service suspended. Run it manually from the Actions tab
+# when needed. Re-enable the schedule only on a paid Render plan.
+# Pings the VENUE backend (Render) so the free instance wakes up.
 # It only calls the public /api/ping route and sends no data or secrets.
 name: keep-render-awake
 
 on:
-  schedule:
-    - cron: '*/10 * * * *'
+  # schedule:
+  #   - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions: {}
