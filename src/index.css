@@ -1633,3 +1633,5 @@ html.light { --venue-name-l: 34%; }
 .gh-w80 { color: rgba(255,255,255,.82) !important; }
 .gh-w75 { color: rgba(255,255,255,.75) !important; }
 .gh-w60 { color: rgba(255,255,255,.62) !important; }
+.gh-hide-scroll { scrollbar-width: none; }
+.gh-hide-scroll::-webkit-scrollbar { display: none; }
