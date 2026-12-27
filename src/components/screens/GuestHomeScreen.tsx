@@ -530,6 +530,51 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               </div>
             </div>
 
+            {/* Lessons row */}
+            <section className="mt-8">
+              <div className="px-5">{sectionTitle('Free lessons', { label: 'See all', onClick: () => setTab('learn') })}</div>
+              <div className="mt-3 flex gap-3 overflow-x-auto px-5 pb-1 gh-hide-scroll snap-x">
+                {LEARN_TRACKS.map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setTab('learn')}
+                    className="gh-press snap-start shrink-0 w-[200px] rounded-3xl p-4 text-left cursor-pointer"
+                    style={cardStyle}
+                  >
+                    <span className={`flex h-10 w-10 items-center justify-center rounded-2xl border ${t.color}`}>
+                      <BookOpen className="w-5 h-5" />
+                    </span>
+                    <span className="mt-3 block text-[15px] font-bold" style={{ color: C.text }}>{t.title}</span>
+                    <span className="mt-0.5 block text-[12px]" style={{ color: C.muted }}>{t.lessons.length} lessons, free</span>
+                  </button>
+                ))}
+              </div>
+            </section>
+
+            {/* Opportunities row */}
+            {opps && opps.length > 0 && (
+              <section className="mt-8">
+                <div className="px-5">{sectionTitle('New opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}</div>
+                <div className="mt-3 flex gap-3 overflow-x-auto px-5 pb-1 gh-hide-scroll snap-x">
+                  {opps.slice(0, 8).map((o) => (
+                    <button
+                      key={o.id}
+                      type="button"
+                      onClick={() => openOpp(o)}
+                      className="gh-press snap-start shrink-0 w-[240px] rounded-3xl p-4 text-left cursor-pointer"
+                      style={cardStyle}
+                    >
+                      <span className="inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold" style={{ background: C.accentSoft, color: C.accentText }}>{o.type}</span>
+                      <span className="mt-2 block text-[15px] font-bold line-clamp-2" style={{ color: C.text }}>{o.title}</span>
+                      <span className="mt-1 block text-[12.5px] truncate" style={{ color: C.muted }}>{o.organization}</span>
+                      {o.deadline && <span className="mt-2 block text-[12px]" style={{ color: C.text2 }}>Deadline {o.deadline}</span>}
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* Daily tip + streak */}
             <section className="gh-reveal px-5 mt-8">
               <div className="rounded-3xl p-4 flex gap-3.5" style={cardStyle}>
