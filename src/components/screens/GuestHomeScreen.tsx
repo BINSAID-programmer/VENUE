@@ -1,6 +1,6 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
+import { Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { ThemeToggle } from '../ThemeToggle';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
@@ -141,6 +141,7 @@ const TypingCode: React.FC<{ still: boolean }> = ({ still }) => {
  */
 export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSignup, signedInName, onContinue }) => {
   const [tab, setTab] = useState<GuestTab>('home');
+  const [query, setQuery] = useState('');
   const [opps, setOpps] = useState<PostedOpportunity[] | null>(null);
   const [news, setNews] = useState<AnnouncementRecord[]>([]);
   const [newsLoaded, setNewsLoaded] = useState(false);
@@ -466,6 +467,53 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   </div>
                 ))}
               </div>
+            </section>
+
+            {/* Search */}
+            <section className="px-5 mt-5">
+              <label className="flex items-center gap-2.5 rounded-2xl px-4 py-3" style={cardStyle}>
+                <Search size={18} style={{ color: C.muted }} aria-hidden="true" />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Search lessons and opportunities"
+                  aria-label="Search lessons and opportunities"
+                  className="min-w-0 flex-1 bg-transparent text-[14px] outline-none"
+                  style={{ color: C.text }}
+                />
+              </label>
+              {query.trim().length >= 2 && (() => {
+                const q = query.trim().toLowerCase();
+                const trackHits = LEARN_TRACKS.filter((t) => `${t.title} ${t.tagline}`.toLowerCase().includes(q)).slice(0, 3);
+                const oppHits = (opps || []).filter((o) => `${o.title} ${o.organization} ${o.type}`.toLowerCase().includes(q)).slice(0, 3);
+                return (
+                  <div className="mt-2 rounded-2xl overflow-hidden" style={cardStyle}>
+                    {trackHits.map((t) => (
+                      <button key={t.id} type="button" onClick={() => setTab('learn')} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer">
+                        <BookOpen size={16} style={{ color: C.accentText }} />
+                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{t.title}</span>
+                        <span className="text-[11px]" style={{ color: C.muted }}>Lessons</span>
+                      </button>
+                    ))}
+                    {oppHits.map((o) => (
+                      <button key={o.id} type="button" onClick={() => openOpp(o)} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
+                        <Briefcase size={16} style={{ color: C.accentText }} />
+                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{o.title}</span>
+                        <span className="text-[11px]" style={{ color: C.muted }}>{o.type}</span>
+                      </button>
+                    ))}
+                    {trackHits.length + oppHits.length === 0 && (
+                      <p className="px-4 py-3 text-[13px]" style={{ color: C.muted }}>No free lessons or opportunities match "{query.trim()}".</p>
+                    )}
+                    <button type="button" onClick={onLogin} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
+                      <Lock size={16} style={{ color: C.muted }} />
+                      <span className="min-w-0 flex-1 text-[13px]" style={{ color: C.text2 }}>Log in to search your courses, past papers and notes</span>
+                      <ChevronRight size={16} style={{ color: C.muted }} />
+                    </button>
+                  </div>
+                );
+              })()}
             </section>
 
             {/* Topics strip */}
