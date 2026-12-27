@@ -11,13 +11,13 @@
 html.theme-blue,
 [data-color-theme='blue'] {
   color-scheme: light;
-  --venue-bg-page: #e4f0fc;
-  --venue-bg-viewport: #e1effc;
-  --venue-bg-card: #f7fbff;
+  --venue-bg-page: #f3f6fb;
+  --venue-bg-viewport: #eef3f9;
+  --venue-bg-card: #fbfcfe;
   --venue-bg-card-elevated: #ffffff;
-  --venue-bg-subtle: #e6f1fc;
-  --venue-border: #b9d4f1;
-  --venue-border-subtle: #d3e5f7;
+  --venue-bg-subtle: #edf2f9;
+  --venue-border: #d2dded;
+  --venue-border-subtle: #e3eaf5;
   --venue-text-primary: #0c2147;
   --venue-text-secondary: #2f4d7a;
   --venue-text-muted: #4f6b97;
@@ -31,25 +31,25 @@ html.theme-blue,
   --venue-status-success: #065f46;
   --venue-status-warning: #92400e;
   --venue-status-error: #be123c;
-  --venue-bubble-assistant: #e6f1fc;
+  --venue-bubble-assistant: #edf2f9;
   --venue-bubble-user: #2563eb;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: #d6e6f8;
-  --venue-scrollbar-thumb: #9bbfe8;
-  --venue-gradient-page: linear-gradient(165deg, #cfe7fc 0%, #edf7fe 100%);
+  --venue-scrollbar-track: #e3eaf5;
+  --venue-scrollbar-thumb: #b4c6e0;
+  --venue-gradient-page: linear-gradient(165deg, #eaf1fa 0%, #f7f9fd 100%);
 }
 
 /* 2. GREEN (light) — Calm & focused */
 html.theme-green,
 [data-color-theme='green'] {
   color-scheme: light;
-  --venue-bg-page: #e0f5ec;
-  --venue-bg-viewport: #c9eadc;
-  --venue-bg-card: #f6fcf9;
+  --venue-bg-page: #f2f7f5;
+  --venue-bg-viewport: #ebf3f0;
+  --venue-bg-card: #fafdfc;
   --venue-bg-card-elevated: #ffffff;
-  --venue-bg-subtle: #e0f4ec;
-  --venue-border: #b0dac9;
-  --venue-border-subtle: #cbe9dd;
+  --venue-bg-subtle: #ebf4f0;
+  --venue-border: #cfe1d9;
+  --venue-border-subtle: #e0ece6;
   --venue-text-primary: #08271f;
   --venue-text-secondary: #2b4f44;
   --venue-text-muted: #486b60;
@@ -63,25 +63,25 @@ html.theme-green,
   --venue-status-success: #065f46;
   --venue-status-warning: #92400e;
   --venue-status-error: #be123c;
-  --venue-bubble-assistant: #e0f4ec;
+  --venue-bubble-assistant: #ebf4f0;
   --venue-bubble-user: #0f7f6d;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: #d3ebe1;
-  --venue-scrollbar-thumb: #92c7b4;
-  --venue-gradient-page: linear-gradient(165deg, #d6f6eb 0%, #eaf9f4 100%);
+  --venue-scrollbar-track: #e0ece6;
+  --venue-scrollbar-thumb: #a9cbbd;
+  --venue-gradient-page: linear-gradient(165deg, #e9f4ef 0%, #f6faf8 100%);
 }
 
 /* 3. PURPLE (light) — Modern & creative */
 html.theme-purple,
 [data-color-theme='purple'] {
   color-scheme: light;
-  --venue-bg-page: #ede6fc;
-  --venue-bg-viewport: #e5dcfa;
-  --venue-bg-card: #faf7ff;
+  --venue-bg-page: #f6f4fb;
+  --venue-bg-viewport: #f0edf8;
+  --venue-bg-card: #fcfbff;
   --venue-bg-card-elevated: #ffffff;
-  --venue-bg-subtle: #ebe3fb;
-  --venue-border: #cbbdf1;
-  --venue-border-subtle: #e0d6f8;
+  --venue-bg-subtle: #f0edf8;
+  --venue-border: #d9d2ea;
+  --venue-border-subtle: #e8e3f3;
   --venue-text-primary: #1b1240;
   --venue-text-secondary: #41357a;
   --venue-text-muted: #615694;
@@ -95,25 +95,25 @@ html.theme-purple,
   --venue-status-success: #065f46;
   --venue-status-warning: #92400e;
   --venue-status-error: #be123c;
-  --venue-bubble-assistant: #ebe3fb;
+  --venue-bubble-assistant: #f0edf8;
   --venue-bubble-user: #6a48dc;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: #e0d7f5;
-  --venue-scrollbar-thumb: #b3a2e6;
-  --venue-gradient-page: linear-gradient(165deg, #e9dffd 0%, #f5f1fe 100%);
+  --venue-scrollbar-track: #e8e3f3;
+  --venue-scrollbar-thumb: #c3b7e2;
+  --venue-gradient-page: linear-gradient(165deg, #efeaf9 0%, #f9f7fd 100%);
 }
 
 /* 4. BEIGE & ORANGE (light) — Warm & friendly */
 html.theme-beige,
 [data-color-theme='beige'] {
   color-scheme: light;
-  --venue-bg-page: #faeedb;
-  --venue-bg-viewport: #f6e7c8;
-  --venue-bg-card: #fffaf2;
+  --venue-bg-page: #fbf6ee;
+  --venue-bg-viewport: #f6efe2;
+  --venue-bg-card: #fffcf7;
   --venue-bg-card-elevated: #ffffff;
-  --venue-bg-subtle: #f7ead3;
-  --venue-border: #e8cfa3;
-  --venue-border-subtle: #f2e1c0;
+  --venue-bg-subtle: #f6efe2;
+  --venue-border: #e6d8bf;
+  --venue-border-subtle: #f0e6d3;
   --venue-text-primary: #2c1a08;
   --venue-text-secondary: #583f24;
   --venue-text-muted: #78603f;
@@ -127,12 +127,12 @@ html.theme-beige,
   --venue-status-success: #065f46;
   --venue-status-warning: #854d0e;
   --venue-status-error: #be123c;
-  --venue-bubble-assistant: #f7ead3;
+  --venue-bubble-assistant: #f6efe2;
   --venue-bubble-user: #b45f06;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: #f0e0c2;
-  --venue-scrollbar-thumb: #d1b27c;
-  --venue-gradient-page: linear-gradient(165deg, #fbeed9 0%, #fef3e6 100%);
+  --venue-scrollbar-track: #efe5d1;
+  --venue-scrollbar-thumb: #cdb88f;
+  --venue-gradient-page: linear-gradient(165deg, #f9f1e3 0%, #fdf8f0 100%);
 }
 
 /* 5. DARK BLUE (dark) — Professional */
@@ -1638,3 +1638,11 @@ html.light { --venue-name-l: 34%; }
 
 /* Compact display: Tailwind sizes and spacing are rem based, so this shrinks the whole app about 9%. */
 html { font-size: 14.5px; }
+
+/* Professional finish: consistent keyboard focus, selection colour and crisp text on every theme */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+:where(a, button, input, select, textarea, [role='button'], [tabindex]):focus-visible {
+  outline: 2px solid var(--venue-accent-primary, #4f46e5);
+  outline-offset: 2px;
+}
+::selection { background: var(--venue-accent-subtle, #c7d2fe); color: var(--venue-text-primary, inherit); }
