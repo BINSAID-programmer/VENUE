@@ -45,6 +45,7 @@ const STORE_DEFS: Record<string, StoreDef> = {
   'daily_challenges.json': { kind: 'map', shards: 2 },
   'gamification.json': { kind: 'map', shards: 8 },
   'opportunities.json': { kind: 'map', shards: 2 },
+  'referrals.json': { kind: 'map', shards: 2 },
 };
 
 let firestore: Firestore | null = null;

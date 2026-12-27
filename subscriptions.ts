@@ -299,3 +299,19 @@ export function settlePaidOrder(
   if (!made.ok) return made;
   return decideRequest(made.request.id, true, 'auto:provider', 'Paid by mobile money (confirmed by provider)');
 }
+
+/** Gives free Premium days (referral rewards). Extends an active plan, otherwise starts one. */
+export function grantPremiumDays(uid: string, email: string | undefined, days: number): void {
+  const rec = getRecord(uid);
+  if (email) rec.email = email;
+  const wasActive = isPremiumActive(rec);
+  const base = wasActive ? new Date(rec.premiumUntil as string).getTime() : Date.now();
+  rec.premiumUntil = new Date(base + days * 86400000).toISOString();
+  if (!wasActive) {
+    rec.periodStart = new Date().toISOString();
+    rec.downloadedIds = [];
+    rec.extraDownloads = 0;
+    rec.baseDownloads = PLANS.day.downloads;
+  }
+  saveRecord(rec);
+}

@@ -1,3 +1,5 @@
+import { captureReferralFromUrl } from './services/referralService';
+captureReferralFromUrl();
 if (import.meta.env.PROD && typeof window !== 'undefined' && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker
