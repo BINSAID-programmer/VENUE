@@ -83,8 +83,8 @@ export const DeleteCourseModal: React.FC<DeleteCourseModalProps> = ({
         programmeId: programme.id,
         code,
         canonicalCourseId: course.canonicalCourseId,
-        yearOfStudy: Number(course.yearOfStudy || year || 1),
-        semester: Number(course.semester || semester || 1),
+        yearOfStudy: Number(year || course.yearOfStudy || 1),
+        semester: Number(semester || course.semester || 1),
       });
 
       if (!res.success) {
@@ -96,8 +96,8 @@ export const DeleteCourseModal: React.FC<DeleteCourseModalProps> = ({
       const check = await adminCatalogueService.verifyCourseGone(
         programme.id,
         code,
-        Number(course.yearOfStudy || year || 1),
-        Number(course.semester || semester || 1)
+        Number(year || course.yearOfStudy || 1),
+        Number(semester || course.semester || 1)
       );
       if (!check.gone) {
         setErrorMessage(check.report + ' Please send this message to the developer.');
