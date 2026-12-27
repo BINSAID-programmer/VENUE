@@ -1635,3 +1635,6 @@ html.light { --venue-name-l: 34%; }
 .gh-w60 { color: rgba(255,255,255,.62) !important; }
 .gh-hide-scroll { scrollbar-width: none; }
 .gh-hide-scroll::-webkit-scrollbar { display: none; }
+
+/* Compact display: Tailwind sizes and spacing are rem based, so this shrinks the whole app about 9%. */
+html { font-size: 14.5px; }
