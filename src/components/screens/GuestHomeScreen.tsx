@@ -4,6 +4,7 @@ import { User, Compass, Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Ho
 import { VenueLogo } from '../common/VenueLogo';
 import { ThemeToggle } from '../ThemeToggle';
 import { GuestCareerTab } from '../guest/GuestCareerTab';
+import { GuestLegalTab } from '../guest/GuestLegalTab';
 import { GuestProfileTab } from '../guest/GuestProfileTab';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { CountUp } from '../ui/CountUp';
@@ -25,7 +26,7 @@ interface GuestHomeScreenProps {
   onContinue?: () => void;
 }
 
-type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities';
+type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities' | 'about' | 'privacy' | 'terms';
 
 const LOCKED_FEATURES = [
   { icon: Bot, label: 'AI Tutor & Study Mode' },
@@ -435,13 +436,13 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   </span>
                 ))}
                 <h1 style={{ color: '#fff' }} className="relative gh-white text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
-                  Study smarter at university.
+                  Learn, study and grow, wherever you are.
                 </h1>
                 <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold gh-white">
                   {PHRASES[phraseIdx]}
                 </p>
                 <p className="relative text-sm mt-1.5 gh-w80 max-w-[32ch] leading-relaxed">
-                  Free lessons in programming, plus internships and scholarships. Sign in when you want your courses and AI tutor.
+                  Free programming lessons, internships and scholarships for everyone. Create an account for your courses, GPA and AI tutor.
                 </p>
                 <div className="relative flex flex-wrap gap-2.5 mt-5">
                   <button
@@ -817,6 +818,10 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
         {tab === 'profile' && <GuestProfileTab colors={C} onLogin={onLogin} onSignup={onSignup} />}
 
+        {(tab === 'about' || tab === 'privacy' || tab === 'terms') && (
+          <GuestLegalTab page={tab} colors={C} onBack={() => setTab('home')} onSignup={onSignup} />
+        )}
+
         {tab === 'learn' && (
           <Suspense
             fallback={
@@ -848,6 +853,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           </div>
         )}
         </motion.div>
+        <footer className="px-5 pt-6 pb-8 text-center text-[12px]" style={{ color: C.muted }}>
+          <nav aria-label="Site" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
+            {([['about', 'About'], ['privacy', 'Privacy'], ['terms', 'Terms']] as const).map(([id, label]) => (
+              <button key={id} type="button" onClick={() => setTab(id)} className="font-semibold cursor-pointer underline-offset-2 hover:underline" style={{ color: C.text2 }}>{label}</button>
+            ))}
+          </nav>
+          <p className="mt-3">© {new Date().getFullYear()} VENUE. Study. Practise. Grow.</p>
+        </footer>
       </main>
 
       {/* Bottom bar */}
