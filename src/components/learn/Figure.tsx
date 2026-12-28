@@ -15,12 +15,12 @@ export const Figure: React.FC<{ name: string }> = ({ name }) => {
 
 /** A simple table that works on a phone: scrolls sideways if it is wide. */
 export const LearnTable: React.FC<{ head: string[]; rows: string[][] }> = ({ head, rows }) => (
-  <div data-no-guard="1" style={{ overflowX: 'auto', borderRadius: 14, border: '1px solid #26304f', background: '#0f172a' }}>
+  <div data-no-guard="1" style={{ overflowX: 'auto', borderRadius: 14, border: '1px solid var(--venue-border-subtle)', background: 'var(--venue-bg-card-elevated)' }}>
     <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 12 }}>
       <thead>
         <tr>
           {head.map((h, i) => (
-            <th key={i} style={{ textAlign: 'left', color: '#e2e8f0', background: '#1e293b', padding: '8px 10px', fontWeight: 800, whiteSpace: 'nowrap' }}>
+            <th key={i} style={{ textAlign: 'left', color: 'var(--venue-text-primary)', background: 'var(--venue-bg-subtle)', padding: '8px 10px', fontWeight: 800, whiteSpace: 'nowrap' }}>
               {h}
             </th>
           ))}
@@ -28,9 +28,9 @@ export const LearnTable: React.FC<{ head: string[]; rows: string[][] }> = ({ hea
       </thead>
       <tbody>
         {rows.map((r, i) => (
-          <tr key={i} style={{ borderTop: '1px solid #26304f' }}>
+          <tr key={i} style={{ borderTop: '1px solid var(--venue-border-subtle)' }}>
             {r.map((c, j) => (
-              <td key={j} style={{ color: j === 0 ? '#e2e8f0' : '#cbd5e1', fontWeight: j === 0 ? 700 : 400, padding: '8px 10px', verticalAlign: 'top', lineHeight: '17px', minWidth: j === 0 ? 90 : 120 }}>
+              <td key={j} style={{ color: j === 0 ? 'var(--venue-text-primary)' : 'var(--venue-text-secondary)', fontWeight: j === 0 ? 700 : 400, padding: '8px 10px', verticalAlign: 'top', lineHeight: '17px', minWidth: j === 0 ? 90 : 120 }}>
                 {c}
               </td>
             ))}
