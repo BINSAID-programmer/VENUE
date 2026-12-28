@@ -1646,3 +1646,25 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
   outline-offset: 2px;
 }
 ::selection { background: var(--venue-accent-subtle, #c7d2fe); color: var(--venue-text-primary, inherit); }
+
+/* ============================================================
+   POLISH: type rhythm + one theme-aware accent gradient
+   ============================================================ */
+h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
+p, li { text-wrap: pretty; }
+button, input, select, textarea, table { font-variant-numeric: tabular-nums; }
+h1, h2 { font-weight: 800; }
+
+/* Primary blue/sky/indigo gradient buttons follow the active theme's accent (danger and warning buttons keep their colours) */
+button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"],
+a:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"] {
+  background-image: linear-gradient(135deg, var(--venue-accent-primary), color-mix(in srgb, var(--venue-accent-primary) 70%, #8b5cf6)) !important;
+  box-shadow: 0 8px 20px -10px color-mix(in srgb, var(--venue-accent-primary) 70%, transparent) !important;
+  border: 0;
+}
+button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"]:hover:not(:disabled) {
+  filter: brightness(1.07);
+}
+button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"]:disabled {
+  filter: saturate(0.6);
+}

@@ -1,5 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { hasAdConsent, onConsentChange } from '../../services/consent';
+import React, { useEffect, useRef } from 'react';
 
 /**
  * Google AdSense slot. Renders nothing until VITE_ADSENSE_CLIENT (ca-pub-...) and VITE_ADSENSE_SLOT
@@ -21,10 +20,8 @@ function ensureScript(client: string) {
 
 export const AdSlot: React.FC<{ className?: string }> = ({ className }) => {
   const pushed = useRef(false);
-  const [ok, setOk] = useState(hasAdConsent());
-  useEffect(() => onConsentChange(() => setOk(hasAdConsent())), []);
   useEffect(() => {
-    if (!ok || !CLIENT || !SLOT || pushed.current) return;
+    if (!CLIENT || !SLOT || pushed.current) return;
     ensureScript(CLIENT);
     try {
       ((window as any).adsbygoogle = (window as any).adsbygoogle || []).push({});
@@ -32,9 +29,9 @@ export const AdSlot: React.FC<{ className?: string }> = ({ className }) => {
     } catch {
       /* ad blocked or not ready: ignore */
     }
-  }, [ok]);
+  }, []);
 
-  if (!CLIENT || !SLOT || !ok) return null;
+  if (!CLIENT || !SLOT) return null;
   return (
     <div className={className} aria-label="Advertisement">
       <p className="text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Ad</p>
