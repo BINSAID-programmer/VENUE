@@ -136,6 +136,7 @@ const TypingCode: React.FC<{ still: boolean }> = ({ still }) => {
 export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSignup, signedInName, onContinue }) => {
   const [tab, setTab] = useState<GuestTab>('home');
   const [query, setQuery] = useState('');
+  const [papers, setPapers] = useState<{ total: number; recent: { title: string; courseCode: string; materialType: string }[] } | null>(null);
   const [opps, setOpps] = useState<PostedOpportunity[] | null>(null);
   const [news, setNews] = useState<AnnouncementRecord[]>([]);
   const [newsLoaded, setNewsLoaded] = useState(false);
@@ -147,6 +148,19 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
   // Rotating line in the hero
   const PHRASES = ['Learn Python and web for free', 'Find internships and scholarships', 'Study with your own AI tutor'];
   const [phraseIdx, setPhraseIdx] = useState(0);
+  useEffect(() => {
+    let alive = true;
+    fetch('/api/public/materials-preview')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (alive && d?.success && Array.isArray(d.recent)) setPapers({ total: Number(d.total) || 0, recent: d.recent });
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   useEffect(() => {
     const t = setInterval(() => setPhraseIdx((i) => (i + 1) % PHRASES.length), 2800);
     return () => clearInterval(t);
@@ -639,6 +653,36 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               <section className="gh-reveal px-5 mt-8 space-y-3">
                 {sectionTitle('Opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}
                 {oppList(opps.slice(0, 3))}
+              </section>
+            )}
+
+            {/* Past papers and notes teaser */}
+            {papers && papers.total > 0 && papers.recent.length > 0 && (
+              <section className="gh-reveal px-5 mt-8 space-y-3">
+                {sectionTitle('Past papers and notes')}
+                <p className="text-[13px]" style={{ color: C.text2 }}>
+                  {papers.total} study materials shared by lecturers and students. Log in to open and download them.
+                </p>
+                <div className="rounded-3xl overflow-hidden" style={cardStyle}>
+                  {papers.recent.map((m, i) => (
+                    <button
+                      key={`${m.title}-${i}`}
+                      type="button"
+                      onClick={onLogin}
+                      className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer"
+                      style={i > 0 ? { borderTop: `1px solid ${C.border}` } : undefined}
+                    >
+                      <FileText className="w-4 h-4 shrink-0" style={{ color: C.accentText }} />
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-[13px] font-semibold truncate" style={{ color: C.text }}>{m.title}</span>
+                        <span className="block text-[11.5px] truncate" style={{ color: C.muted }}>
+                          {[m.courseCode, m.materialType].filter(Boolean).join(' · ')}
+                        </span>
+                      </span>
+                      <Lock className="w-3.5 h-3.5 shrink-0" style={{ color: C.muted }} />
+                    </button>
+                  ))}
+                </div>
               </section>
             )}
 
