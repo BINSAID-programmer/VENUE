@@ -1,3 +1,4 @@
+import { confirmDialog } from '../legal/confirmDialog';
 import React, { useCallback, useEffect, useState } from 'react';
 import { Briefcase, Plus, Trash2 } from 'lucide-react';
 import {
@@ -73,7 +74,7 @@ export function OpportunitiesCard() {
   };
 
   const del = async (o: PostedOpportunity) => {
-    if (!window.confirm(`Delete "${o.title}"?`)) return;
+    if (!await confirmDialog(`Delete "${o.title}"?`)) return;
     try {
       await opportunitiesService.remove(o.id);
       await load();

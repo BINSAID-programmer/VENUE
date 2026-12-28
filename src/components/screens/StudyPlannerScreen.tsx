@@ -1,3 +1,4 @@
+import { confirmDialog } from '../legal/confirmDialog';
 import React, { useState } from 'react';
 import {
   Calendar,
@@ -417,8 +418,8 @@ export const StudyPlannerScreen: React.FC<StudyPlannerScreenProps> = ({
                 {onDeleteExam && (
                   <button
                     type="button"
-                    onClick={() => {
-                      if (window.confirm('Remove this exam?')) onDeleteExam(exam.id);
+                    onClick={async () => {
+                      if (await confirmDialog('Remove this exam?')) onDeleteExam(exam.id);
                     }}
                     className="text-[10px] text-rose-300 underline cursor-pointer"
                   >

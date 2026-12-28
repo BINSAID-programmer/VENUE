@@ -1,3 +1,4 @@
+import { confirmDialog } from '../legal/confirmDialog';
 import React, { useState } from 'react';
 import { Database, Loader2, CheckCircle2, AlertTriangle } from 'lucide-react';
 import {
@@ -145,7 +146,7 @@ export const CatalogueImportCard: React.FC = () => {
   const doImport = async () => {
     if (!bundle || !preview) return;
     const total = preview.rows.reduce((a, r) => a + r.total, 0);
-    if (!window.confirm(`Import ${total} courses (${bundle.intake}) into the catalogue? Existing courses with the same code will be updated. Nothing is deleted.`)) return;
+    if (!await confirmDialog(`Import ${total} courses (${bundle.intake}) into the catalogue? Existing courses with the same code will be updated. Nothing is deleted.`)) return;
     setBusy('import');
     setMessage(null);
     try {
@@ -174,7 +175,7 @@ export const CatalogueImportCard: React.FC = () => {
         return;
       }
       const list = stale.slice(0, 40).map((s) => `${s.programmeId}: ${s.code}`).join('\n');
-      if (!window.confirm(`Hide ${stale.length} courses that are not in the Prospectus?\n\n${list}${stale.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted.`)) return;
+      if (!await confirmDialog(`Hide ${stale.length} courses that are not in the Prospectus?\n\n${list}${stale.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted.`)) return;
       const res = await adminCatalogueService.hideStaleProspectusCourses(stale);
       setMessage({ ok: res.failed === 0, text: `${res.hidden} old courses hidden${res.failed ? `, ${res.failed} failed — run again` : ''}.` });
     } catch (e: any) {
@@ -199,7 +200,7 @@ export const CatalogueImportCard: React.FC = () => {
       }
       const list = fake.slice(0, 40).map((x) => `${x.programmeId}: ${x.code} ${x.title}`).join('\n');
       if (
-        !window.confirm(
+        !await confirmDialog(
           `Hide ${fake.length} made-up courses in ${new Set(fake.map((x) => x.programmeId)).size} programmes? They are not in the Prospectus.\n\n${list}${fake.length > 40 ? '\n...' : ''}\n\nThey are hidden, not deleted. Real older courses are NOT touched.`
         )
       )
@@ -229,7 +230,7 @@ export const CatalogueImportCard: React.FC = () => {
         .map((d) => `${d.programmeId}: ${d.code} (${d.title}) -> keep ${d.keptCode}`)
         .join('\n');
       if (
-        !window.confirm(
+        !await confirmDialog(
           `Found ${dups.length} duplicate courses in ${new Set(dups.map((d) => d.programmeId)).size} programmes (same course, same year and semester, old code).\n\nThe copy from the newest Prospectus stays. The old copy is hidden, not deleted:\n\n${list}${dups.length > 40 ? '\n...' : ''}`
         )
       )

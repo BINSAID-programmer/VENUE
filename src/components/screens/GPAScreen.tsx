@@ -1,3 +1,4 @@
+import { confirmDialog } from '../legal/confirmDialog';
 import React, { useState, useEffect, useMemo } from 'react';
 import {
   GraduationCap,
@@ -318,7 +319,7 @@ export const GPAScreen: React.FC<GPAScreenProps> = ({
 
   // Handle removing a result
   const handleRemoveResult = async (resultId: string) => {
-    if (!confirm('Are you sure you want to remove this grade result?')) return;
+    if (!await confirmDialog('Are you sure you want to remove this grade result?')) return;
     setIsSaving(true);
     setStatusMessage('Removing result...');
 

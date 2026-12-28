@@ -1,3 +1,4 @@
+import { confirmDialog } from '../legal/confirmDialog';
 import React, { useCallback, useEffect, useState } from 'react';
 import { Megaphone, Trash2, Plus } from 'lucide-react';
 import { sponsorService, SponsorAdmin } from '../../services/sponsorService';
@@ -65,7 +66,7 @@ export function SponsorsCard() {
   };
 
   const del = async (s: SponsorAdmin) => {
-    if (!window.confirm(`Delete sponsor "${s.name}"?`)) return;
+    if (!await confirmDialog(`Delete sponsor "${s.name}"?`)) return;
     try {
       await sponsorService.remove(s.id);
       await load();

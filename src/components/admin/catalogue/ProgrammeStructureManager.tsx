@@ -1,3 +1,4 @@
+import { confirmDialog } from '../../legal/confirmDialog';
 import React, { useState, useEffect } from 'react';
 import {
   Calendar,
@@ -181,7 +182,7 @@ export const ProgrammeStructureManager: React.FC<ProgrammeStructureManagerProps>
       return;
     }
 
-    if (!confirm(`Are you sure you want to delete ${yr.label || `Year ${yearNumber}`} from this programme?`)) {
+    if (!await confirmDialog(`Are you sure you want to delete ${yr.label || `Year ${yearNumber}`} from this programme?`)) {
       return;
     }
 
@@ -278,7 +279,7 @@ export const ProgrammeStructureManager: React.FC<ProgrammeStructureManagerProps>
       return;
     }
 
-    if (!confirm(`Are you sure you want to delete Semester ${semesterNumber} from Year ${yearNumber}?`)) {
+    if (!await confirmDialog(`Are you sure you want to delete Semester ${semesterNumber} from Year ${yearNumber}?`)) {
       return;
     }
 
