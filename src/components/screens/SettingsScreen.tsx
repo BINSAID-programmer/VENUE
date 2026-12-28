@@ -193,7 +193,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({ onLogout, onRese
       <div className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 space-y-2">
         <h3 className="text-xs font-bold text-white uppercase tracking-wider">Legal</h3>
         <div className="flex flex-wrap gap-2">
-          {([['privacy', 'Privacy Policy'], ['terms', 'Terms of Use'], ['refund', 'Refund Policy'], ['cookies', 'Cookie Policy']] as const).map(([id, label]) => (
+          {([['privacy', 'Privacy Policy'], ['terms', 'Terms of Use'], ['refund', 'Refund Policy'], ['cookies', 'Cookie Policy'], ['faq', 'FAQ']] as const).map(([id, label]) => (
             <button key={id} type="button" onClick={() => openLegal(id)} className="px-3 py-2 rounded-xl bg-slate-800 text-slate-200 text-xs font-semibold cursor-pointer">{label}</button>
           ))}
         </div>

@@ -1,3 +1,4 @@
+import { captureUtm } from './services/utm';
 import { captureReferralFromUrl } from './services/referralService';
 captureReferralFromUrl();
 if (import.meta.env.PROD && typeof window !== 'undefined' && 'serviceWorker' in navigator) {
@@ -70,3 +71,5 @@ if (typeof document !== 'undefined') {
     }
   });
 }
+
+captureUtm();
