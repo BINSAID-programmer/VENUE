@@ -1,3 +1,4 @@
+import { confirmDialog } from '../../legal/confirmDialog';
 import React, { useState } from 'react';
 import {
   X,
@@ -78,7 +79,7 @@ export const LinkLecturerAccountModal: React.FC<LinkLecturerAccountModalProps> =
   };
 
   const handleUnlink = async () => {
-    if (!window.confirm('Are you sure you want to unlink this account? The lecturer will no longer be able to log in to this faculty profile.')) {
+    if (!await confirmDialog('Are you sure you want to unlink this account? The lecturer will no longer be able to log in to this faculty profile.')) {
       return;
     }
 

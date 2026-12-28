@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { X } from 'lucide-react';
 import { GuestLegalTab, LegalPage } from '../guest/GuestLegalTab';
+import type { ConfirmRequest } from './confirmDialog';
 
 const C = {
   page: 'var(--venue-bg-page)',
@@ -18,6 +19,24 @@ const C = {
 /** Mounted once in App: legal popup. */
 export const LegalHost: React.FC = () => {
   const [page, setPage] = useState<LegalPage | null>(null);
+  const [ask, setAsk] = useState<ConfirmRequest | null>(null);
+
+  useEffect(() => {
+    const on = (e: Event) => {
+      const req = (e as CustomEvent<ConfirmRequest>).detail;
+      setAsk((prev) => {
+        prev?.resolve(false);
+        return req;
+      });
+    };
+    window.addEventListener('venue:confirm', on);
+    return () => window.removeEventListener('venue:confirm', on);
+  }, []);
+
+  const answer = (ok: boolean) => {
+    ask?.resolve(ok);
+    setAsk(null);
+  };
 
   useEffect(() => {
     const open = (e: Event) => setPage((e as CustomEvent<LegalPage>).detail);
@@ -46,6 +65,21 @@ export const LegalHost: React.FC = () => {
       >
         Skip to content
       </a>
+      {ask && (() => {
+        const danger = ask.danger ?? /delete|remove|unlink|hide|reset/i.test(ask.message);
+        return (
+          <div role="alertdialog" aria-modal="true" aria-label={ask.title || 'Please confirm'} className="fixed inset-0 z-[400] flex items-center justify-center bg-black/60 p-5" onClick={() => answer(false)}>
+            <div className="w-full max-w-sm rounded-2xl p-5 shadow-2xl" style={{ background: C.card, color: C.text, border: `1px solid ${C.border}` }} onClick={(e) => e.stopPropagation()}>
+              <h2 className="text-base font-extrabold">{ask.title || 'Are you sure?'}</h2>
+              <p className="mt-2 text-[13px] leading-relaxed whitespace-pre-wrap max-h-[45vh] overflow-y-auto" style={{ color: C.text2 }}>{ask.message}</p>
+              <div className="mt-4 flex gap-2">
+                <button type="button" autoFocus onClick={() => answer(false)} className="flex-1 rounded-xl py-2.5 text-[13px] font-bold cursor-pointer" style={{ background: C.subtle, color: C.text }}>{ask.cancelLabel || 'Cancel'}</button>
+                <button type="button" onClick={() => answer(true)} className="flex-1 rounded-xl py-2.5 text-[13px] font-bold cursor-pointer" style={{ background: danger ? '#dc2626' : C.accent, color: '#fff' }}>{ask.confirmLabel || (danger ? 'Yes, continue' : 'Confirm')}</button>
+              </div>
+            </div>
+          </div>
+        );
+      })()}
       {page && (
         <div role="dialog" aria-modal="true" aria-label="Legal information" className="fixed inset-0 z-[300] flex items-end sm:items-center justify-center bg-black/60" onClick={() => setPage(null)}>
           <div className="relative w-full sm:max-w-lg max-h-[88vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl" style={{ background: C.page, color: C.text, border: `1px solid ${C.border}` }} onClick={(e) => e.stopPropagation()}>

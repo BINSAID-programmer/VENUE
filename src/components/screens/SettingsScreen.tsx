@@ -1,3 +1,4 @@
+import { confirmDialog } from '../legal/confirmDialog';
 import { openLegal } from '../legal/legalEvents';
 import React, { useState } from 'react';
 import {
@@ -31,8 +32,8 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({ onLogout, onRese
   const [aiSuggestions, setAiSuggestions] = useState(true);
   const [resetSuccess, setResetSuccess] = useState(false);
 
-  const handleReset = () => {
-    if (confirm('Reset application prototype data back to initial state?')) {
+  const handleReset = async () => {
+    if (await confirmDialog('Reset application prototype data back to initial state?')) {
       onResetData();
       setResetSuccess(true);
       setTimeout(() => setResetSuccess(false), 2500);

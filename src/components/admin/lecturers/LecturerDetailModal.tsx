@@ -1,3 +1,4 @@
+import { confirmDialog } from '../../legal/confirmDialog';
 import React, { useState, useEffect } from 'react';
 import {
   X,
@@ -104,7 +105,7 @@ export const LecturerDetailModal: React.FC<LecturerDetailModalProps> = ({
 
 This action will ONLY remove the lecturer's teaching assignment relationship. It will NOT delete the course, programme, or any materials.`;
 
-    if (!window.confirm(confirmMsg)) return;
+    if (!await confirmDialog(confirmMsg)) return;
 
     setRemovingId(assignment.id);
     setRemoveError(null);
