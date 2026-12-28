@@ -1,3 +1,4 @@
+import { openLegal } from '../legal/legalEvents';
 import React, { useState, useMemo } from 'react';
 import { ArrowLeft, Mail, Lock, User, ArrowRight, Eye, EyeOff, Check, AlertCircle, Loader2, ShieldCheck } from 'lucide-react';
 import {
@@ -34,6 +35,7 @@ export const CreateAccountScreen: React.FC<CreateAccountScreenProps> = ({
   const [confirmPassword, setConfirmPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+  const [agreed, setAgreed] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [isGoogleLoading, setIsGoogleLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -50,6 +52,11 @@ export const CreateAccountScreen: React.FC<CreateAccountScreenProps> = ({
 
   const handleGoogleClick = async () => {
     setErrorMsg('');
+    if (isLoading || isGoogleLoading) return;
+    if (!agreed) {
+      setErrorMsg('Please tick the box to agree to the Terms and Privacy Policy and confirm you are 13 or older.');
+      return;
+    }
     setIsGoogleLoading(true);
     try {
       if (onGoogleSignIn) {
@@ -87,6 +94,11 @@ export const CreateAccountScreen: React.FC<CreateAccountScreenProps> = ({
     e.preventDefault();
     setErrorMsg('');
 
+    if (isLoading || isGoogleLoading) return;
+    if (!agreed) {
+      setErrorMsg('Please tick the box to agree to the Terms and Privacy Policy and confirm you are 13 or older.');
+      return;
+    }
     const cleanName = fullName.trim();
     const cleanEmail = email.trim();
 
@@ -466,11 +478,20 @@ export const CreateAccountScreen: React.FC<CreateAccountScreenProps> = ({
             )}
           </div>
 
+          <label className="flex items-start gap-2.5 mt-2 text-[12px] text-slate-300 leading-relaxed cursor-pointer">
+            <input id="create-account-consent" type="checkbox" checked={agreed} onChange={(e) => setAgreed(e.target.checked)} className="mt-0.5 w-4 h-4 shrink-0 accent-blue-500" />
+            <span>
+              I agree to the{' '}
+              <button type="button" onClick={() => openLegal('terms')} className="underline text-sky-400 cursor-pointer">Terms</button> and{' '}
+              <button type="button" onClick={() => openLegal('privacy')} className="underline text-sky-400 cursor-pointer">Privacy Policy</button>, and I am 13 or older.
+            </span>
+          </label>
+
           {/* Submit Button */}
           <button
             id="create-account-submit-btn"
             type="submit"
-            disabled={isLoading}
+            disabled={isLoading || !agreed}
             className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-sky-500 hover:from-blue-500 hover:to-sky-400 disabled:opacity-60 text-white font-bold text-xs sm:text-sm shadow-lg shadow-blue-600/30 flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer mt-4"
           >
             {isLoading ? (

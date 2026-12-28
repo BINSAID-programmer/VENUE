@@ -1,3 +1,4 @@
+import { openLegal } from '../legal/legalEvents';
 import React, { useCallback, useEffect, useState } from 'react';
 import { Crown, X, Check, Copy, Sparkles, Loader2, Smartphone, Download, Bot, Compass, Clock, ShieldCheck, MessageCircle, Infinity as InfinityIcon, Minus } from 'lucide-react';
 import { premiumService, PremiumStatus, PlanInfo, PlanId } from '../../services/premiumService';
@@ -195,6 +196,7 @@ export default function PremiumHost() {
           </div>
           <h3 className="text-xl font-extrabold text-white leading-tight">VENUE Premium</h3>
           <p className="text-sm text-slate-300 mt-1">Study without limits. Pay only for the days you need, from TZS {Math.min(...plans.map((p) => p.priceTzs)).toLocaleString()}.</p>
+          <p className="text-[11.5px] text-slate-400 mt-2">One-time payment. Premium does not renew automatically and there is nothing to cancel. Need your money back? See the <button type="button" onClick={() => openLegal('refund')} className="underline cursor-pointer">Refund Policy</button> and <button type="button" onClick={() => openLegal('terms')} className="underline cursor-pointer">Terms</button>.</p>
         </div>
 
         <div className="p-5 space-y-5">

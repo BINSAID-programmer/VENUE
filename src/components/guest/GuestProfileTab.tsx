@@ -26,7 +26,7 @@ export const GuestProfileTab: React.FC<Props> = ({ colors: C, onLogin, onSignup 
   const list = (items: string[]) => (
     <ul className="mt-3 space-y-2">
       {items.map((f) => (
-        <li key={f} className="flex items-start gap-2.5 text-[13.5px]" style={{ color: C.text2 }}>
+        <li key={f} className="flex items-start gap-2.5 text-[12.5px]" style={{ color: C.text2 }}>
           <Check size={16} className="mt-0.5 shrink-0" style={{ color: C.accentText }} /> {f}
         </li>
       ))}
@@ -36,7 +36,7 @@ export const GuestProfileTab: React.FC<Props> = ({ colors: C, onLogin, onSignup 
   return (
     <div className="px-5 py-4 max-w-2xl mx-auto w-full space-y-5">
       <header>
-        <h2 className="text-2xl font-extrabold tracking-tight">Your VENUE</h2>
+        <h2 className="text-xl font-extrabold tracking-tight">Your VENUE</h2>
         <p className="mt-1.5 text-sm" style={{ color: C.text2 }}>Start free. Pay only for the days you need.</p>
       </header>
 
@@ -60,7 +60,7 @@ export const GuestProfileTab: React.FC<Props> = ({ colors: C, onLogin, onSignup 
         <div className="p-5">
           <div className="flex items-center gap-2">
             <Crown size={20} style={{ color: C.accentText }} />
-            <h3 className="text-[17px] font-bold">VENUE Premium</h3>
+            <h3 className="text-[15px] font-bold">VENUE Premium</h3>
           </div>
           <div className="mt-3 grid grid-cols-4 gap-1.5" role="radiogroup" aria-label="Plan length">
             {PLANS.map((p) => (
@@ -77,13 +77,13 @@ export const GuestProfileTab: React.FC<Props> = ({ colors: C, onLogin, onSignup 
               </button>
             ))}
           </div>
-          <p className="mt-4 text-3xl font-extrabold tracking-tight">
+          <p className="mt-4 text-2xl font-extrabold tracking-tight">
             TZS {plan.price.toLocaleString()}
             <span className="ml-1.5 text-[13px] font-medium" style={{ color: C.muted }}>
               for {plan.days === 1 ? '24 hours' : `${plan.days} days`}
             </span>
           </p>
-          <p className="mt-1 text-[12.5px]" style={{ color: C.muted }}>{plan.downloads} downloads included. You choose and pay after you sign up.</p>
+          <p className="mt-1 text-[12.5px]" style={{ color: C.muted }}>{plan.downloads} downloads included. One-time payment: no automatic renewal, nothing to cancel. You choose and pay after you sign up.</p>
           {list(PREMIUM)}
           <button type="button" onClick={onSignup} className="gh-press mt-5 w-full rounded-2xl py-3.5 text-sm font-bold gh-white cursor-pointer" style={{ background: C.accent }}>
             Create an account to get Premium
