@@ -29,13 +29,13 @@ export default function PremiumBanner() {
         onClick={() => premiumService.openPremium()}
         className="w-full flex items-center gap-3 p-3.5 rounded-2xl bg-gradient-to-r from-amber-500/20 to-orange-500/10 border border-amber-500/40 text-left cursor-pointer"
       >
-        <Crown className="w-6 h-6 text-amber-400 shrink-0" />
-        <span className="flex-1 text-xs text-amber-100 leading-relaxed">
-          <b className="text-sm text-white">Get VENUE Premium · from TZS 300</b>
+        <Crown className="w-6 h-6 shrink-0" style={{ color: "var(--venue-accent-text)" }} />
+        <span className="flex-1 text-xs leading-relaxed" style={{ color: "var(--venue-text-secondary)" }}>
+          <b className="text-sm" style={{ color: "var(--venue-text-primary)" }}>Get VENUE Premium · from TZS 300</b>
           <br />
           Unlimited AI Tutor, file downloads and all career paths.
         </span>
-        <ChevronRight className="w-4 h-4 text-amber-300" />
+        <ChevronRight className="w-4 h-4" style={{ color: "var(--venue-accent-text)" }} />
       </button>
     );
   }
@@ -48,13 +48,13 @@ export default function PremiumBanner() {
         onClick={() => premiumService.openPremium()}
         className="w-full flex items-center gap-3 p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-left cursor-pointer"
       >
-        <Crown className="w-5 h-5 text-emerald-400 shrink-0" />
-        <span className="flex-1 text-xs text-emerald-100">
-          <b>Premium active{until ? ` until ${until}` : ''}</b>
+        <Crown className="w-5 h-5 shrink-0" style={{ color: "var(--venue-accent-text)" }} />
+        <span className="flex-1 text-xs" style={{ color: "var(--venue-text-secondary)" }}>
+          <b style={{ color: "var(--venue-text-primary)" }}>Premium active{until ? ` until ${until}` : ''}</b>
           <br />
           {status.downloadsLeft} download{status.downloadsLeft === 1 ? '' : 's'} left this month
         </span>
-        <ChevronRight className="w-4 h-4 text-emerald-300" />
+        <ChevronRight className="w-4 h-4" style={{ color: "var(--venue-accent-text)" }} />
       </button>
     );
   }
@@ -65,14 +65,14 @@ export default function PremiumBanner() {
       onClick={() => premiumService.openPremium()}
       className="w-full flex items-center gap-3 p-3.5 rounded-2xl bg-gradient-to-r from-amber-500/20 to-orange-500/10 border border-amber-500/40 text-left cursor-pointer"
     >
-      <Crown className="w-6 h-6 text-amber-400 shrink-0" />
-      <span className="flex-1 text-xs text-amber-100 leading-relaxed">
-        <b className="text-sm text-white">Get VENUE Premium · from TZS 300</b>
+      <Crown className="w-6 h-6 shrink-0" style={{ color: "var(--venue-accent-text)" }} />
+      <span className="flex-1 text-xs leading-relaxed" style={{ color: "var(--venue-text-secondary)" }}>
+        <b className="text-sm" style={{ color: "var(--venue-text-primary)" }}>Get VENUE Premium · from TZS 300</b>
         <br />
         Unlimited AI Tutor, file downloads and all career paths.
         {status.aiRemainingToday !== null && ` Free AI left today: ${status.aiRemainingToday}.`}
       </span>
-      <ChevronRight className="w-4 h-4 text-amber-300" />
+      <ChevronRight className="w-4 h-4" style={{ color: "var(--venue-accent-text)" }} />
     </button>
   );
 }
