@@ -263,7 +263,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
   const C = {
     page: 'var(--venue-bg-page)',
-    card: 'var(--venue-bg-card-elevated)',
+    card: 'color-mix(in srgb, var(--venue-bg-card-elevated) 62%, transparent)',
     subtle: 'var(--venue-bg-subtle)',
     border: 'var(--venue-border-subtle)',
     text: 'var(--venue-text-primary)',
@@ -357,7 +357,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
   );
 
   return (
-    <div className="flex-1 min-h-0 h-[100dvh] max-h-[100dvh] flex flex-col" style={{ background: C.page, color: C.text }}>
+    <div className="flex-1 min-h-0 h-[100dvh] max-h-[100dvh] flex flex-col" style={{ background: 'transparent', color: C.text }}>
       {/* Top bar */}
       <header className="shrink-0 flex items-center justify-between gap-2 px-5 pt-4 pb-3">
         <div className="flex items-center gap-2.5">
