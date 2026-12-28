@@ -47,7 +47,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
       {/* Logo + brand */}
       <div className="relative z-10 flex flex-col items-center pt-14 px-6">
         <VenueLogo size={72} className="drop-shadow-[0_0_22px_rgba(59,130,246,0.55)]" />
-        <h1 className="mt-3 text-4xl font-extrabold text-white tracking-wide uppercase font-['Space_Grotesk']">
+        <h1 className="mt-3 text-4xl font-extrabold gh-white tracking-wide uppercase font-['Space_Grotesk']">
           VENUE
         </h1>
       </div>
@@ -55,8 +55,8 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
       {/* Actions */}
       <div className="relative z-10 px-6 pb-8 pt-10 space-y-4">
         <div>
-          <h2 className="text-2xl font-extrabold text-white tracking-tight">Welcome to VENUE</h2>
-          <p className="text-sm text-slate-300 mt-1">Your academic journey, all in one place.</p>
+          <h2 className="text-2xl font-extrabold gh-white tracking-tight">Welcome to VENUE</h2>
+          <p className="text-sm gh-w80 mt-1">Your academic journey, all in one place.</p>
         </div>
 
         {googleError && (
@@ -77,14 +77,14 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
         <button
           id="welcome-get-started-btn"
           onClick={onGetStarted}
-          className="w-full py-3.5 rounded-xl bg-transparent border border-white/70 hover:bg-white/10 text-white font-bold text-sm active:scale-95 transition-all cursor-pointer"
+          className="w-full py-3.5 rounded-xl bg-transparent border border-white/70 hover:bg-white/10 gh-white font-bold text-sm active:scale-95 transition-all cursor-pointer"
         >
           Create Account
         </button>
 
         <div className="flex items-center pt-1">
           <div className="flex-1 border-t border-white/15" />
-          <span className="px-3 text-[11px] text-slate-400">or continue with</span>
+          <span className="px-3 text-[11px] gh-w60">or continue with</span>
           <div className="flex-1 border-t border-white/15" />
         </div>
 

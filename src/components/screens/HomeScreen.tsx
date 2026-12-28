@@ -1026,10 +1026,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 key={tile.id}
                 id={`home-tile-${tile.id}`}
                 onClick={() => onNavigate(tile.id)}
-                className={`p-3 rounded-xl border text-left bg-gradient-to-br ${tile.color} hover:scale-[1.02] active:scale-[0.98] transition-all flex flex-col justify-between h-24 relative overflow-hidden group cursor-pointer`}
+                style={{ background: 'var(--venue-bg-card-elevated)', borderColor: 'var(--venue-border-subtle)' }}
+                className={`p-3 rounded-xl border text-left hover:scale-[1.02] active:scale-[0.98] transition-all flex flex-col justify-between h-24 relative overflow-hidden group cursor-pointer`}
               >
                 <div className="flex items-center justify-between w-full">
-                  <div className="p-1.5 rounded-lg bg-slate-900/80 border border-slate-800">
+                  <div className="p-1.5 rounded-lg" style={{ background: 'var(--venue-accent-subtle)', color: 'var(--venue-accent-text)' }}>
                     <Icon className="w-4 h-4" />
                   </div>
                   {tile.isGlowing && (
@@ -1037,8 +1038,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   )}
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-white leading-tight">{tile.title}</h4>
-                  <p className="text-[10px] text-slate-400 mt-0.5 truncate">{tile.count}</p>
+                  <h4 className="text-xs font-bold leading-tight" style={{ color: 'var(--venue-text-primary)' }}>{tile.title}</h4>
+                  <p className="text-[10px] mt-0.5 truncate" style={{ color: 'var(--venue-text-muted)' }}>{tile.count}</p>
                 </div>
               </button>
             );
