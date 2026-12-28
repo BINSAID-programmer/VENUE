@@ -83,7 +83,7 @@ export const GuestProfileTab: React.FC<Props> = ({ colors: C, onLogin, onSignup 
               for {plan.days === 1 ? '24 hours' : `${plan.days} days`}
             </span>
           </p>
-          <p className="mt-1 text-[12.5px]" style={{ color: C.muted }}>{plan.downloads} downloads included. You choose and pay after you sign up.</p>
+          <p className="mt-1 text-[12.5px]" style={{ color: C.muted }}>{plan.downloads} downloads included. One-time payment: no automatic renewal, nothing to cancel. You choose and pay after you sign up.</p>
           {list(PREMIUM)}
           <button type="button" onClick={onSignup} className="gh-press mt-5 w-full rounded-2xl py-3.5 text-sm font-bold gh-white cursor-pointer" style={{ background: C.accent }}>
             Create an account to get Premium

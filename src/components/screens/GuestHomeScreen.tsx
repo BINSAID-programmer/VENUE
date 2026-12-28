@@ -26,7 +26,7 @@ interface GuestHomeScreenProps {
   onContinue?: () => void;
 }
 
-type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities' | 'about' | 'privacy' | 'terms';
+type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities' | 'about' | 'privacy' | 'terms' | 'refund' | 'cookies';
 
 const LOCKED_FEATURES = [
   { icon: Bot, label: 'AI Tutor & Study Mode' },
@@ -818,7 +818,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
         {tab === 'profile' && <GuestProfileTab colors={C} onLogin={onLogin} onSignup={onSignup} />}
 
-        {(tab === 'about' || tab === 'privacy' || tab === 'terms') && (
+        {(tab === 'about' || tab === 'privacy' || tab === 'terms' || tab === 'refund' || tab === 'cookies') && (
           <GuestLegalTab page={tab} colors={C} onBack={() => setTab('home')} onSignup={onSignup} />
         )}
 
@@ -855,7 +855,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         </motion.div>
         <footer className="px-5 pt-6 pb-8 text-center text-[12px]" style={{ color: C.muted }}>
           <nav aria-label="Site" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
-            {([['about', 'About'], ['privacy', 'Privacy'], ['terms', 'Terms']] as const).map(([id, label]) => (
+            {([['about', 'About'], ['privacy', 'Privacy'], ['terms', 'Terms'], ['refund', 'Refunds'], ['cookies', 'Cookies']] as const).map(([id, label]) => (
               <button key={id} type="button" onClick={() => setTab(id)} className="font-semibold cursor-pointer underline-offset-2 hover:underline" style={{ color: C.text2 }}>{label}</button>
             ))}
           </nav>
