@@ -27,7 +27,7 @@ export default function PremiumBanner() {
       <button
         type="button"
         onClick={() => premiumService.openPremium()}
-        className="w-full flex items-center gap-3 p-3.5 rounded-2xl bg-gradient-to-r from-amber-500/20 to-orange-500/10 border border-amber-500/40 text-left cursor-pointer"
+        className="w-full flex items-center gap-3 p-3.5 rounded-2xl border text-left cursor-pointer" style={{ background: "var(--venue-accent-subtle)", borderColor: "var(--venue-border-subtle)" }}
       >
         <Crown className="w-6 h-6 shrink-0" style={{ color: "var(--venue-accent-text)" }} />
         <span className="flex-1 text-xs leading-relaxed" style={{ color: "var(--venue-text-secondary)" }}>
@@ -46,7 +46,7 @@ export default function PremiumBanner() {
       <button
         type="button"
         onClick={() => premiumService.openPremium()}
-        className="w-full flex items-center gap-3 p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-left cursor-pointer"
+        className="w-full flex items-center gap-3 p-3.5 rounded-2xl border text-left cursor-pointer" style={{ background: "var(--venue-accent-subtle)", borderColor: "var(--venue-border-subtle)" }}
       >
         <Crown className="w-5 h-5 shrink-0" style={{ color: "var(--venue-accent-text)" }} />
         <span className="flex-1 text-xs" style={{ color: "var(--venue-text-secondary)" }}>
@@ -63,7 +63,7 @@ export default function PremiumBanner() {
     <button
       type="button"
       onClick={() => premiumService.openPremium()}
-      className="w-full flex items-center gap-3 p-3.5 rounded-2xl bg-gradient-to-r from-amber-500/20 to-orange-500/10 border border-amber-500/40 text-left cursor-pointer"
+      className="w-full flex items-center gap-3 p-3.5 rounded-2xl border text-left cursor-pointer" style={{ background: "var(--venue-accent-subtle)", borderColor: "var(--venue-border-subtle)" }}
     >
       <Crown className="w-6 h-6 shrink-0" style={{ color: "var(--venue-accent-text)" }} />
       <span className="flex-1 text-xs leading-relaxed" style={{ color: "var(--venue-text-secondary)" }}>
