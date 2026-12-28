@@ -133,7 +133,7 @@ export const DeviceWrapper: React.FC<DeviceWrapperProps> = ({ children, fullWidt
         )}
 
         {/* Inner Scrollable Screen Content */}
-        <div className={`flex-1 w-full min-h-0 flex flex-col overflow-y-auto relative custom-scrollbar ${bare ? '' : 'pb-20'}`}>
+        <div id="screen-content" tabIndex={-1} className={`flex-1 w-full min-h-0 flex flex-col overflow-y-auto relative custom-scrollbar ${bare ? '' : 'pb-20'}`}>
           {children}
         </div>
       </div>

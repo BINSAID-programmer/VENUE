@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowLeft } from 'lucide-react';
 
-export type LegalPage = 'about' | 'privacy' | 'terms' | 'refund' | 'cookies';
+export type LegalPage = 'about' | 'privacy' | 'terms' | 'refund' | 'cookies' | 'faq';
 
 interface Props {
   page: LegalPage;
@@ -82,6 +82,28 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
           {p('Internship, scholarship and job listings and sponsor links lead to third parties. VENUE does not guarantee any offer. Check each opportunity before you apply or share personal details.')}
           <H>Changes and availability</H>
           {p('We may change or pause features, and update these terms. Continued use means you accept the updated terms.')}
+        </>
+      )}
+
+      {page === 'faq' && (
+        <>
+          <h2 className="text-xl font-extrabold tracking-tight">Frequently asked questions</h2>
+          <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
+          {([
+            ['Is VENUE free?', 'Yes. Lessons, search, career guides and opportunities are free without an account. Premium adds higher limits and no sponsor banners.'],
+            ['How much is Premium?', 'TZS 300 for a day, TZS 800 for a week, TZS 1,500 for a month and TZS 4,500 for a semester.'],
+            ['Does Premium renew by itself?', 'No. It is a one-time payment and ends when the period ends. There is nothing to cancel.'],
+            ['How do I get a refund?', 'Open Help and Support in the app within 7 days of paying and send the plan, amount and payment reference. See the Refund Policy.'],
+            ['How do I contact you?', 'Through Help and Support inside the app after you sign in.'],
+            ['How do I delete my account?', 'Open Edit Profile in the app and choose Delete account. Your account data is removed.'],
+            ['Who can sign up?', 'Anyone aged 13 or older.'],
+            ['Does VENUE share my data?', 'We do not sell your data. Read the Privacy Policy for what is stored and why.'],
+          ] as const).map(([q, a]) => (
+            <details key={q} className="mt-3 rounded-xl px-3.5 py-3" style={{ background: C.card, border: `1px solid ${C.border}` }}>
+              <summary className="cursor-pointer text-[14px] font-semibold">{q}</summary>
+              {p(a)}
+            </details>
+          ))}
         </>
       )}
 

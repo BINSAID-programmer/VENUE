@@ -36,6 +36,16 @@ export const LegalHost: React.FC = () => {
 
   return (
     <>
+      <a
+        href="#main-content"
+        onClick={(e) => {
+          const t = document.getElementById('main-content') || document.getElementById('screen-content');
+          if (t) { e.preventDefault(); t.focus(); t.scrollIntoView(); }
+        }}
+        className="skip-link"
+      >
+        Skip to content
+      </a>
       {page && (
         <div role="dialog" aria-modal="true" aria-label="Legal information" className="fixed inset-0 z-[300] flex items-end sm:items-center justify-center bg-black/60" onClick={() => setPage(null)}>
           <div className="relative w-full sm:max-w-lg max-h-[88vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl" style={{ background: C.page, color: C.text, border: `1px solid ${C.border}` }} onClick={(e) => e.stopPropagation()}>

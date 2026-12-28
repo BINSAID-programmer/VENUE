@@ -1,6 +1,6 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { User, Compass, Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
+import { ArrowUp, User, Compass, Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
 import { VenueLogo } from '../common/VenueLogo';
 import { ThemeToggle } from '../ThemeToggle';
 import { DAILY_TIPS } from '../guest/dailyTips';
@@ -27,7 +27,7 @@ interface GuestHomeScreenProps {
   onContinue?: () => void;
 }
 
-type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities' | 'about' | 'privacy' | 'terms' | 'refund' | 'cookies';
+type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities' | 'about' | 'privacy' | 'terms' | 'refund' | 'cookies' | 'faq';
 
 const LOCKED_FEATURES = [
   { icon: Bot, label: 'AI Tutor & Study Mode' },
@@ -169,6 +169,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
   // Sections below the first screen rise into view as the visitor scrolls to them
   const hostRef = useRef<HTMLDivElement | null>(null);
+  const [showTop, setShowTop] = useState(false);
+  useEffect(() => {
+    const el = hostRef.current;
+    if (!el) return;
+    const on = () => setShowTop(el.scrollTop > 700);
+    el.addEventListener('scroll', on, { passive: true });
+    return () => el.removeEventListener('scroll', on);
+  }, []);
   useEffect(() => {
     const root = hostRef.current;
     if (!root) return;
@@ -389,7 +397,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         </div>
       )}
 
-      <main ref={hostRef as any} className="flex-1 min-h-0 overflow-y-auto">
+      <main id="main-content" tabIndex={-1} ref={hostRef as any} className="flex-1 min-h-0 overflow-y-auto">
         <motion.div
           key={tab}
           initial={reduceMotion ? false : { opacity: 0, y: 10 }}
@@ -846,7 +854,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
         {tab === 'profile' && <GuestProfileTab colors={C} onLogin={onLogin} onSignup={onSignup} />}
 
-        {(tab === 'about' || tab === 'privacy' || tab === 'terms' || tab === 'refund' || tab === 'cookies') && (
+        {(tab === 'about' || tab === 'privacy' || tab === 'terms' || tab === 'refund' || tab === 'cookies' || tab === 'faq') && (
           <GuestLegalTab page={tab} colors={C} onBack={() => setTab('home')} onSignup={onSignup} />
         )}
 
@@ -883,13 +891,24 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         </motion.div>
         <footer className="px-5 pt-6 pb-8 text-center text-[12px]" style={{ color: C.muted }}>
           <nav aria-label="Site" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
-            {([['about', 'About'], ['privacy', 'Privacy'], ['terms', 'Terms'], ['refund', 'Refunds'], ['cookies', 'Cookies']] as const).map(([id, label]) => (
+            {([['about', 'About'], ['privacy', 'Privacy'], ['terms', 'Terms'], ['refund', 'Refunds'], ['cookies', 'Cookies'], ['faq', 'FAQ']] as const).map(([id, label]) => (
               <button key={id} type="button" onClick={() => setTab(id)} className="font-semibold cursor-pointer underline-offset-2 hover:underline" style={{ color: C.text2 }}>{label}</button>
             ))}
           </nav>
           <p className="mt-3">© {new Date().getFullYear()} VENUE. Study. Practise. Grow.</p>
         </footer>
       </main>
+      {showTop && (
+        <button
+          type="button"
+          aria-label="Back to top"
+          onClick={() => hostRef.current?.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="gh-press absolute right-4 bottom-20 z-30 w-11 h-11 rounded-full flex items-center justify-center shadow-lg cursor-pointer gh-white"
+          style={{ background: C.accent }}
+        >
+          <ArrowUp size={18} />
+        </button>
+      )}
 
       {/* Bottom bar */}
       <nav

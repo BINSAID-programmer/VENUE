@@ -1668,3 +1668,7 @@ button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], 
 button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"]:disabled {
   filter: saturate(0.6);
 }
+
+/* Skip link: visible only when focused with the keyboard */
+.skip-link { position: fixed; left: 8px; top: -60px; z-index: 400; padding: 10px 14px; border-radius: 10px; background: var(--venue-accent-primary); color: #fff; font-weight: 700; font-size: 13px; transition: top .15s; }
+.skip-link:focus { top: 8px; }
