@@ -197,7 +197,6 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({ onLogout, onRese
             <button key={id} type="button" onClick={() => openLegal(id)} className="px-3 py-2 rounded-xl bg-slate-800 text-slate-200 text-xs font-semibold cursor-pointer">{label}</button>
           ))}
         </div>
-        <button type="button" onClick={() => { try { localStorage.removeItem('venue_cookie_consent'); } catch {} window.dispatchEvent(new CustomEvent('venue:consent')); }} className="text-[11px] text-slate-400 underline cursor-pointer">Change cookie choice</button>
       </div>
 
       {/* Account & Storage Actions */}

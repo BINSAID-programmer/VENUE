@@ -106,11 +106,11 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
           <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
           {p('Cookies and local storage are small items saved in your browser. VENUE uses two kinds.')}
           <H>Needed to work</H>
-          {p('Sign-in, your theme, your chosen career role, your visit streak and your cookie choice. These are not used for advertising and do not need consent.')}
+          {p('Sign-in, your theme, your chosen career role, your visit streak and your cookie choice. These are not used for advertising.')}
           <H>Advertising</H>
-          {p('If ads are shown, Google AdSense and its partners may set cookies to show and measure ads. These are loaded only after you press Accept in the cookie banner. If you press Decline, no advertising scripts are loaded.')}
+          {p('If ads are shown, Google AdSense and its partners may set cookies to show and measure ads. Where the law requires your consent (for example in the European Economic Area and the United Kingdom), Google shows its own consent message and respects your choice.')}
           <H>Change your choice</H>
-          {p('Clear this site\'s data in your browser settings and the banner will appear again. You can also manage ad personalisation in your Google account.')}
+          {p('You can manage ad personalisation in your Google account at adssettings.google.com, or clear this site\'s data in your browser settings.')}
         </>
       )}
     </article>
