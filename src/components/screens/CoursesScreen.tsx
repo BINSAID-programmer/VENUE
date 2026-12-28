@@ -503,7 +503,7 @@ export const CoursesScreen: React.FC<CoursesScreenProps> = ({
                     </div>
                   </div>
 
-                  <div className="p-2 rounded-xl bg-slate-800/60 text-slate-400 group-hover:text-sky-400 group-hover:bg-blue-600/20 transition-colors shrink-0">
+                  <div className="p-2 rounded-xl transition-colors shrink-0" style={{ background: "var(--venue-accent-subtle)", color: "var(--venue-accent-text)" }}>
                     <ChevronRight className="w-5 h-5" />
                   </div>
                 </div>
