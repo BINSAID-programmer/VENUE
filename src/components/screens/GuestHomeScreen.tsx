@@ -5,6 +5,7 @@ import { VenueLogo } from '../common/VenueLogo';
 import { ThemeToggle } from '../ThemeToggle';
 import { DAILY_TIPS } from '../guest/dailyTips';
 import { GuestCareerTab } from '../guest/GuestCareerTab';
+import { GuestLegalTab } from '../guest/GuestLegalTab';
 import { GuestProfileTab } from '../guest/GuestProfileTab';
 import { SponsorBanner } from '../sponsors/SponsorBanner';
 import { CountUp } from '../ui/CountUp';
@@ -26,7 +27,7 @@ interface GuestHomeScreenProps {
   onContinue?: () => void;
 }
 
-type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities';
+type GuestTab = 'home' | 'career' | 'learn' | 'search' | 'profile' | 'opportunities' | 'about' | 'privacy' | 'terms' | 'refund' | 'cookies';
 
 const LOCKED_FEATURES = [
   { icon: Bot, label: 'AI Tutor & Study Mode' },
@@ -309,7 +310,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         >
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
-              <p className="text-[15px] font-bold leading-snug" style={{ color: C.text }}>
+              <p className="text-[14px] font-bold leading-snug" style={{ color: C.text }}>
                 {o.title}
               </p>
               <p className="text-xs mt-1" style={{ color: C.muted }}>
@@ -336,7 +337,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
   const sectionTitle = (title: string, action?: { label: string; onClick: () => void }) => (
     <div className="flex items-baseline justify-between">
-      <h2 className="text-[17px] font-bold tracking-tight" style={{ color: C.text }}>
+      <h2 className="text-[15px] font-bold tracking-tight" style={{ color: C.text }}>
         {title}
       </h2>
       {action && (
@@ -353,7 +354,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
       <header className="shrink-0 flex items-center justify-between gap-2 px-5 pt-4 pb-3">
         <div className="flex items-center gap-2.5">
           <VenueLogo size={30} />
-          <span className="text-[17px] font-extrabold tracking-tight font-['Space_Grotesk']">VENUE</span>
+          <span className="text-[15px] font-extrabold tracking-tight font-['Space_Grotesk']">VENUE</span>
         </div>
         <div className="flex items-center gap-1.5">
           <ThemeToggle variant="icon" />
@@ -381,7 +382,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           >
             <span className="min-w-0">
               <span className="block text-[12px] opacity-80">You are signed in</span>
-              <span className="block text-[15px] font-bold truncate">Continue as {signedInName}</span>
+              <span className="block text-[14px] font-bold truncate">Continue as {signedInName}</span>
             </span>
             <span className="gh-nudge text-[22px] font-bold" aria-hidden="true">›</span>
           </button>
@@ -400,7 +401,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             {/* Hero */}
             <section className="gh-rise px-5 pt-2" style={{ animationDelay: '0ms' }}>
               <div
-                className="gh-hero-shift relative overflow-hidden rounded-3xl p-6 gh-white"
+                className="gh-hero-shift relative overflow-hidden rounded-3xl p-5 gh-white"
                 style={{
                   background: `linear-gradient(135deg, ${C.accent}, color-mix(in srgb, ${C.accent} 50%, #020617))`,
                 }}
@@ -432,14 +433,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     {g}
                   </span>
                 ))}
-                <h1 style={{ color: '#fff' }} className="relative gh-white text-[26px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
-                  Study smarter at university.
+                <h1 style={{ color: '#fff' }} className="relative gh-white text-[22px] leading-[1.15] font-extrabold tracking-tight max-w-[15ch]">
+                  Learn, study and grow, wherever you are.
                 </h1>
-                <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[15px] font-semibold gh-white">
+                <p key={phraseIdx} style={{ color: '#fff' }} className="gh-phrase relative mt-3 h-6 text-[14px] font-semibold gh-white">
                   {PHRASES[phraseIdx]}
                 </p>
                 <p className="relative text-sm mt-1.5 gh-w80 max-w-[32ch] leading-relaxed">
-                  Free lessons in programming, plus internships and scholarships. Sign in when you want your courses and AI tutor.
+                  Free programming lessons, internships and scholarships for everyone. Create an account for your courses, GPA and AI tutor.
                 </p>
                 <div className="relative flex flex-wrap gap-2.5 mt-5">
                   <button
@@ -470,7 +471,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   [<span key="c">Free</span>, 'to start'],
                 ].map(([v, l], i) => (
                   <div key={i} style={i > 0 ? { borderLeft: `1px solid ${C.border}` } : undefined}>
-                    <p className="text-xl font-extrabold tracking-tight" style={{ color: C.accentText }}>{v}</p>
+                    <p className="text-lg font-extrabold tracking-tight" style={{ color: C.accentText }}>{v}</p>
                     <p className="text-[11px] mt-0.5" style={{ color: C.muted }}>{l as string}</p>
                   </div>
                 ))}
@@ -481,7 +482,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             <section className="px-5 mt-5">
               <button type="button" onClick={() => setTab('search')} className="gh-press w-full flex items-center gap-2.5 rounded-2xl px-4 py-3 text-left cursor-pointer" style={cardStyle}>
                 <Search size={18} style={{ color: C.muted }} aria-hidden="true" />
-                <span className="text-[14px]" style={{ color: C.muted }}>Search lessons and opportunities</span>
+                <span className="text-[13px]" style={{ color: C.muted }}>Search lessons and opportunities</span>
               </button>
             </section>
 
@@ -494,7 +495,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     key={t.label}
                     type="button"
                     onClick={() => { setQuery(t.query); setTab('search'); }}
-                    className="gh-press shrink-0 inline-flex items-center gap-2 rounded-2xl px-4 py-3 text-[13.5px] font-semibold cursor-pointer"
+                    className="gh-press shrink-0 inline-flex items-center gap-2 rounded-2xl px-3.5 py-2 text-[12.5px] font-semibold cursor-pointer"
                     style={cardStyle}
                   >
                     <t.icon size={17} style={{ color: C.accentText }} /> {t.label}
@@ -507,7 +508,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
             <section className="px-5 mt-6">
               <button type="button" onClick={() => setTab('profile')} className="gh-press w-full rounded-3xl p-5 text-left cursor-pointer" style={{ background: C.subtle, border: `1.5px solid ${C.accent}` }}>
                 <span className="inline-flex items-center gap-1.5 text-[13px] font-bold" style={{ color: C.accentText }}><Crown size={16} /> VENUE Premium</span>
-                <span className="mt-1.5 block text-[20px] font-extrabold tracking-tight">Study without limits from TZS 300</span>
+                <span className="mt-1.5 block text-[17px] font-extrabold tracking-tight">Study without limits from TZS 300</span>
                 <span className="mt-1 block text-[13px]" style={{ color: C.text2 }}>Pay for a day, a week, a month or a semester.</span>
                 <span className="mt-3 inline-block rounded-xl px-4 py-2 text-[13px] font-bold gh-white" style={{ background: C.accent }}>See plans</span>
               </button>
@@ -528,6 +529,51 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
               </div>
             </div>
 
+            {/* Lessons row */}
+            <section className="mt-8">
+              <div className="px-5">{sectionTitle('Free lessons', { label: 'See all', onClick: () => setTab('learn') })}</div>
+              <div className="mt-3 flex gap-3 overflow-x-auto px-5 pb-1 gh-hide-scroll snap-x">
+                {LEARN_TRACKS.map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setTab('learn')}
+                    className="gh-press snap-start shrink-0 w-[200px] rounded-3xl p-4 text-left cursor-pointer"
+                    style={cardStyle}
+                  >
+                    <span className={`flex h-10 w-10 items-center justify-center rounded-2xl border ${t.color}`}>
+                      <BookOpen className="w-5 h-5" />
+                    </span>
+                    <span className="mt-3 block text-[14px] font-bold" style={{ color: C.text }}>{t.title}</span>
+                    <span className="mt-0.5 block text-[12px]" style={{ color: C.muted }}>{t.lessons.length} lessons, free</span>
+                  </button>
+                ))}
+              </div>
+            </section>
+
+            {/* Opportunities row */}
+            {opps && opps.length > 0 && (
+              <section className="mt-8">
+                <div className="px-5">{sectionTitle('New opportunities', { label: 'See all', onClick: () => setTab('opportunities') })}</div>
+                <div className="mt-3 flex gap-3 overflow-x-auto px-5 pb-1 gh-hide-scroll snap-x">
+                  {opps.slice(0, 8).map((o) => (
+                    <button
+                      key={o.id}
+                      type="button"
+                      onClick={() => openOpp(o)}
+                      className="gh-press snap-start shrink-0 w-[240px] rounded-3xl p-4 text-left cursor-pointer"
+                      style={cardStyle}
+                    >
+                      <span className="inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold" style={{ background: C.accentSoft, color: C.accentText }}>{o.type}</span>
+                      <span className="mt-2 block text-[14px] font-bold line-clamp-2" style={{ color: C.text }}>{o.title}</span>
+                      <span className="mt-1 block text-[12.5px] truncate" style={{ color: C.muted }}>{o.organization}</span>
+                      {o.deadline && <span className="mt-2 block text-[12px]" style={{ color: C.text2 }}>Deadline {o.deadline}</span>}
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* Daily tip + streak */}
             <section className="gh-reveal px-5 mt-8">
               <div className="rounded-3xl p-4 flex gap-3.5" style={cardStyle}>
@@ -536,12 +582,12 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                 </span>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
-                    <h2 className="text-[15px] font-bold tracking-tight">Tip of the day · {tip.tag}</h2>
+                    <h2 className="text-[14px] font-bold tracking-tight">Tip of the day · {tip.tag}</h2>
                     <span className="gh-streak inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-bold shrink-0" style={{ background: C.accentSoft, color: C.accentText }}>
                       <Flame size={14} /> Day {streak}
                     </span>
                   </div>
-                  <p className="mt-1 text-[13.5px] leading-relaxed" style={{ color: C.text2 }}>{tip.text}</p>
+                  <p className="mt-1 text-[12.5px] leading-relaxed" style={{ color: C.text2 }}>{tip.text}</p>
                   {streak > 1 && (
                     <p className="mt-2 text-[12px]" style={{ color: C.muted }}>
                       You have visited {streak} days in a row. Create an account to keep your streak and progress.
@@ -582,7 +628,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                         style={{ background: 'linear-gradient(160deg, #1e1b4b, #312e81 55%, #1d4ed8)' }}
                       >
                         <span className="inline-block rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold">{a.type}</span>
-                        <p className="text-[17px] font-bold leading-snug mt-3">{a.title}</p>
+                        <p className="text-[15px] font-bold leading-snug mt-3">{a.title}</p>
                         <p className={`text-[13px] gh-w75 mt-2 leading-relaxed whitespace-pre-line ${open ? '' : 'line-clamp-3'}`}>
                           {open ? a.content : a.summary || a.content}
                         </p>
@@ -628,7 +674,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                       <BookOpen className="w-5 h-5" />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-[15px] font-bold" style={{ color: C.text }}>
+                      <span className="block text-[14px] font-bold" style={{ color: C.text }}>
                         {t.title}
                       </span>
                       <span className="block text-xs mt-0.5 line-clamp-1" style={{ color: C.muted }}>
@@ -697,7 +743,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   <span className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: C.accentSoft, color: C.accentText }}>
                     <Crown className="w-[18px] h-[18px]" />
                   </span>
-                  <h2 className="text-[17px] font-bold tracking-tight">VENUE Premium</h2>
+                  <h2 className="text-[15px] font-bold tracking-tight">VENUE Premium</h2>
                 </div>
                 <p className="text-[13px] mt-3 leading-relaxed" style={{ color: C.text2 }}>
                   More AI Tutor questions each day, more downloads, every career path and no sponsor banners. Pick a day, week, month or semester plan after you sign up.
@@ -738,7 +784,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
         {tab === 'search' && (
           <div className="px-5 py-4 max-w-2xl mx-auto w-full space-y-4">
-            <h2 className="text-2xl font-extrabold tracking-tight">Search</h2>
+            <h2 className="text-xl font-extrabold tracking-tight">Search</h2>
             
             <section>
               <label className="flex items-center gap-2.5 rounded-2xl px-4 py-3" style={cardStyle}>
@@ -749,7 +795,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Search lessons and opportunities"
                   aria-label="Search lessons and opportunities"
-                  className="min-w-0 flex-1 bg-transparent text-[14px] outline-none"
+                  className="min-w-0 flex-1 bg-transparent text-[13px] outline-none"
                   style={{ color: C.text }}
                 />
               </label>
@@ -762,14 +808,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                     {trackHits.map((t) => (
                       <button key={t.id} type="button" onClick={() => setTab('learn')} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer">
                         <BookOpen size={16} style={{ color: C.accentText }} />
-                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{t.title}</span>
+                        <span className="min-w-0 flex-1 text-[13px] font-semibold truncate" style={{ color: C.text }}>{t.title}</span>
                         <span className="text-[11px]" style={{ color: C.muted }}>Lessons</span>
                       </button>
                     ))}
                     {oppHits.map((o) => (
                       <button key={o.id} type="button" onClick={() => openOpp(o)} className="gh-row w-full flex items-center gap-3 px-4 py-3 text-left cursor-pointer" style={{ borderTop: `1px solid ${C.border}` }}>
                         <Briefcase size={16} style={{ color: C.accentText }} />
-                        <span className="min-w-0 flex-1 text-[14px] font-semibold truncate" style={{ color: C.text }}>{o.title}</span>
+                        <span className="min-w-0 flex-1 text-[13px] font-semibold truncate" style={{ color: C.text }}>{o.title}</span>
                         <span className="text-[11px]" style={{ color: C.muted }}>{o.type}</span>
                       </button>
                     ))}
@@ -800,6 +846,10 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
         {tab === 'profile' && <GuestProfileTab colors={C} onLogin={onLogin} onSignup={onSignup} />}
 
+        {(tab === 'about' || tab === 'privacy' || tab === 'terms' || tab === 'refund' || tab === 'cookies') && (
+          <GuestLegalTab page={tab} colors={C} onBack={() => setTab('home')} onSignup={onSignup} />
+        )}
+
         {tab === 'learn' && (
           <Suspense
             fallback={
@@ -814,7 +864,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
 
         {tab === 'opportunities' && (
           <div className="px-5 py-4 space-y-4 max-w-2xl mx-auto w-full">
-            <h2 className="text-2xl font-extrabold tracking-tight">Opportunities</h2>
+            <h2 className="text-xl font-extrabold tracking-tight">Opportunities</h2>
             {opps === null ? (
               <div className="space-y-3">
                 <Skeleton className="h-20 w-full" />
@@ -831,6 +881,14 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
           </div>
         )}
         </motion.div>
+        <footer className="px-5 pt-6 pb-8 text-center text-[12px]" style={{ color: C.muted }}>
+          <nav aria-label="Site" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
+            {([['about', 'About'], ['privacy', 'Privacy'], ['terms', 'Terms'], ['refund', 'Refunds'], ['cookies', 'Cookies']] as const).map(([id, label]) => (
+              <button key={id} type="button" onClick={() => setTab(id)} className="font-semibold cursor-pointer underline-offset-2 hover:underline" style={{ color: C.text2 }}>{label}</button>
+            ))}
+          </nav>
+          <p className="mt-3">© {new Date().getFullYear()} VENUE. Study. Practise. Grow.</p>
+        </footer>
       </main>
 
       {/* Bottom bar */}
