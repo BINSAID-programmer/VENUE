@@ -58,3 +58,13 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 );
 
+
+// Keep the field being typed in visible when the on-screen keyboard opens.
+if (typeof document !== 'undefined') {
+  document.addEventListener('focusin', (e) => {
+    const t = e.target as HTMLElement | null;
+    if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) {
+      setTimeout(() => t.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300);
+    }
+  });
+}

@@ -1,20 +1,21 @@
 import React from 'react';
 import { ArrowLeft } from 'lucide-react';
 
-export type LegalPage = 'about' | 'privacy' | 'terms';
+export type LegalPage = 'about' | 'privacy' | 'terms' | 'refund' | 'cookies';
 
 interface Props {
   page: LegalPage;
   colors: Record<string, string>;
   onBack: () => void;
   onSignup: () => void;
+  hideSignup?: boolean;
 }
 
 const UPDATED = 'December 2026';
 
 const H: React.FC<{ children: React.ReactNode }> = ({ children }) => <h3 className="mt-6 text-[16px] font-bold">{children}</h3>;
 
-export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSignup }) => {
+export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSignup, hideSignup }) => {
   const p = (t: string) => <p className="mt-2 text-[13px] leading-relaxed" style={{ color: C.text2 }}>{t}</p>;
   return (
     <article className="px-5 py-4 max-w-2xl mx-auto w-full">
@@ -30,7 +31,7 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
           {p('The programming lessons, news and opportunity listings are open to everyone without an account. A free account adds your own courses, results and AI study help. Premium plans add higher daily limits and remove sponsor banners.')}
           <H>Who it is for</H>
           {p('VENUE is built for students who want one place to study, practise and plan their careers. It began with the University of Dar es Salaam and is designed to grow to more universities and countries.')}
-          <button type="button" onClick={onSignup} className="gh-press mt-6 w-full rounded-2xl py-3.5 text-sm font-bold gh-white cursor-pointer" style={{ background: C.accent }}>Create a free account</button>
+          {!hideSignup && <button type="button" onClick={onSignup} className="gh-press mt-6 w-full rounded-2xl py-3.5 text-sm font-bold gh-white cursor-pointer" style={{ background: C.accent }}>Create a free account</button>}
         </>
       )}
 
@@ -74,11 +75,42 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
           <H>Content you share</H>
           {p('You keep ownership of what you post. You allow VENUE to display it inside the app. We may remove content that breaks these terms.')}
           <H>Premium</H>
-          {p('Premium plans are paid for a fixed period and give higher limits and no sponsor banners. Prices are shown before you pay.')}
+          {p('Premium plans are paid for a fixed period (1 day, 1 week, 1 month or one semester) and give higher limits and no sponsor banners. Prices are shown in TZS before you pay. Premium does not renew automatically: it ends when the period ends and you are never charged again unless you choose to pay again.')}
+          <H>Refunds</H>
+          {p('See the Refund Policy for when you can ask for your money back.')}
           <H>Opportunities and links</H>
           {p('Internship, scholarship and job listings and sponsor links lead to third parties. VENUE does not guarantee any offer. Check each opportunity before you apply or share personal details.')}
           <H>Changes and availability</H>
           {p('We may change or pause features, and update these terms. Continued use means you accept the updated terms.')}
+        </>
+      )}
+
+      {page === 'refund' && (
+        <>
+          <h2 className="text-xl font-extrabold tracking-tight">Refund Policy</h2>
+          <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
+          {p('Premium is a one-time payment for a fixed period. It is not a subscription and does not renew automatically, so there is nothing to cancel. When your period ends, Premium simply stops.')}
+          <H>When you can get a refund</H>
+          {p('If you paid and Premium was not activated on your account, or you were charged twice for the same plan, we will activate it or refund the extra payment.')}
+          {p('If Premium stopped working because of a fault on our side, we will fix it or extend your period. If we cannot, we will refund the unused part.')}
+          <H>When we cannot refund</H>
+          {p('Plans that have been used normally for their period are not refundable. Mistaken purchases are reviewed case by case.')}
+          <H>How to ask</H>
+          {p('Open Help and Support in the app within 7 days of paying. Include the plan, the amount and the payment reference. We reply inside the app.')}
+        </>
+      )}
+
+      {page === 'cookies' && (
+        <>
+          <h2 className="text-xl font-extrabold tracking-tight">Cookie Policy</h2>
+          <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
+          {p('Cookies and local storage are small items saved in your browser. VENUE uses two kinds.')}
+          <H>Needed to work</H>
+          {p('Sign-in, your theme, your chosen career role, your visit streak and your cookie choice. These are not used for advertising and do not need consent.')}
+          <H>Advertising</H>
+          {p('If ads are shown, Google AdSense and its partners may set cookies to show and measure ads. These are loaded only after you press Accept in the cookie banner. If you press Decline, no advertising scripts are loaded.')}
+          <H>Change your choice</H>
+          {p('Clear this site\'s data in your browser settings and the banner will appear again. You can also manage ad personalisation in your Google account.')}
         </>
       )}
     </article>

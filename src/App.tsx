@@ -1,3 +1,4 @@
+import { LegalHost } from './components/legal/LegalHost';
 import React, { useState, useEffect, Suspense } from 'react';
 import {
   ScreenId,
@@ -1535,6 +1536,7 @@ export const App: React.FC = () => {
           </Suspense>
         </ScreenErrorBoundary>
     </DeviceWrapper>
+    <LegalHost />
   </ThemeProvider>
   );
 };
