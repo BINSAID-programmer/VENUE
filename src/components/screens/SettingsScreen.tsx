@@ -1,3 +1,4 @@
+import { MotionToggle } from '../MotionToggle';
 import { confirmDialog } from '../legal/confirmDialog';
 import { openLegal } from '../legal/legalEvents';
 import React, { useState } from 'react';
@@ -109,6 +110,8 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({ onLogout, onRese
           </div>
           <ThemeSelector />
         </div>
+
+        <MotionToggle />
 
         {/* Notifications Toggle */}
         <div className="flex items-center justify-between">

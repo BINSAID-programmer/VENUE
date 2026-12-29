@@ -1582,10 +1582,10 @@ html.light { --venue-name-l: 34%; }
 .gh-press:active { transform: scale(0.97); }
 .gh-row .gh-chev { transition: transform 0.2s ease; }
 .gh-row:active .gh-chev, .gh-row:hover .gh-chev { transform: translateX(4px); }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) { :root:not([data-motion="on"]) {
   .gh-drift-a, .gh-drift-b, .gh-phrase, .gh-sheen::after { animation: none; }
   .gh-rise { animation: none; opacity: 1; }
-}
+}}
 
 /* ---- Guest home flair ---- */
 @keyframes gh-float { 0%,100% { transform: translateY(0) rotate(var(--r, 0deg)); opacity: .2; } 50% { transform: translateY(-14px) rotate(calc(var(--r, 0deg) + 8deg)); opacity: .4; } }
@@ -1600,11 +1600,11 @@ html.light { --venue-name-l: 34%; }
 .gh-wiggle { animation: gh-wiggle 6s ease-in-out infinite; transform-origin: 50% 80%; }
 .gh-reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s cubic-bezier(.2,.7,.2,1), transform .6s cubic-bezier(.2,.7,.2,1); }
 .gh-reveal.gh-in { opacity: 1; transform: none; }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) { :root:not([data-motion="on"]) {
   .gh-float, .gh-marquee-track, .gh-cursor, .gh-glow-border, .gh-wiggle { animation: none; }
   .gh-float { opacity: .35; }
   .gh-reveal { opacity: 1; transform: none; transition: none; }
-}
+}}
 
 /* Guest home: extra motion */
 @keyframes gh-slide-in { from { opacity: 0; transform: translateY(-14px) scale(.97); } to { opacity: 1; transform: none; } }
@@ -1620,16 +1620,16 @@ html.light { --venue-name-l: 34%; }
 .gh-reveal.gh-in .gh-row-in:nth-child(3) { animation-delay: .16s; }
 .gh-reveal.gh-in .gh-row-in:nth-child(4) { animation-delay: .24s; }
 .gh-reveal.gh-in .gh-row-in:nth-child(5) { animation-delay: .32s; }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) { :root:not([data-motion="on"]) {
   .gh-slide-in, .gh-nudge, .gh-hero-shift, .gh-row-in { animation: none !important; }
-}
+}}
 
 /* Skeleton shimmer + streak flame */
 @keyframes gh-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
 @keyframes gh-flame { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18) rotate(-6deg); } }
 .gh-skeleton { background: linear-gradient(90deg, var(--venue-bg-subtle) 25%, var(--venue-border-subtle) 50%, var(--venue-bg-subtle) 75%); background-size: 200% 100%; animation: gh-shimmer 1.4s linear infinite; }
 .gh-streak svg { animation: gh-flame 1.6s ease-in-out infinite; transform-origin: 50% 80%; }
-@media (prefers-reduced-motion: reduce) { .gh-skeleton, .gh-streak svg { animation: none; } }
+@media (prefers-reduced-motion: reduce) { :root:not([data-motion="on"]) { .gh-skeleton, .gh-streak svg { animation: none; } }}
 /* Guest home: text on coloured surfaces stays white in every theme */
 .gh-white { color: #fff !important; }
 .gh-w80 { color: rgba(255,255,255,.82) !important; }
@@ -1868,4 +1868,80 @@ html[data-color-theme='obsidian'] .gh-hero-shift {
 /* Our own popups: dim and blur the page, without forcing light text on the content (unlike Tailwind bg-black/60 overlays) */
 @supports (backdrop-filter: blur(1px)) {
   .venue-scrim { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+}
+
+/* Motion forced on by the user (Settings > Motion) */
+@media (prefers-reduced-motion: reduce) {
+  :root[data-motion="on"] {
+  /* The new screen fades in when it mounts. */
+  .venue-screen-host > *:not([class*="animate-"]) {
+    animation: venue-screen-in 0.22s ease-out backwards;
+  }
+
+  /* The first blocks of every screen rise in one after another. */
+  .venue-screen-host > * > *:not([class*="animate-"]):not(.fixed):not(.absolute) {
+    animation: venue-rise-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .venue-screen-host > * > *:nth-child(1) { animation-delay: 0ms; }
+  .venue-screen-host > * > *:nth-child(2) { animation-delay: 50ms; }
+  .venue-screen-host > * > *:nth-child(3) { animation-delay: 100ms; }
+  .venue-screen-host > * > *:nth-child(4) { animation-delay: 150ms; }
+  .venue-screen-host > * > *:nth-child(5) { animation-delay: 200ms; }
+  .venue-screen-host > * > *:nth-child(6) { animation-delay: 250ms; }
+  .venue-screen-host > * > *:nth-child(7) { animation-delay: 300ms; }
+  .venue-screen-host > * > *:nth-child(n + 8) { animation-delay: 340ms; }
+
+  /* Progress bars (a filled bar with an inline width) reveal left to right. */
+  .venue-screen-host [class*="h-full"][class*="bg-"][style*="width"] {
+    animation: venue-bar-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s backwards;
+  }
+
+  /* Opt-in helpers for lists and modals. */
+  .venue-pop { animation: venue-pop-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  .venue-stagger > *:not([class*="animate-"]) {
+    animation: venue-rise-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .venue-stagger > *:nth-child(1) { animation-delay: 0ms; }
+  .venue-stagger > *:nth-child(2) { animation-delay: 40ms; }
+  .venue-stagger > *:nth-child(3) { animation-delay: 80ms; }
+  .venue-stagger > *:nth-child(4) { animation-delay: 120ms; }
+  .venue-stagger > *:nth-child(5) { animation-delay: 160ms; }
+  .venue-stagger > *:nth-child(6) { animation-delay: 200ms; }
+  .venue-stagger > *:nth-child(n + 7) { animation-delay: 240ms; }
+
+  /* Buttons and links give a small press response. Uses the separate
+     scale property so it never clashes with translate or rotate. */
+  button, [role="button"], a[href] {
+    transition: scale 0.12s ease;
+  }
+  button:not(:disabled):active, [role="button"]:active, a[href]:active {
+    scale: 0.96;
+  }
+}
+}
+
+/* Motion forced on by the user (Settings > Motion) */
+@media (prefers-reduced-motion: reduce) {
+  :root[data-motion="on"] {
+  /* Every screen eases in instead of snapping */
+  
+  #screen-content > * { animation: venue-screen-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+  /* Tactile press */
+  button:not(:disabled), a[href], [role='button'] {
+    transition: transform 0.14s ease, box-shadow 0.2s ease, filter 0.2s ease, background-color 0.2s ease;
+  }
+  button:not(:disabled):active, [role='button']:active { transform: scale(0.97); }
+
+  /* Slow light sweep across primary buttons, once every few seconds */
+  
+  button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"]:not(:disabled) {
+    background-image:
+      linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.28) 50%, transparent 65%),
+      linear-gradient(135deg, var(--venue-accent-primary), color-mix(in srgb, var(--venue-accent-primary) 70%, #8b5cf6)) !important;
+    background-size: 220% 100%, 100% 100% !important;
+    background-repeat: no-repeat !important;
+    animation: venue-sheen 6s ease-in-out infinite;
+  }
+}
 }

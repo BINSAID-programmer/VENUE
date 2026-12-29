@@ -1,3 +1,4 @@
+import { MotionToggle } from '../MotionToggle';
 import React, { useState } from 'react';
 import { Check, Crown } from 'lucide-react';
 
@@ -39,6 +40,8 @@ export const GuestProfileTab: React.FC<Props> = ({ colors: C, onLogin, onSignup 
         <h2 className="text-xl font-extrabold tracking-tight">Your VENUE</h2>
         <p className="mt-1.5 text-sm" style={{ color: C.text2 }}>Start free. Pay only for the days you need.</p>
       </header>
+
+      <MotionToggle />
 
       <div className="grid grid-cols-2 gap-2.5">
         <button type="button" onClick={onSignup} className="gh-press rounded-2xl py-3.5 text-sm font-bold gh-white cursor-pointer" style={{ background: C.accent }}>Create account</button>
