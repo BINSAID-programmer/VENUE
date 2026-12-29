@@ -7,7 +7,7 @@ import {
   addDoc, collection, deleteDoc, doc, getDoc, getDocs, increment, limit, orderBy, query,
   runTransaction, serverTimestamp, setDoc, startAfter, updateDoc, where, DocumentSnapshot,
 } from 'firebase/firestore';
-import { getDownloadURL, ref, uploadBytesResumable } from 'firebase/storage';
+import { deleteObject, getDownloadURL, ref, uploadBytesResumable } from 'firebase/storage';
 import { db, storage } from './firebase';
 
 export const SOCIAL_LIMITS = {
@@ -242,6 +242,13 @@ export async function addComment(postId: string, author: SocialAuthor, text: str
 
 export async function deletePost(post: SocialPost) {
   await deleteDoc(doc(db, POSTS, post.id));
+  if (post.mediaUrl) {
+    try {
+      await deleteObject(ref(storage, post.mediaUrl)); // free the storage space too
+    } catch {
+      /* the post is already gone; a leftover file is harmless */
+    }
+  }
 }
 
 export async function reportPost(postId: string, reporterUid: string, reason: string) {
