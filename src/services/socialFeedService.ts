@@ -140,6 +140,31 @@ export async function prepareMedia(file: File): Promise<{ blob: Blob; type: 'ima
   throw new Error('Choose a photo (JPG, PNG, WebP) or a video (MP4, WebM, MOV).');
 }
 
+/** Small JPEG as a data URL (about 100-200 KB). Used when Firebase Storage is not available. */
+async function inlineImage(file: File): Promise<string> {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise<HTMLImageElement>((ok, bad) => {
+      const i = new Image();
+      i.onload = () => ok(i);
+      i.onerror = () => bad(new Error('That photo could not be read.'));
+      i.src = url;
+    });
+    for (const [maxSide, quality] of [[1000, 0.68], [900, 0.6], [800, 0.55], [640, 0.5]] as const) {
+      const scale = Math.min(1, maxSide / Math.max(img.width, img.height));
+      const c = document.createElement('canvas');
+      c.width = Math.round(img.width * scale);
+      c.height = Math.round(img.height * scale);
+      c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height);
+      const data = c.toDataURL('image/jpeg', quality);
+      if (data.length <= 230_000) return data;
+    }
+    throw new Error('That photo is too detailed. Try a smaller one.');
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
 export async function createPost(
   author: SocialAuthor,
   caption: string,
@@ -153,12 +178,23 @@ export async function createPost(
   if (file) {
     const m = await prepareMedia(file);
     mediaType = m.type;
-    const path = `social/${author.uid}/${Date.now()}_${Math.random().toString(36).slice(2, 8)}.${m.ext}`;
-    const task = uploadBytesResumable(ref(storage, path), m.blob, { contentType: m.contentType });
-    await new Promise<void>((ok, bad) =>
-      task.on('state_changed', (s) => onProgress?.(Math.round((s.bytesTransferred / s.totalBytes) * 100)), bad, () => ok())
-    );
-    mediaUrl = await getDownloadURL(task.snapshot.ref);
+    try {
+      const path = `social/${author.uid}/${Date.now()}_${Math.random().toString(36).slice(2, 8)}.${m.ext}`;
+      const task = uploadBytesResumable(ref(storage, path), m.blob, { contentType: m.contentType });
+      await new Promise<void>((ok, bad) =>
+        task.on('state_changed', (s) => onProgress?.(Math.round((s.bytesTransferred / s.totalBytes) * 100)), bad, () => ok())
+      );
+      mediaUrl = await getDownloadURL(task.snapshot.ref);
+    } catch (e) {
+      console.warn('[social] Storage upload failed', e);
+      if (m.type === 'video') {
+        throw new Error('Video upload is not available yet. You can post photos and text now.');
+      }
+      // Photos still work without Firebase Storage: a small copy is saved inside the post itself.
+      onProgress?.(60);
+      mediaUrl = await inlineImage(file);
+      onProgress?.(100);
+    }
   }
   const d = await addDoc(collection(db, POSTS), {
     authorUid: author.uid,
