@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ThumbsUp, MessageCircle, Share2, Globe, Crop, Image as ImageIcon, Video, X, MoreHorizontal, Flag, Trash2, Send, Loader2 } from 'lucide-react';
+import { Search, ThumbsUp, MessageCircle, Share2, Globe, Crop, Image as ImageIcon, Video, X, MoreHorizontal, Flag, Trash2, Send, Loader2 } from 'lucide-react';
 import { ImageCropper } from './ImageCropper';
 import type { DocumentSnapshot } from 'firebase/firestore';
 import {
@@ -261,6 +261,22 @@ export const PostCard: React.FC<{
 
   const long = post.caption.length > 140 || post.caption.split('\n').length > 3;
   const [expanded, setExpanded] = useState(false);
+  const [pop, setPop] = useState(false);
+  const tapT = useRef<number | undefined>(undefined);
+  const tapAt = useRef(0);
+  const tapPhoto = () => {
+    const now = Date.now();
+    if (now - tapAt.current < 300) {
+      window.clearTimeout(tapT.current);
+      tapAt.current = 0;
+      if (!isLiked) like();
+      setPop(true);
+      window.setTimeout(() => setPop(false), 700);
+      return;
+    }
+    tapAt.current = now;
+    tapT.current = window.setTimeout(() => setZoom(true), 300);
+  };
   const meta = [post.authorProgramme, post.authorUniversity].filter(Boolean).join(' · ');
 
   const share = async () => {
@@ -304,8 +320,9 @@ export const PostCard: React.FC<{
       )}
 
       {post.mediaType === 'image' && post.mediaUrl && (
-        <button type="button" onClick={() => setZoom(true)} aria-label="View photo" className="block w-full mt-1 cursor-zoom-in">
+        <button type="button" onClick={tapPhoto} aria-label="View photo (double tap to like)" className="relative block w-full mt-1 cursor-zoom-in">
           <img src={post.mediaUrl} alt={post.caption ? post.caption.slice(0, 80) : `Photo by ${post.authorName}`} loading="lazy" className="w-full max-h-[300px] object-cover" style={{ background: T.subtle }} />
+          {pop && <span aria-hidden="true" className="venue-like-pop absolute inset-0 flex items-center justify-center pointer-events-none"><ThumbsUp size={64} fill="currentColor" className="gh-white" style={{ filter: 'drop-shadow(0 4px 12px rgba(0,0,0,.4))' }} /></span>}
         </button>
       )}
       {zoom && <Lightbox src={post.mediaUrl} alt={post.caption || `Photo by ${post.authorName}`} onClose={() => setZoom(false)} />}
@@ -388,6 +405,8 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
   const [error, setError] = useState('');
   const [composer, setComposer] = useState(false);
   const [scope, setScope] = useState<'all' | 'mine'>('all');
+  const [q, setQ] = useState('');
+  const sentinel = useRef<HTMLDivElement>(null);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -427,7 +446,19 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
   };
 
   const needsProfile = !me.university;
-  const shown = scope === 'mine' && me.university ? posts.filter((p) => p.authorUniversity === me.university) : posts;
+  const byScope = scope === 'mine' && me.university ? posts.filter((p) => p.authorUniversity === me.university) : posts;
+  const needle = q.trim().toLowerCase();
+  const shown = needle ? byScope.filter((p) => `${p.caption} ${p.authorName} ${p.authorUniversity} ${p.authorProgramme}`.toLowerCase().includes(needle)) : byScope;
+
+  const loadMoreRef = useRef(loadMore);
+  loadMoreRef.current = loadMore;
+  useEffect(() => {
+    const el = sentinel.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) loadMoreRef.current(); }, { rootMargin: '400px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [cursor, loading]);
 
   const openComposer = () => (needsProfile ? onNavigateToProfile?.() : setComposer(true));
   return (
@@ -454,6 +485,14 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
         ))}
       </div>
 
+      <div className="px-3 py-2" style={{ background: T.card, borderBottom: `1px solid ${T.border}` }}>
+        <label className="flex items-center gap-2 rounded-full px-3 py-1.5" style={{ background: T.subtle }}>
+          <Search size={14} style={{ color: T.muted }} />
+          <input value={q} onChange={(e) => setQ(e.target.value.slice(0, 60))} placeholder="Search posts, people, universities" aria-label="Search posts" className="flex-1 min-w-0 bg-transparent outline-none text-[12.5px]" style={{ color: T.text }} />
+          {q && <button type="button" onClick={() => setQ('')} aria-label="Clear search" className="cursor-pointer" style={{ color: T.muted }}><X size={14} /></button>}
+        </label>
+      </div>
+
       {loading && [0, 1].map((i) => <div key={i} className="gh-skeleton h-44 mt-2" />)}
 
       {!loading && error && (
@@ -465,7 +504,7 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
 
       {!loading && !error && shown.length === 0 && (
         <div className="m-4 rounded-2xl p-6 text-center" style={{ background: T.card, border: `1px solid ${T.border}` }}>
-          <p className="text-[15px] font-bold" style={{ color: T.text }}>{scope === 'mine' && posts.length > 0 ? 'No posts from your campus yet' : 'No posts yet'}</p>
+          <p className="text-[15px] font-bold" style={{ color: T.text }}>{needle ? 'No posts match your search' : scope === 'mine' && posts.length > 0 ? 'No posts from your campus yet' : 'No posts yet'}</p>
           <p className="mt-1 text-[13px]" style={{ color: T.muted }}>Be the first to share something from your campus.</p>
         </div>
       )}
@@ -482,6 +521,7 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
         </div>
       ))}
 
+      {cursor && !loading && <div ref={sentinel} aria-hidden="true" style={{ height: 1 }} />}
       {cursor && !loading && (
         <button type="button" onClick={loadMore} disabled={more} className="block w-[calc(100%-2rem)] mx-auto mt-3 rounded-xl py-3 text-[13px] font-bold cursor-pointer" style={{ background: T.accentSoft, color: T.accentText }}>
           {more ? 'Loading…' : 'Load more'}
