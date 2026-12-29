@@ -1329,6 +1329,66 @@ service cloud.firestore {
         );
     }
 
+    // =========================================================================
+    // CAMPUS FEED (social posts: photos, short videos, likes, comments, reports)
+    // =========================================================================
+    match /social_posts/{postId} {
+      allow read: if isSignedIn();
+
+      allow create: if isSignedIn() &&
+        isStudentAccountActive(request.auth.uid) &&
+        request.resource.data.authorUid == request.auth.uid &&
+        request.resource.data.authorName is string &&
+        request.resource.data.authorName.size() >= 1 &&
+        request.resource.data.authorName.size() <= 80 &&
+        request.resource.data.caption is string &&
+        request.resource.data.caption.size() <= 500 &&
+        request.resource.data.mediaType in ['image', 'video', 'text'] &&
+        request.resource.data.status == 'active' &&
+        request.resource.data.likeCount == 0 &&
+        request.resource.data.commentCount == 0 &&
+        request.resource.data.reportCount == 0;
+
+      // Anyone signed in may change a counter by exactly one; only an admin may change anything else (e.g. remove a post)
+      allow update: if isSignedIn() && (
+        isAnyActiveAdmin() ||
+        (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likeCount']) &&
+         (request.resource.data.likeCount - resource.data.likeCount) in [-1, 1]) ||
+        (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['commentCount']) &&
+         request.resource.data.commentCount - resource.data.commentCount == 1) ||
+        (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reportCount']) &&
+         request.resource.data.reportCount - resource.data.reportCount == 1 &&
+         exists(/databases/$(database)/documents/social_reports/$(postId + '_' + request.auth.uid)))
+      );
+
+      allow delete: if isSignedIn() && (resource.data.authorUid == request.auth.uid || isAnyActiveAdmin());
+
+      match /likes/{likeUid} {
+        allow read: if isSignedIn();
+        allow create: if isSignedIn() && likeUid == request.auth.uid;
+        allow delete: if isSignedIn() && likeUid == request.auth.uid;
+      }
+
+      match /comments/{commentId} {
+        allow read: if isSignedIn();
+        allow create: if isSignedIn() &&
+          isStudentAccountActive(request.auth.uid) &&
+          request.resource.data.authorUid == request.auth.uid &&
+          request.resource.data.text is string &&
+          request.resource.data.text.size() >= 1 &&
+          request.resource.data.text.size() <= 300;
+        allow delete: if isSignedIn() && (resource.data.authorUid == request.auth.uid || isAnyActiveAdmin());
+      }
+    }
+
+    match /social_reports/{reportId} {
+      allow create: if isSignedIn() &&
+        request.resource.data.reporterUid == request.auth.uid &&
+        reportId == request.resource.data.postId + '_' + request.auth.uid;
+      allow read: if isSignedIn() && (isAnyActiveAdmin() || resource.data.reporterUid == request.auth.uid);
+      allow update, delete: if isAnyActiveAdmin();
+    }
+
     // Connection health check
     match /test/{testId} {
       allow read: if true;

@@ -1,3 +1,4 @@
+import { CampusPreviewCard } from '../social/CampusPreviewCard';
 import React, { useState, useEffect, useMemo } from 'react';
 import { CountUp } from '../ui/CountUp';
 import { todaysTip } from '../guest/dailyTips';
@@ -621,6 +622,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           ))}
         </div>
       </section>
+
+      <CampusPreviewCard onOpen={() => onNavigate('community' as ScreenId)} />
 
       <InviteFriendsCard />
 

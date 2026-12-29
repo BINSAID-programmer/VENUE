@@ -90,7 +90,7 @@ const ScholarshipsScreen = React.lazy(() => import('./components/screens/Scholar
 const LearnScreen = React.lazy(() => import('./components/screens/LearnScreen').then(m => ({ default: m.LearnScreen })));
 const CareerHubScreen = React.lazy(() => import('./components/screens/CareerHubScreen').then(m => ({ default: m.CareerHubScreen })));
 const UniversityHubScreen = React.lazy(() => import('./components/screens/UniversityHubScreen').then(m => ({ default: m.UniversityHubScreen })));
-const CommunityScreen = React.lazy(() => import('./components/screens/CommunityScreen').then(m => ({ default: m.CommunityScreen })));
+const CommunityScreen = React.lazy(() => import('./components/screens/CommunityHubScreen').then(m => ({ default: m.CommunityHubScreen })));
 const ProfileScreen = React.lazy(() => import('./components/screens/ProfileScreen').then(m => ({ default: m.ProfileScreen })));
 const EditProfileScreen = React.lazy(() => import('./components/screens/EditProfileScreen').then(m => ({ default: m.EditProfileScreen })));
 const FinancialPlannerScreen = React.lazy(() => import('./components/screens/FinancialPlannerScreen').then(m => ({ default: m.FinancialPlannerScreen })));

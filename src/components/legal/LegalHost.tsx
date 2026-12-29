@@ -68,7 +68,7 @@ export const LegalHost: React.FC = () => {
       {ask && (() => {
         const danger = ask.danger ?? /delete|remove|unlink|hide|reset/i.test(ask.message);
         return (
-          <div role="alertdialog" aria-modal="true" aria-label={ask.title || 'Please confirm'} className="fixed inset-0 z-[400] flex items-center justify-center bg-black/60 p-5" onClick={() => answer(false)}>
+          <div role="alertdialog" aria-modal="true" aria-label={ask.title || 'Please confirm'} className="fixed inset-0 z-[400] flex items-center justify-center venue-scrim p-5" style={{ background: "rgba(0,0,0,0.6)" }} onClick={() => answer(false)}>
             <div className="w-full max-w-sm rounded-2xl p-5 shadow-2xl" style={{ background: C.card, color: C.text, border: `1px solid ${C.border}` }} onClick={(e) => e.stopPropagation()}>
               <h2 className="text-base font-extrabold">{ask.title || 'Are you sure?'}</h2>
               <p className="mt-2 text-[13px] leading-relaxed whitespace-pre-wrap max-h-[45vh] overflow-y-auto" style={{ color: C.text2 }}>{ask.message}</p>
@@ -81,7 +81,7 @@ export const LegalHost: React.FC = () => {
         );
       })()}
       {page && (
-        <div role="dialog" aria-modal="true" aria-label="Legal information" className="fixed inset-0 z-[300] flex items-end sm:items-center justify-center bg-black/60" onClick={() => setPage(null)}>
+        <div role="dialog" aria-modal="true" aria-label="Legal information" className="fixed inset-0 z-[300] flex items-end sm:items-center justify-center venue-scrim" style={{ background: "rgba(0,0,0,0.6)" }} onClick={() => setPage(null)}>
           <div className="relative w-full sm:max-w-lg max-h-[88vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl" style={{ background: C.page, color: C.text, border: `1px solid ${C.border}` }} onClick={(e) => e.stopPropagation()}>
             <button type="button" onClick={() => setPage(null)} aria-label="Close" className="absolute top-3 right-3 p-2 rounded-full cursor-pointer" style={{ color: C.muted }}>
               <X size={18} />
