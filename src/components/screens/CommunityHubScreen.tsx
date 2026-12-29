@@ -42,7 +42,7 @@ export const CommunityHubScreen: React.FC<any> = (props) => {
         </div>
       </div>
       {tab === 'feed' ? (
-        <div className="px-4 pt-2">
+        <div className="pt-2">
           <SocialFeed profile={props.profile} onNavigateToProfile={props.onNavigateToProfile} />
         </div>
       ) : (

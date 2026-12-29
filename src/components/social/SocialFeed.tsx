@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Heart, MessageCircle, Image as ImageIcon, Video, X, MoreHorizontal, Flag, Trash2, Send, Loader2 } from 'lucide-react';
+import { ThumbsUp, MessageCircle, Share2, Globe, Crop, Image as ImageIcon, Video, X, MoreHorizontal, Flag, Trash2, Send, Loader2 } from 'lucide-react';
+import { ImageCropper } from './ImageCropper';
 import type { DocumentSnapshot } from 'firebase/firestore';
 import {
   SOCIAL_LIMITS, SOCIAL_REPORT_REASONS, SocialAuthor, SocialComment, SocialPost,
@@ -53,6 +54,8 @@ export const Composer: React.FC<{ author: SocialAuthor; onClose: () => void; onP
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const pick = useRef<HTMLInputElement>(null);
+  const [original, setOriginal] = useState<File | null>(null);
+  const [cropping, setCropping] = useState<File | null>(null);
 
   useEffect(() => {
     if (!file) return setPreview('');
@@ -76,6 +79,9 @@ export const Composer: React.FC<{ author: SocialAuthor; onClose: () => void; onP
   };
 
   const isVideo = file?.type.startsWith('video/');
+  if (cropping) {
+    return <ImageCropper file={cropping} onCancel={() => { setCropping(null); if (!file) setOriginal(null); }} onDone={(f) => { setFile(f); setCropping(null); }} />;
+  }
   return (
     <div role="dialog" aria-modal="true" aria-label="New post" className="fixed inset-0 z-[300] flex items-end sm:items-center justify-center venue-scrim" style={{ background: "rgba(0,0,0,0.6)" }} onClick={() => !busy && onClose()}>
       <div className="w-full sm:max-w-md max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl p-4" style={{ background: 'var(--venue-bg-page)', color: T.text, border: `1px solid ${T.border}` }} onClick={(e) => e.stopPropagation()}>
@@ -103,11 +109,18 @@ export const Composer: React.FC<{ author: SocialAuthor; onClose: () => void; onP
         {preview && (
           <div className="relative mt-1 rounded-xl overflow-hidden" style={{ background: '#000' }}>
             {isVideo ? <video src={preview} controls playsInline className="w-full max-h-72" /> : <img src={preview} alt="Selected" className="w-full max-h-72 object-contain" />}
-            {!busy && <button type="button" onClick={() => setFile(null)} aria-label="Remove media" className="absolute top-2 right-2 p-1.5 rounded-full bg-black/70 text-white cursor-pointer"><X size={14} /></button>}
+            {!busy && original && !isVideo && <button type="button" onClick={() => setCropping(original)} className="absolute top-2 left-2 flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-black/70 text-white text-[12px] font-bold cursor-pointer"><Crop size={13} /> Crop</button>}
+            {!busy && <button type="button" onClick={() => { setFile(null); setOriginal(null); }} aria-label="Remove media" className="absolute top-2 right-2 p-1.5 rounded-full bg-black/70 text-white cursor-pointer"><X size={14} /></button>}
           </div>
         )}
 
-        <input ref={pick} type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" className="hidden" onChange={(e) => { setFile(e.target.files?.[0] || null); setErr(''); e.currentTarget.value = ''; }} />
+        <input ref={pick} type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" className="hidden" onChange={(e) => {
+          const f = e.target.files?.[0] || null;
+          setErr('');
+          e.currentTarget.value = '';
+          if (f && f.type.startsWith('image/')) { setOriginal(f); setCropping(f); }
+          else { setOriginal(null); setFile(f); }
+        }} />
         <div className="mt-3 flex items-center gap-2">
           <button type="button" onClick={() => pick.current?.click()} disabled={busy} className="flex items-center gap-1.5 rounded-xl px-3 py-2 text-[12px] font-semibold cursor-pointer" style={{ background: T.accentSoft, color: T.accentText }}>
             <ImageIcon size={15} /> Photo <span style={{ color: T.muted }}>/</span> <Video size={15} /> Video
@@ -246,18 +259,31 @@ export const PostCard: React.FC<{
     }
   };
 
+  const long = post.caption.length > 140 || post.caption.split('\n').length > 3;
+  const [expanded, setExpanded] = useState(false);
+  const meta = [post.authorProgramme, post.authorUniversity].filter(Boolean).join(' · ');
+
+  const share = async () => {
+    const url = `${window.location.origin}/`;
+    try {
+      if (navigator.share) await navigator.share({ title: `${post.authorName} on VENUE`, text: post.caption.slice(0, 100), url });
+      else { await navigator.clipboard.writeText(url); setNote('Link copied.'); }
+    } catch { /* cancelled */ }
+  };
+
+  const act = (on: boolean): React.CSSProperties => ({ color: on ? T.accent : T.text2 });
+
   return (
-    <article className="rounded-2xl overflow-hidden" style={{ background: T.card, border: `1px solid ${T.border}` }}>
-      <header className="flex items-center gap-2.5 p-3">
-        <Avatar name={post.authorName} src={post.authorAvatar} />
+    <article style={{ background: T.card, borderTop: `1px solid ${T.border}`, borderBottom: `1px solid ${T.border}` }}>
+      <header className="flex items-start gap-3 px-4 pt-3">
+        <Avatar name={post.authorName} src={post.authorAvatar} size={48} />
         <div className="min-w-0 flex-1">
-          <p className="text-[14px] font-bold truncate" style={{ color: T.text }}>{post.authorName}</p>
-          <p className="text-[11.5px] truncate" style={{ color: T.muted }}>
-            {[post.authorUniversity, post.authorProgramme].filter(Boolean).join(' · ')}{post.authorUniversity || post.authorProgramme ? ' · ' : ''}{timeAgo(post.createdAtMs)}
-          </p>
+          <p className="text-[14.5px] font-bold leading-tight truncate" style={{ color: T.text }}>{post.authorName}</p>
+          {meta && <p className="text-[12px] leading-snug truncate" style={{ color: T.muted }}>{meta}</p>}
+          <p className="flex items-center gap-1 text-[12px]" style={{ color: T.muted }}>{timeAgo(post.createdAtMs)} <span aria-hidden>·</span> <Globe size={12} aria-label="Visible to everyone" /></p>
         </div>
         <div className="relative">
-          <button type="button" aria-label="Post options" onClick={() => setMenu((m) => !m)} className="p-2 rounded-full cursor-pointer" style={{ color: T.muted }}><MoreHorizontal size={18} /></button>
+          <button type="button" aria-label="Post options" onClick={() => setMenu((m) => !m)} className="p-2 -mr-2 rounded-full cursor-pointer" style={{ color: T.muted }}><MoreHorizontal size={20} /></button>
           {menu && (
             <div className="absolute right-0 top-9 z-20 w-40 rounded-xl overflow-hidden shadow-xl" style={{ background: T.card, border: `1px solid ${T.border}` }}>
               {mine ? (
@@ -270,31 +296,49 @@ export const PostCard: React.FC<{
         </div>
       </header>
 
-      {post.caption && <p className="px-3 pb-3 text-[14px] leading-relaxed whitespace-pre-wrap break-words" style={{ color: T.text }}>{post.caption}</p>}
+      {post.caption && (
+        <div className="px-4 pt-3 pb-2 text-[14.5px] leading-[1.45] break-words" style={{ color: T.text }}>
+          <p className="whitespace-pre-wrap" style={expanded || !long ? undefined : { display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{post.caption}</p>
+          {long && !expanded && <button type="button" onClick={() => setExpanded(true)} className="text-[13.5px] cursor-pointer" style={{ color: T.muted }}>…more</button>}
+        </div>
+      )}
 
       {post.mediaType === 'image' && post.mediaUrl && (
-        <button type="button" onClick={() => setZoom(true)} aria-label="View photo" className="block w-full cursor-zoom-in">
-          <img src={post.mediaUrl} alt={post.caption ? post.caption.slice(0, 80) : `Photo by ${post.authorName}`} loading="lazy" className="w-full max-h-[480px] object-cover" style={{ background: T.subtle }} />
+        <button type="button" onClick={() => setZoom(true)} aria-label="View photo" className="block w-full mt-1 cursor-zoom-in">
+          <img src={post.mediaUrl} alt={post.caption ? post.caption.slice(0, 80) : `Photo by ${post.authorName}`} loading="lazy" className="w-full max-h-[560px] object-cover" style={{ background: T.subtle }} />
         </button>
       )}
       {zoom && <Lightbox src={post.mediaUrl} alt={post.caption || `Photo by ${post.authorName}`} onClose={() => setZoom(false)} />}
       {post.mediaType === 'video' && post.mediaUrl && (
-        <AutoVideo src={post.mediaUrl} />
+        <div className="mt-1"><AutoVideo src={post.mediaUrl} /></div>
       )}
 
-      <div className="flex items-center gap-5 px-3 py-2.5">
-        <button type="button" onClick={like} aria-pressed={isLiked} aria-label={isLiked ? 'Unlike' : 'Like'} className="flex items-center gap-1.5 text-[13px] font-semibold cursor-pointer" style={{ color: isLiked ? T.danger : T.text2 }}>
-          <Heart size={19} fill={isLiked ? 'currentColor' : 'none'} /> {likes}
+      {(likes > 0 || count > 0) && (
+        <div className="flex items-center justify-between px-4 pt-2.5 text-[12px]" style={{ color: T.muted }}>
+          <span className="flex items-center gap-1.5">
+            {likes > 0 && <span className="inline-flex items-center justify-center w-[18px] h-[18px] rounded-full gh-white" style={{ background: T.accent }}><ThumbsUp size={10} fill="currentColor" /></span>}
+            {likes > 0 && likes}
+          </span>
+          {count > 0 && <button type="button" onClick={openComments} className="cursor-pointer hover:underline">{count} {count === 1 ? 'comment' : 'comments'}</button>}
+        </div>
+      )}
+
+      <div className="flex items-center justify-around px-2 pt-1 pb-1 mt-2" style={{ borderTop: `1px solid ${T.border}` }}>
+        <button type="button" onClick={like} aria-pressed={isLiked} aria-label={isLiked ? 'Unlike' : 'Like'} className="flex flex-col items-center gap-0.5 px-4 py-2 text-[12px] font-semibold cursor-pointer" style={act(isLiked)}>
+          <ThumbsUp size={20} fill={isLiked ? 'currentColor' : 'none'} /> Like
         </button>
-        <button type="button" onClick={openComments} aria-expanded={open} className="flex items-center gap-1.5 text-[13px] font-semibold cursor-pointer" style={{ color: T.text2 }}>
-          <MessageCircle size={19} /> {count}
+        <button type="button" onClick={openComments} aria-expanded={open} className="flex flex-col items-center gap-0.5 px-4 py-2 text-[12px] font-semibold cursor-pointer" style={act(open)}>
+          <MessageCircle size={20} /> Comment
+        </button>
+        <button type="button" onClick={share} className="flex flex-col items-center gap-0.5 px-4 py-2 text-[12px] font-semibold cursor-pointer" style={act(false)}>
+          <Share2 size={20} /> Share
         </button>
       </div>
 
-      {note && <p role="status" className="px-3 pb-2 text-[12px]" style={{ color: T.muted }}>{note}</p>}
+      {note && <p role="status" className="px-4 pb-2 text-[12px]" style={{ color: T.muted }}>{note}</p>}
 
       {reportOpen && (
-        <div className="mx-3 mb-3 rounded-xl p-2" style={{ background: T.subtle }}>
+        <div className="mx-4 mb-3 rounded-xl p-2" style={{ background: T.subtle }}>
           <p className="px-2 py-1 text-[12px] font-bold" style={{ color: T.text }}>Why are you reporting this?</p>
           {SOCIAL_REPORT_REASONS.map((r) => (
             <button key={r} type="button" onClick={() => sendReport(r)} className="w-full text-left px-2 py-2 text-[13px] rounded-lg cursor-pointer" style={{ color: T.text2 }}>{r}</button>
@@ -304,7 +348,7 @@ export const PostCard: React.FC<{
       )}
 
       {open && (
-        <div className="px-3 pb-3" style={{ borderTop: `1px solid ${T.border}` }}>
+        <div className="px-4 pb-3" style={{ borderTop: `1px solid ${T.border}` }}>
           <div className="pt-3 space-y-3">
             {comments === null && <Loader2 size={16} className="animate-spin" style={{ color: T.muted }} />}
             {comments?.length === 0 && <p className="text-[12px]" style={{ color: T.muted }}>No comments yet. Be the first.</p>}
@@ -385,59 +429,61 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
   const needsProfile = !me.university;
   const shown = scope === 'mine' && me.university ? posts.filter((p) => p.authorUniversity === me.university) : posts;
 
+  const openComposer = () => (needsProfile ? onNavigateToProfile?.() : setComposer(true));
   return (
-    <div className="space-y-3 pb-24">
-      <button
-        type="button"
-        onClick={() => (needsProfile ? onNavigateToProfile?.() : setComposer(true))}
-        className="w-full flex items-center gap-3 rounded-2xl p-3 text-left cursor-pointer"
-        style={{ background: T.card, border: `1px solid ${T.border}` }}
-      >
-        <Avatar name={me.name} src={me.avatar} size={38} />
-        <span className="flex-1 text-[13.5px]" style={{ color: T.muted }}>
-          {needsProfile ? 'Add your university to start posting' : 'Share a photo, video or thought…'}
-        </span>
-        <ImageIcon size={18} style={{ color: T.accentText }} />
-      </button>
+    <div className="pb-24">
+      <div className="px-4 py-3" style={{ background: T.card, borderBottom: `1px solid ${T.border}` }}>
+        <div className="flex items-center gap-3">
+          <Avatar name={me.name} src={me.avatar} size={44} />
+          <button type="button" onClick={openComposer} className="flex-1 text-left rounded-full px-4 py-2.5 text-[13.5px] font-semibold cursor-pointer" style={{ border: `1px solid ${T.border}`, color: T.muted }}>
+            {needsProfile ? 'Add your university to start posting' : 'Start a post'}
+          </button>
+        </div>
+        <div className="mt-2 flex items-center justify-around">
+          <button type="button" onClick={openComposer} className="flex items-center gap-2 px-3 py-2 text-[13px] font-bold cursor-pointer" style={{ color: T.text2 }}><ImageIcon size={20} style={{ color: '#378fe9' }} /> Photo</button>
+          <button type="button" onClick={openComposer} className="flex items-center gap-2 px-3 py-2 text-[13px] font-bold cursor-pointer" style={{ color: T.text2 }}><Video size={20} style={{ color: '#5f9b41' }} /> Video</button>
+        </div>
+      </div>
 
-      <div role="tablist" aria-label="Feed filter" className="flex gap-2">
-        {([['all', 'Everyone'], ['mine', me.university ? `My campus (${me.university})` : 'My campus']] as const).map(([id, label]) => (
-          <button key={id} type="button" role="tab" aria-selected={scope === id} onClick={() => setScope(id)} className="rounded-full px-3.5 py-1.5 text-[12px] font-bold cursor-pointer"
-            style={scope === id ? { background: T.accent, color: '#fff' } : { background: T.subtle, color: T.text2 }}>
+      <div role="tablist" aria-label="Feed filter" className="flex" style={{ background: T.card, borderBottom: `1px solid ${T.border}` }}>
+        {([['all', 'For you'], ['mine', 'My campus']] as const).map(([id, label]) => (
+          <button key={id} type="button" role="tab" aria-selected={scope === id} onClick={() => setScope(id)} className="flex-1 py-3 text-[14px] font-bold cursor-pointer"
+            style={{ color: scope === id ? T.accent : T.muted, borderBottom: `2px solid ${scope === id ? T.accent : 'transparent'}` }}>
             {label}
           </button>
         ))}
       </div>
 
-      {loading && [0, 1].map((i) => <div key={i} className="gh-skeleton h-64 rounded-2xl" />)}
+      {loading && [0, 1].map((i) => <div key={i} className="gh-skeleton h-64 mt-2" />)}
 
       {!loading && error && (
-        <div role="alert" className="rounded-2xl p-4 text-[13px]" style={{ background: T.card, border: `1px solid ${T.border}`, color: T.text2 }}>
+        <div role="alert" className="m-4 rounded-2xl p-4 text-[13px]" style={{ background: T.card, border: `1px solid ${T.border}`, color: T.text2 }}>
           {error}
           <button type="button" onClick={load} className="block mt-2 font-bold underline cursor-pointer" style={{ color: T.accentText }}>Try again</button>
         </div>
       )}
 
       {!loading && !error && shown.length === 0 && (
-        <div className="rounded-2xl p-6 text-center" style={{ background: T.card, border: `1px solid ${T.border}` }}>
+        <div className="m-4 rounded-2xl p-6 text-center" style={{ background: T.card, border: `1px solid ${T.border}` }}>
           <p className="text-[15px] font-bold" style={{ color: T.text }}>{scope === 'mine' && posts.length > 0 ? 'No posts from your campus yet' : 'No posts yet'}</p>
           <p className="mt-1 text-[13px]" style={{ color: T.muted }}>Be the first to share something from your campus.</p>
         </div>
       )}
 
       {shown.map((p) => (
+        <div key={p.id} style={{ marginTop: 8 }}>
         <PostCard
-          key={p.id}
           post={p}
           me={me}
           liked={liked.has(p.id)}
           onLiked={(id, v) => setLiked((s) => { const n = new Set(s); v ? n.add(id) : n.delete(id); return n; })}
           onGone={(id) => setPosts((a) => a.filter((x) => x.id !== id))}
         />
+        </div>
       ))}
 
       {cursor && !loading && (
-        <button type="button" onClick={loadMore} disabled={more} className="w-full rounded-xl py-3 text-[13px] font-bold cursor-pointer" style={{ background: T.accentSoft, color: T.accentText }}>
+        <button type="button" onClick={loadMore} disabled={more} className="block w-[calc(100%-2rem)] mx-auto mt-3 rounded-xl py-3 text-[13px] font-bold cursor-pointer" style={{ background: T.accentSoft, color: T.accentText }}>
           {more ? 'Loading…' : 'Load more'}
         </button>
       )}
