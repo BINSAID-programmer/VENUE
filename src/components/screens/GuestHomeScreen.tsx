@@ -1,3 +1,4 @@
+import { getMotionPref } from '../../services/motionPref';
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowUp, User, Compass, Search, Flame, Lightbulb, Crown, BookOpen, Briefcase, Home as HomeIcon, LogIn, Lock, Bot, GraduationCap, FileText, Users, ChevronRight, Loader2 } from 'lucide-react';
@@ -144,7 +145,9 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
   const streak = useGuestStreak();
   const tip = DAILY_TIPS[Math.floor(Date.now() / 86400000) % DAILY_TIPS.length];
   const [openNews, setOpenNews] = useState<string | null>(null);
-  const reduceMotion = useReducedMotion();
+  const osReduce = useReducedMotion();
+  const reduceMotion = !!osReduce && getMotionPref() !== 'on';
+  const [prog, setProg] = useState(0);
 
   // Rotating line in the hero
   const PHRASES = ['Learn Python and web for free', 'Find internships and scholarships', 'Study with your own AI tutor'];
@@ -173,7 +176,11 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
   useEffect(() => {
     const el = hostRef.current;
     if (!el) return;
-    const on = () => setShowTop(el.scrollTop > 700);
+    const on = () => {
+      setShowTop(el.scrollTop > 700);
+      const max = el.scrollHeight - el.clientHeight;
+      setProg(max > 0 ? Math.min(1, el.scrollTop / max) : 0);
+    };
     el.addEventListener('scroll', on, { passive: true });
     return () => el.removeEventListener('scroll', on);
   }, []);
@@ -397,6 +404,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
         </div>
       )}
 
+      <div aria-hidden="true" className="h-[3px] shrink-0" style={{ background: 'transparent' }}><div className="h-full" style={{ width: `${prog * 100}%`, background: C.accent, transition: 'width .12s linear' }} /></div>
       <main id="main-content" tabIndex={-1} ref={hostRef as any} className="flex-1 min-h-0 overflow-y-auto">
         <motion.div
           key={tab}
