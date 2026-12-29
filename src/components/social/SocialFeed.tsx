@@ -134,6 +134,40 @@ export const Composer: React.FC<{ author: SocialAuthor; onClose: () => void; onP
   );
 };
 
+/* ---------------- Media helpers ---------------- */
+/** Plays muted while at least 60% visible, pauses when scrolled away (like short-video apps). */
+const AutoVideo: React.FC<{ src: string }> = ({ src }) => {
+  const v = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const el = v.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting && e.intersectionRatio >= 0.6) el.play().catch(() => {});
+        else el.pause();
+      },
+      { threshold: [0, 0.6, 1] }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return <video ref={v} src={src} controls muted loop playsInline preload="metadata" className="w-full max-h-[480px] bg-black" />;
+};
+
+const Lightbox: React.FC<{ src: string; alt: string; onClose: () => void }> = ({ src, alt, onClose }) => {
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [onClose]);
+  return (
+    <div role="dialog" aria-modal="true" aria-label="Photo" className="fixed inset-0 z-[350] flex items-center justify-center p-3" style={{ background: 'rgba(0,0,0,0.92)' }} onClick={onClose}>
+      <button type="button" onClick={onClose} aria-label="Close photo" className="absolute top-4 right-4 p-2 rounded-full bg-white/15 text-white cursor-pointer"><X size={20} /></button>
+      <img src={src} alt={alt} className="max-w-full max-h-full object-contain" />
+    </div>
+  );
+};
+
 /* ---------------- One post ---------------- */
 export const PostCard: React.FC<{
   post: SocialPost; me: SocialAuthor; liked: boolean; onLiked: (id: string, v: boolean) => void; onGone: (id: string) => void;
@@ -147,6 +181,7 @@ export const PostCard: React.FC<{
   const [text, setText] = useState('');
   const [sending, setSending] = useState(false);
   const [note, setNote] = useState('');
+  const [zoom, setZoom] = useState(false);
   const mine = post.authorUid === me.uid;
 
   useEffect(() => setIsLiked(liked), [liked]);
@@ -238,10 +273,13 @@ export const PostCard: React.FC<{
       {post.caption && <p className="px-3 pb-3 text-[14px] leading-relaxed whitespace-pre-wrap break-words" style={{ color: T.text }}>{post.caption}</p>}
 
       {post.mediaType === 'image' && post.mediaUrl && (
-        <img src={post.mediaUrl} alt={post.caption ? post.caption.slice(0, 80) : `Photo by ${post.authorName}`} loading="lazy" className="w-full max-h-[480px] object-cover" style={{ background: T.subtle }} />
+        <button type="button" onClick={() => setZoom(true)} aria-label="View photo" className="block w-full cursor-zoom-in">
+          <img src={post.mediaUrl} alt={post.caption ? post.caption.slice(0, 80) : `Photo by ${post.authorName}`} loading="lazy" className="w-full max-h-[480px] object-cover" style={{ background: T.subtle }} />
+        </button>
       )}
+      {zoom && <Lightbox src={post.mediaUrl} alt={post.caption || `Photo by ${post.authorName}`} onClose={() => setZoom(false)} />}
       {post.mediaType === 'video' && post.mediaUrl && (
-        <video src={post.mediaUrl} controls playsInline preload="metadata" className="w-full max-h-[480px] bg-black" />
+        <AutoVideo src={post.mediaUrl} />
       )}
 
       <div className="flex items-center gap-5 px-3 py-2.5">
@@ -305,6 +343,7 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
   const [more, setMore] = useState(false);
   const [error, setError] = useState('');
   const [composer, setComposer] = useState(false);
+  const [scope, setScope] = useState<'all' | 'mine'>('all');
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -344,6 +383,7 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
   };
 
   const needsProfile = !me.university;
+  const shown = scope === 'mine' && me.university ? posts.filter((p) => p.authorUniversity === me.university) : posts;
 
   return (
     <div className="space-y-3 pb-24">
@@ -360,6 +400,15 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
         <ImageIcon size={18} style={{ color: T.accentText }} />
       </button>
 
+      <div role="tablist" aria-label="Feed filter" className="flex gap-2">
+        {([['all', 'Everyone'], ['mine', me.university ? `My campus (${me.university})` : 'My campus']] as const).map(([id, label]) => (
+          <button key={id} type="button" role="tab" aria-selected={scope === id} onClick={() => setScope(id)} className="rounded-full px-3.5 py-1.5 text-[12px] font-bold cursor-pointer"
+            style={scope === id ? { background: T.accent, color: '#fff' } : { background: T.subtle, color: T.text2 }}>
+            {label}
+          </button>
+        ))}
+      </div>
+
       {loading && [0, 1].map((i) => <div key={i} className="gh-skeleton h-64 rounded-2xl" />)}
 
       {!loading && error && (
@@ -369,14 +418,14 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
         </div>
       )}
 
-      {!loading && !error && posts.length === 0 && (
+      {!loading && !error && shown.length === 0 && (
         <div className="rounded-2xl p-6 text-center" style={{ background: T.card, border: `1px solid ${T.border}` }}>
-          <p className="text-[15px] font-bold" style={{ color: T.text }}>No posts yet</p>
+          <p className="text-[15px] font-bold" style={{ color: T.text }}>{scope === 'mine' && posts.length > 0 ? 'No posts from your campus yet' : 'No posts yet'}</p>
           <p className="mt-1 text-[13px]" style={{ color: T.muted }}>Be the first to share something from your campus.</p>
         </div>
       )}
 
-      {posts.map((p) => (
+      {shown.map((p) => (
         <PostCard
           key={p.id}
           post={p}
