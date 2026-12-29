@@ -44,6 +44,16 @@ service firebase.storage {
         request.resource.contentType.matches('image/.*');
     }
 
+    // Campus Feed media: social/{uid}/{file}. Photos up to 8MB, short videos up to 40MB.
+    match /social/{userId}/{fileName} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.auth.uid == userId && request.resource != null && request.resource.contentType != null && (
+        (request.resource.contentType.matches('image/(jpeg|png|webp)') && request.resource.size <= 8 * 1024 * 1024) ||
+        (request.resource.contentType.matches('video/(mp4|webm|quicktime)') && request.resource.size <= 40 * 1024 * 1024)
+      );
+      allow delete: if isSignedIn() && request.auth.uid == userId;
+    }
+
     // 1. Academic Materials Storage Path: materials/{universityId}/{courseId}/{materialType}/{fileName}
     match /materials/{universityId}/{courseId}/{materialType}/{fileName} {
       // Authenticated students, lecturers, and admins can read/download course materials

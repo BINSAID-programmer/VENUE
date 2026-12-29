@@ -41,7 +41,7 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
           <p className="mt-1 text-[12px]" style={{ color: C.muted }}>Last updated {UPDATED}</p>
           {p('This policy explains what VENUE collects, why, and the choices you have. Using the free pages without an account collects very little. Creating an account collects more, as described below.')}
           <H>What we collect</H>
-          {p('Account data: your name, email address and sign-in method, handled by Google Firebase Authentication. Profile data you enter: university, programme, year, courses, results and study activity. Usage data: pages and features used, device and browser type, and approximate region, used to keep the app working and improve it.')}
+          {p('Account data: your name, email address and sign-in method, handled by Google Firebase Authentication. Profile data you enter: university, programme, year, courses, results and study activity. Posts you share in Campus Feed (photos, videos, captions, comments and likes) with your name and university. Usage data: pages and features used, device and browser type, and approximate region, used to keep the app working and improve it.')}
           <H>On your device</H>
           {p('The free home stores small items on your device, such as your theme, your chosen career role and your visit streak. These stay on your device and are not sent to us.')}
           <H>How we use it</H>
@@ -74,6 +74,7 @@ export const GuestLegalTab: React.FC<Props> = ({ page, colors: C, onBack, onSign
           {p('The AI tutor and learning content are study aids. They can make mistakes. Check important facts against your course materials and lecturers. Your university decides your official courses, grades and policies.')}
           <H>Content you share</H>
           {p('You keep ownership of what you post. You allow VENUE to display it inside the app. We may remove content that breaks these terms.')}
+          {p('Campus Feed: photos, videos, captions and comments you post are visible to other signed-in VENUE users together with your name, university and programme. Post only content you own or have permission to share, and never post anyone else\'s private information. Nudity, sexual content, bullying, hate, threats, scams and spam are not allowed. Anyone can report a post; posts that are reported repeatedly are hidden, and we may remove posts and suspend accounts. You can delete your own posts at any time.')}
           <H>Premium</H>
           {p('Premium plans are paid for a fixed period (1 day, 1 week, 1 month or one semester) and give higher limits and no sponsor banners. Prices are shown in TZS before you pay. Premium does not renew automatically: it ends when the period ends and you are never charged again unless you choose to pay again.')}
           <H>Refunds</H>
