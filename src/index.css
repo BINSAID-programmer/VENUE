@@ -1945,3 +1945,7 @@ html[data-color-theme='obsidian'] .gh-hero-shift {
   }
 }
 }
+
+/* Double-tap like on a feed photo */
+@keyframes venue-like-pop { 0% { opacity: 0; transform: scale(.3); } 30% { opacity: 1; transform: scale(1.15); } 60% { transform: scale(.95); } 100% { opacity: 0; transform: scale(1.1); } }
+.venue-like-pop { animation: venue-like-pop .7s ease-out both; }
