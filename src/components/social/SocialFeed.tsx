@@ -356,7 +356,7 @@ export const SocialFeed: React.FC<{ profile: any; onNavigateToProfile?: () => vo
     } catch (e: any) {
       setError(e?.code === 'permission-denied'
         ? 'The feed is not switched on yet. The app owner must publish the new Firestore rules.'
-        : 'Could not load the feed. Check your connection and try again.');
+        : `Could not load the feed (${e?.code || 'error'}). Check your connection and try again.`);
     } finally {
       setLoading(false);
     }

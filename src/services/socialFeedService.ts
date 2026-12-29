@@ -5,7 +5,7 @@
  */
 import {
   addDoc, collection, deleteDoc, doc, getDoc, getDocs, increment, limit, orderBy, query,
-  runTransaction, serverTimestamp, setDoc, startAfter, updateDoc, where, DocumentSnapshot,
+  runTransaction, serverTimestamp, setDoc, startAfter, updateDoc, DocumentSnapshot,
 } from 'firebase/firestore';
 import { deleteObject, getDownloadURL, ref, uploadBytesResumable } from 'firebase/storage';
 import { db, storage } from './firebase';
@@ -215,11 +215,14 @@ export async function createPost(
 }
 
 export async function listPosts(pageSize = 12, after?: DocumentSnapshot | null) {
+  // Only one ordered field, so no composite index is needed. Removed posts are filtered here.
   const q = after
-    ? query(collection(db, POSTS), where('status', '==', 'active'), orderBy('createdAt', 'desc'), startAfter(after), limit(pageSize))
-    : query(collection(db, POSTS), where('status', '==', 'active'), orderBy('createdAt', 'desc'), limit(pageSize));
+    ? query(collection(db, POSTS), orderBy('createdAt', 'desc'), startAfter(after), limit(pageSize))
+    : query(collection(db, POSTS), orderBy('createdAt', 'desc'), limit(pageSize));
   const snap = await getDocs(q);
-  const posts = snap.docs.map(mapPost).filter((p) => p.reportCount < SOCIAL_LIMITS.hideAfterReports);
+  const posts = snap.docs
+    .map(mapPost)
+    .filter((p) => p.status === 'active' && p.reportCount < SOCIAL_LIMITS.hideAfterReports);
   return { posts, cursor: snap.docs.length === pageSize ? snap.docs[snap.docs.length - 1] : null };
 }
 
