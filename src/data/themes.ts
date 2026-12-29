@@ -60,8 +60,8 @@ export const THEME_MAP: Record<string, ThemeDefinition> = ALL_THEMES.reduce(
   {} as Record<string, ThemeDefinition>
 );
 
-export const DEFAULT_LIGHT_THEME: LightThemeId = 'ivory';
-export const DEFAULT_DARK_THEME: DarkThemeId = 'obsidian';
+export const DEFAULT_LIGHT_THEME: LightThemeId = 'blue';
+export const DEFAULT_DARK_THEME: DarkThemeId = 'dark-blue';
 
 /** Old theme ids → new ids, so saved preferences (localStorage / Firestore) keep working. */
 export const LEGACY_THEME_ALIASES: Record<string, ThemeId> = {
