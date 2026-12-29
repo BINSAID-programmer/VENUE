@@ -24,7 +24,7 @@ export const CommunityHubScreen: React.FC<any> = (props) => {
       role="tab"
       aria-selected={tab === id}
       onClick={() => choose(id)}
-      className="flex-1 flex items-center justify-center gap-1.5 rounded-xl py-2.5 text-[13px] font-bold cursor-pointer"
+      className="flex-1 flex items-center justify-center gap-1.5 rounded-xl py-1.5 text-[12px] font-bold cursor-pointer"
       style={tab === id
         ? { background: 'var(--venue-accent-primary)', color: '#fff' }
         : { background: 'transparent', color: 'var(--venue-text-secondary)' }}
@@ -35,7 +35,7 @@ export const CommunityHubScreen: React.FC<any> = (props) => {
 
   return (
     <div className="flex flex-col min-h-0">
-      <div className="sticky top-0 z-30 px-4 pt-3 pb-2" style={{ background: 'color-mix(in srgb, var(--venue-bg-page) 80%, transparent)', backdropFilter: 'blur(14px)' }}>
+      <div className="sticky top-0 z-30 px-4 pt-2 pb-1.5" style={{ background: 'color-mix(in srgb, var(--venue-bg-page) 80%, transparent)', backdropFilter: 'blur(14px)' }}>
         <div role="tablist" aria-label="Community" className="flex gap-1 p-1 rounded-2xl" style={{ background: 'var(--venue-bg-subtle)', border: '1px solid var(--venue-border-subtle)' }}>
           <Tab id="feed" label="Campus Feed" Icon={Users} />
           <Tab id="study" label="Study Groups" Icon={GraduationCap} />
