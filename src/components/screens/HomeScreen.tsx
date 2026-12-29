@@ -819,16 +819,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <Compass className="w-3.5 h-3.5 text-sky-400" />
               <span>Browse Materials</span>
             </button>
-            {myCourses.length > 0 && (
-              <button
-                id="home-view-all-courses-btn"
-                onClick={() => onNavigate('courses')}
-                className="text-xs text-slate-400 hover:text-slate-300 font-semibold flex items-center gap-1 cursor-pointer"
-              >
-                <span>View All ({myCourses.length})</span>
-                <ChevronRight className="w-3.5 h-3.5" />
-              </button>
-            )}
           </div>
         </div>
 
@@ -895,117 +885,21 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             )}
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {myCourses.map((course) => {
-              const courseMetrics = metrics?.courseProgressMap?.[course.id];
-              const realLecturerName =
-                courseMetrics?.assignedLecturerName ||
-                (course.instructor?.name &&
-                course.instructor.name !== 'Faculty Academic Staff'
-                  ? course.instructor.name
-                  : null);
-              const realProgressPercent =
-                courseMetrics && courseMetrics.progressPercent !== null
-                  ? courseMetrics.progressPercent
-                  : null;
-              const materialsCount = courseMetrics?.materialsAvailableCount || 0;
-              const topicsStudied = courseMetrics?.topicsStudiedCount || 0;
-
-              return (
-                <div
-                  key={course.id}
-                  id={`home-course-${course.id}`}
-                  onClick={() => {
-                    onSelectCourse(course);
-                    onNavigate('course-detail');
-                  }}
-                  className="p-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-850 border border-slate-800/90 hover:border-blue-500/40 transition-all cursor-pointer group shadow-sm flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2 mb-1.5 flex-wrap">
-                      <span
-                        className="text-xs font-bold px-2 py-0.5 rounded"
-                        style={{
-                          backgroundColor: `${course.accentColor || '#38BDF8'}20`,
-                          color: course.accentColor || '#38BDF8',
-                        }}
-                      >
-                        {course.code}
-                      </span>
-                      <div className="flex items-center gap-1.5 flex-wrap justify-end">
-                        {course.type && (
-                          <span
-                            className={`text-[10px] font-semibold px-1.5 py-0.5 rounded ${
-                              course.type === 'Core'
-                                ? 'bg-blue-500/15 text-blue-300 border border-blue-500/20'
-                                : 'bg-purple-500/15 text-purple-300 border border-purple-500/20'
-                            }`}
-                          >
-                            {course.type}
-                          </span>
-                        )}
-                        <span className="text-[10px] text-slate-400 font-medium">
-                          {course.credits} Credits
-                        </span>
-                      </div>
-                    </div>
-
-                    <h4 className="text-xs sm:text-sm font-semibold text-slate-100 group-hover:text-sky-300 transition-colors line-clamp-1">
-                      {course.title}
-                    </h4>
-
-                    {/* Only display lecturer if a real lecturer is assigned in Firestore */}
-                    {realLecturerName ? (
-                      <p className="text-[11px] text-slate-400 line-clamp-1 mt-0.5">
-                        Lecturer: <span className="text-slate-300">{realLecturerName}</span>
-                      </p>
-                    ) : (
-                      <p className="text-[11px] text-slate-500 line-clamp-1 mt-0.5">
-                        Year {course.year || course.yearOfStudy || 1} • Semester {course.semester || 1}
-                      </p>
-                    )}
-                  </div>
-
-                  {/* Real Course Study Progress or Clean Status Footer */}
-                  <div className="mt-3 pt-2.5 border-t border-slate-800/70">
-                    {realProgressPercent !== null ? (
-                      <div>
-                        <div className="flex items-center justify-between text-[11px] text-slate-400 mb-1">
-                          <span>
-                            {topicsStudied > 0
-                              ? `${topicsStudied} ${topicsStudied === 1 ? 'Topic' : 'Topics'} Studied`
-                              : 'Study Progress'}
-                          </span>
-                          <span className="font-semibold text-slate-200"><CountUp value={realProgressPercent} />%</span>
-                        </div>
-                        <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
-                          <div
-                            className="h-full rounded-full transition-all duration-500"
-                            style={{
-                              width: `${realProgressPercent}%`,
-                              backgroundColor: course.accentColor || '#38BDF8',
-                            }}
-                          />
-                        </div>
-                      </div>
-                    ) : (
-                      <div className="flex items-center justify-between text-[11px] text-slate-400">
-                        <span>
-                          {materialsCount > 0
-                            ? `${materialsCount} Course ${materialsCount === 1 ? 'Material' : 'Materials'}`
-                            : 'Official Syllabus Course'}
-                        </span>
-                        <span className="text-sky-400 font-semibold group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-0.5">
-                          <span>Open Course</span>
-                          <ChevronRight className="w-3 h-3" />
-                        </span>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <button
+            type="button"
+            id="home-open-courses-btn"
+            onClick={() => onNavigate('courses')}
+            className="w-full flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-850 border border-slate-800/90 hover:border-blue-500/40 transition-all cursor-pointer text-left"
+          >
+            <span className="flex items-center gap-3 min-w-0">
+              <span className="w-9 h-9 rounded-lg bg-blue-500/15 text-blue-400 flex items-center justify-center shrink-0"><BookOpen className="w-4 h-4" /></span>
+              <span className="min-w-0">
+                <span className="block text-sm font-semibold text-slate-100">{myCourses.length} {myCourses.length === 1 ? 'course' : 'courses'} this semester</span>
+                <span className="block text-[11px] text-slate-400 truncate">{myCourses.slice(0, 3).map((c) => c.code).join(' · ')}{myCourses.length > 3 ? ' …' : ''}</span>
+              </span>
+            </span>
+            <ChevronRight className="w-4 h-4 text-slate-400 shrink-0" />
+          </button>
         )}
       </section>
 
