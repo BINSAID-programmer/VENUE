@@ -1,10 +1,10 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Search, ThumbsUp, MessageCircle, Share2, Globe, Crop, Image as ImageIcon, Video, X, MoreHorizontal, Flag, Trash2, Send, Loader2 } from 'lucide-react';
+import { Search, ThumbsUp, MessageCircle, Share2, Globe, Crop, Image as ImageIcon, Video, X, MoreHorizontal, Flag, Trash2, Pencil, Send, Loader2 } from 'lucide-react';
 import { ImageCropper } from './ImageCropper';
 import type { DocumentSnapshot } from 'firebase/firestore';
 import {
   SOCIAL_LIMITS, SOCIAL_REPORT_REASONS, SocialAuthor, SocialComment, SocialPost,
-  addComment, createPost, deletePost, likedByMe, listComments, listPosts, reportPost, timeAgo, toggleLike,
+  addComment, createPost, deletePost, editPostCaption, likedByMe, listComments, listPosts, reportPost, timeAgo, toggleLike,
 } from '../../services/socialFeedService';
 import { confirmDialog } from '../legal/confirmDialog';
 import { openLegal } from '../legal/legalEvents';
@@ -259,7 +259,19 @@ export const PostCard: React.FC<{
     }
   };
 
-  const long = post.caption.length > 140 || post.caption.split('\n').length > 3;
+  const [cap, setCap] = useState(post.caption);
+  const [edited, setEdited] = useState(!!post.edited);
+  const [editing, setEditing] = useState(false);
+  const [draft, setDraft] = useState('');
+  const [saving, setSaving] = useState(false);
+  const startEdit = () => { setMenu(false); setDraft(cap); setEditing(true); };
+  const saveEdit = async () => {
+    setSaving(true);
+    try { setCap(await editPostCaption(post.id, draft)); setEdited(true); setEditing(false); }
+    catch { setNote('Could not save your changes. Try again.'); }
+    finally { setSaving(false); }
+  };
+  const long = cap.length > 140 || cap.split('\n').length > 3;
   const [expanded, setExpanded] = useState(false);
   const [pop, setPop] = useState(false);
   const tapT = useRef<number | undefined>(undefined);
@@ -296,14 +308,17 @@ export const PostCard: React.FC<{
         <div className="min-w-0 flex-1">
           <p className="text-[13px] font-bold leading-tight truncate" style={{ color: T.text }}>{post.authorName}</p>
           {meta && <p className="text-[11px] leading-snug truncate" style={{ color: T.muted }}>{meta}</p>}
-          <p className="flex items-center gap-1 text-[11px]" style={{ color: T.muted }}>{timeAgo(post.createdAtMs)} <span aria-hidden>·</span> <Globe size={11} aria-label="Visible to everyone" /></p>
+          <p className="flex items-center gap-1 text-[11px]" style={{ color: T.muted }}>{timeAgo(post.createdAtMs)}{edited && ' · Edited'} <span aria-hidden>·</span> <Globe size={11} aria-label="Visible to everyone" /></p>
         </div>
         <div className="relative">
           <button type="button" aria-label="Post options" onClick={() => setMenu((m) => !m)} className="p-2 -mr-2 rounded-full cursor-pointer" style={{ color: T.muted }}><MoreHorizontal size={17} /></button>
           {menu && (
             <div className="absolute right-0 top-9 z-20 w-40 rounded-xl overflow-hidden shadow-xl" style={{ background: T.card, border: `1px solid ${T.border}` }}>
               {mine ? (
-                <button type="button" onClick={remove} className="w-full flex items-center gap-2 px-3 py-2.5 text-[13px] font-semibold text-left cursor-pointer" style={{ color: T.danger }}><Trash2 size={14} /> Delete</button>
+                <>
+                  <button type="button" onClick={startEdit} className="w-full flex items-center gap-2 px-3 py-2.5 text-[13px] font-semibold text-left cursor-pointer" style={{ color: T.text }}><Pencil size={14} /> Edit</button>
+                  <button type="button" onClick={remove} className="w-full flex items-center gap-2 px-3 py-2.5 text-[13px] font-semibold text-left cursor-pointer" style={{ color: T.danger }}><Trash2 size={14} /> Delete</button>
+                </>
               ) : (
                 <button type="button" onClick={report} className="w-full flex items-center gap-2 px-3 py-2.5 text-[13px] font-semibold text-left cursor-pointer" style={{ color: T.text }}><Flag size={14} /> Report</button>
               )}
@@ -312,9 +327,18 @@ export const PostCard: React.FC<{
         </div>
       </header>
 
-      {post.caption && (
+      {editing && (
+        <div className="px-3 pt-2 pb-1.5">
+          <textarea value={draft} onChange={(e) => setDraft(e.target.value.slice(0, SOCIAL_LIMITS.captionMax))} rows={4} aria-label="Edit post" className="w-full rounded-xl p-2.5 text-[13px] outline-none resize-none" style={{ background: T.subtle, color: T.text, border: `1px solid ${T.border}` }} />
+          <div className="mt-1.5 flex items-center justify-end gap-2">
+            <button type="button" onClick={() => setEditing(false)} className="px-3 py-1.5 rounded-full text-[12px] font-bold cursor-pointer" style={{ color: T.text2 }}>Cancel</button>
+            <button type="button" onClick={saveEdit} disabled={saving || (!draft.trim() && post.mediaType === 'text')} className="px-3.5 py-1.5 rounded-full text-[12px] font-bold cursor-pointer disabled:opacity-50 gh-white" style={{ background: T.accent }}>{saving ? 'Saving…' : 'Save'}</button>
+          </div>
+        </div>
+      )}
+      {!editing && cap && (
         <div className="px-3 pt-2 pb-1.5 text-[13px] leading-[1.4] break-words" style={{ color: T.text }}>
-          <p className="whitespace-pre-wrap" style={expanded || !long ? undefined : { display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{post.caption}</p>
+          <p className="whitespace-pre-wrap" style={expanded || !long ? undefined : { display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{cap}</p>
           {long && !expanded && <button type="button" onClick={() => setExpanded(true)} className="text-[12.5px] cursor-pointer" style={{ color: T.muted }}>…more</button>}
         </div>
       )}

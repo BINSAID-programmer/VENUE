@@ -41,6 +41,7 @@ export interface SocialPost {
   likeCount: number;
   commentCount: number;
   reportCount: number;
+  edited?: boolean;
   status: 'active' | 'removed';
 }
 
@@ -81,6 +82,7 @@ function mapPost(d: DocumentSnapshot): SocialPost {
     likeCount: Math.max(0, x.likeCount || 0),
     commentCount: Math.max(0, x.commentCount || 0),
     reportCount: x.reportCount || 0,
+    edited: x.edited === true,
     status: x.status === 'removed' ? 'removed' : 'active',
   };
 }
@@ -288,6 +290,12 @@ export async function deletePost(post: SocialPost) {
       /* the post is already gone; a leftover file is harmless */
     }
   }
+}
+
+export async function editPostCaption(postId: string, caption: string) {
+  const clean = caption.trim().slice(0, SOCIAL_LIMITS.captionMax);
+  await updateDoc(doc(db, POSTS, postId), { caption: clean, edited: true });
+  return clean;
 }
 
 export async function reportPost(postId: string, reporterUid: string, reason: string) {

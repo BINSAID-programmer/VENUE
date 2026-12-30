@@ -1354,6 +1354,10 @@ service cloud.firestore {
       // Anyone signed in may change a counter by exactly one; only an admin may change anything else (e.g. remove a post)
       allow update: if isSignedIn() && (
         isAnyActiveAdmin() ||
+        (resource.data.authorUid == request.auth.uid &&
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['caption', 'edited']) &&
+         request.resource.data.caption is string &&
+         request.resource.data.caption.size() <= 500) ||
         (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likeCount']) &&
          (request.resource.data.likeCount - resource.data.likeCount) in [-1, 1]) ||
         (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['commentCount']) &&
