@@ -1,3 +1,4 @@
+import { ScrollShowcase } from '../guest/ScrollShowcase';
 import { getMotionPref } from '../../services/motionPref';
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
@@ -589,6 +590,8 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
                 </div>
               </section>
             )}
+
+            <ScrollShowcase scrollRoot={hostRef} colors={C} reduce={reduceMotion} />
 
             {/* Daily tip + streak */}
             <section className="gh-reveal px-5 mt-8">
