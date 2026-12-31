@@ -387,7 +387,7 @@ html.theme-midnight,
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-y: auto;
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-family: 'Onest', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     background-color: var(--venue-bg-page);
     background-image: var(--venue-gradient-page);
     background-attachment: fixed;
@@ -1949,3 +1949,41 @@ html[data-color-theme='obsidian'] .gh-hero-shift {
 /* Double-tap like on a feed photo */
 @keyframes venue-like-pop { 0% { opacity: 0; transform: scale(.3); } 30% { opacity: 1; transform: scale(1.15); } 60% { transform: scale(.95); } 100% { opacity: 0; transform: scale(1.1); } }
 .venue-like-pop { animation: venue-like-pop .7s ease-out both; }
+
+
+/* ============================================================
+   IDENTITY PASS: less template, more point of view
+   - one distinctive heading face, a calmer body face
+   - flat accent fills instead of purple-tinted gradients, no sheen, no grain
+   - ambient colour comes from the theme accent only (no rainbow mesh)
+   - tighter, hairline-bordered surfaces; radius follows size
+   ============================================================ */
+h1, h2, h3, .venue-display { font-family: 'Bricolage Grotesque', 'Onest', system-ui, sans-serif; font-optical-sizing: auto; letter-spacing: -0.02em; }
+h1, h2 { font-weight: 700; }
+
+/* Calm, single-colour backdrop glow */
+html[data-color-theme] .venue-device-frame {
+  background-image:
+    radial-gradient(70% 36% at 8% 0%, color-mix(in srgb, var(--venue-accent-primary) 20%, transparent), transparent 72%),
+    var(--venue-gradient-page) !important;
+}
+
+/* Primary buttons: a solid accent, no purple blend, no moving highlight */
+button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"]:not(:disabled),
+button:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"],
+a:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [class*="from-indigo-6"])[class*="bg-gradient-to-"] {
+  background-image: none !important;
+  background-color: var(--venue-accent-primary) !important;
+  box-shadow: none !important;
+  animation: none !important;
+}
+.gh-sheen::after { display: none; }
+.venue-device-frame::after { display: none; }
+.gh-glow-border { animation: none; }
+
+/* Surfaces: crisper, with the radius easing down so big cards stop all looking alike */
+.rounded-3xl { border-radius: 20px; }
+.rounded-2xl { border-radius: 14px; }
+html[data-color-theme] :is(.bg-slate-950, .bg-slate-900, .bg-slate-900\/80, .bg-slate-900\/70):is(.rounded-xl, .rounded-2xl, .rounded-3xl):not(.fixed) {
+  box-shadow: none;
+}
