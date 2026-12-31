@@ -1346,6 +1346,7 @@ service cloud.firestore {
         request.resource.data.mediaType in ['image', 'video', 'text'] &&
         request.resource.data.mediaUrl is string &&
         request.resource.data.mediaUrl.size() <= 300000 &&
+        (!('extraMedia' in request.resource.data) || (request.resource.data.extraMedia is list && request.resource.data.extraMedia.size() <= 3)) &&
         request.resource.data.status == 'active' &&
         request.resource.data.likeCount == 0 &&
         request.resource.data.commentCount == 0 &&
@@ -1385,6 +1386,27 @@ service cloud.firestore {
           request.resource.data.text.size() <= 300;
         allow delete: if isSignedIn() && (resource.data.authorUid == request.auth.uid || isAnyActiveAdmin());
       }
+    }
+
+    match /social_follows/{followId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() &&
+        request.resource.data.followerUid == request.auth.uid &&
+        followId == request.auth.uid + '_' + request.resource.data.targetUid &&
+        request.resource.data.targetUid != request.auth.uid;
+      allow delete: if isSignedIn() && resource.data.followerUid == request.auth.uid;
+    }
+
+    match /social_notifications/{noteId} {
+      allow create: if isSignedIn() &&
+        request.resource.data.fromUid == request.auth.uid &&
+        request.resource.data.toUid is string &&
+        request.resource.data.type in ['like', 'comment', 'follow'] &&
+        request.resource.data.read == false;
+      allow read: if isSignedIn() && resource.data.toUid == request.auth.uid;
+      allow update: if isSignedIn() && resource.data.toUid == request.auth.uid &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      allow delete: if isSignedIn() && resource.data.toUid == request.auth.uid;
     }
 
     match /social_reports/{reportId} {
