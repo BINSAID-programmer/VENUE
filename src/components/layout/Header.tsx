@@ -79,7 +79,7 @@ export const Header: React.FC<HeaderProps> = ({
               <div>
                 <div className="flex items-center gap-1.5">
                   <h1
-                    className={`font-extrabold tracking-wider text-base uppercase leading-none font-['Space_Grotesk'] ${
+                    className={`font-extrabold tracking-wider text-base uppercase leading-none font-['Bricolage_Grotesque'] ${
                       isDark ? 'text-slate-100' : 'text-slate-900'
                     }`}
                   >

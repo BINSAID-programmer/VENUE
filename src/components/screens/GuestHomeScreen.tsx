@@ -370,7 +370,7 @@ export const GuestHomeScreen: React.FC<GuestHomeScreenProps> = ({ onLogin, onSig
       <header className="shrink-0 flex items-center justify-between gap-2 px-5 pt-4 pb-3">
         <div className="flex items-center gap-2.5">
           <VenueLogo size={30} />
-          <span className="text-[15px] font-extrabold tracking-tight font-['Space_Grotesk']">VENUE</span>
+          <span className="text-[15px] font-extrabold tracking-tight font-['Bricolage_Grotesque']">VENUE</span>
         </div>
         <div className="flex items-center gap-1.5">
           <ThemeToggle variant="icon" />

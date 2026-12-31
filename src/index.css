@@ -142,45 +142,45 @@ html.theme-dark,
 html.theme-dark-blue,
 [data-color-theme='dark-blue'] {
   color-scheme: dark;
-  --venue-bg-page: #031a45;
-  --venue-bg-viewport: #00132d;
-  --venue-bg-card: #08244f;
-  --venue-bg-card-elevated: #0d2e5e;
-  --venue-bg-subtle: #0d2e5e;
-  --venue-border: #1b4a8a;
-  --venue-border-subtle: #12376b;
+  --venue-bg-page: #08152e;
+  --venue-bg-viewport: #050d1d;
+  --venue-bg-card: #0e1f3d;
+  --venue-bg-card-elevated: #142a4f;
+  --venue-bg-subtle: #142a4f;
+  --venue-border: #27446f;
+  --venue-border-subtle: #1a3256;
   --venue-text-primary: #f1f6ff;
-  --venue-text-secondary: #c5d6f0;
-  --venue-text-muted: #93aed6;
+  --venue-text-secondary: #c3d2ea;
+  --venue-text-muted: #8fa6c9;
   --venue-accent-primary: #0b66d6;
   --venue-accent-hover: #0a55b3;
   --venue-accent-subtle: rgba(90,169,255,0.18);
   --venue-accent-text: #5aa9ff;
-  --venue-nav-bg: rgba(3,26,69,0.94);
-  --venue-input-bg: #06204a;
+  --venue-nav-bg: rgba(8,21,46,0.94);
+  --venue-input-bg: #0b1a35;
   --venue-focus-ring: #5aa9ff40;
   --venue-status-success: #34d399;
   --venue-status-warning: #fbbf24;
   --venue-status-error: #fb7185;
-  --venue-bubble-assistant: #0d2e5e;
+  --venue-bubble-assistant: #142a4f;
   --venue-bubble-user: #0b66d6;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: rgba(0,19,45,0.6);
+  --venue-scrollbar-track: rgba(5,13,29,0.6);
   --venue-scrollbar-thumb: rgba(90,169,255,0.35);
-  --venue-gradient-page: linear-gradient(165deg, #032560 0%, #00132d 100%);
+  --venue-gradient-page: linear-gradient(165deg, #0c2048 0%, #050d1d 100%);
 }
 
 /* 6. DARK TEAL (dark) — Calm & modern */
 html.theme-dark-teal,
 [data-color-theme='dark-teal'] {
   color-scheme: dark;
-  --venue-bg-page: #03191d;
-  --venue-bg-viewport: #021012;
-  --venue-bg-card: #07272c;
-  --venue-bg-card-elevated: #0c3339;
-  --venue-bg-subtle: #0c3339;
-  --venue-border: #14565c;
-  --venue-border-subtle: #0e4045;
+  --venue-bg-page: #071a1c;
+  --venue-bg-viewport: #041011;
+  --venue-bg-card: #0d2629;
+  --venue-bg-card-elevated: #143337;
+  --venue-bg-subtle: #143337;
+  --venue-border: #245158;
+  --venue-border-subtle: #173b40;
   --venue-text-primary: #ecfdfb;
   --venue-text-secondary: #b8e3df;
   --venue-text-muted: #82b5b1;
@@ -188,31 +188,31 @@ html.theme-dark-teal,
   --venue-accent-hover: #0d5f59;
   --venue-accent-subtle: rgba(47,203,199,0.16);
   --venue-accent-text: #2fcbc7;
-  --venue-nav-bg: rgba(3,25,29,0.94);
-  --venue-input-bg: #062226;
+  --venue-nav-bg: rgba(7,26,28,0.94);
+  --venue-input-bg: #0a2023;
   --venue-focus-ring: #2fcbc740;
   --venue-status-success: #34d399;
   --venue-status-warning: #fbbf24;
   --venue-status-error: #fb7185;
-  --venue-bubble-assistant: #0c3339;
+  --venue-bubble-assistant: #143337;
   --venue-bubble-user: #0f766e;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: rgba(3,25,29,0.6);
+  --venue-scrollbar-track: rgba(7,26,28,0.6);
   --venue-scrollbar-thumb: rgba(47,203,199,0.35);
-  --venue-gradient-page: linear-gradient(165deg, #032a2f 0%, #021217 100%);
+  --venue-gradient-page: linear-gradient(165deg, #0b2a2d 0%, #041011 100%);
 }
 
 /* 7. DARK PURPLE (dark) — Sleek & creative */
 html.theme-dark-purple,
 [data-color-theme='dark-purple'] {
   color-scheme: dark;
-  --venue-bg-page: #12153a;
-  --venue-bg-viewport: #090f27;
-  --venue-bg-card: #1a2050;
-  --venue-bg-card-elevated: #232a63;
-  --venue-bg-subtle: #232a63;
-  --venue-border: #3c4388;
-  --venue-border-subtle: #2c3270;
+  --venue-bg-page: #14122b;
+  --venue-bg-viewport: #0b0a1a;
+  --venue-bg-card: #1d1a3a;
+  --venue-bg-card-elevated: #272350;
+  --venue-bg-subtle: #272350;
+  --venue-border: #413b78;
+  --venue-border-subtle: #2e2a5a;
   --venue-text-primary: #f3f1ff;
   --venue-text-secondary: #cfcbf0;
   --venue-text-muted: #9d9ad3;
@@ -220,18 +220,18 @@ html.theme-dark-purple,
   --venue-accent-hover: #5b3bc4;
   --venue-accent-subtle: rgba(180,160,255,0.18);
   --venue-accent-text: #b4a0ff;
-  --venue-nav-bg: rgba(18,21,58,0.94);
-  --venue-input-bg: #151a45;
+  --venue-nav-bg: rgba(20,18,43,0.94);
+  --venue-input-bg: #181634;
   --venue-focus-ring: #b4a0ff40;
   --venue-status-success: #34d399;
   --venue-status-warning: #fbbf24;
   --venue-status-error: #fb7185;
-  --venue-bubble-assistant: #232a63;
+  --venue-bubble-assistant: #272350;
   --venue-bubble-user: #6a48dc;
   --venue-bubble-user-text: #ffffff;
-  --venue-scrollbar-track: rgba(18,21,58,0.6);
+  --venue-scrollbar-track: rgba(20,18,43,0.6);
   --venue-scrollbar-thumb: rgba(180,160,255,0.35);
-  --venue-gradient-page: linear-gradient(165deg, #1f2160 0%, #0a1129 100%);
+  --venue-gradient-page: linear-gradient(165deg, #1c1940 0%, #0b0a1a 100%);
 }
 
 /* 8. DARK GOLD (dark) — Elegant & premium */
@@ -1987,3 +1987,7 @@ a:is([class*="from-blue-6"], [class*="from-sky-5"], [class*="from-sky-6"], [clas
 html[data-color-theme] :is(.bg-slate-950, .bg-slate-900, .bg-slate-900\/80, .bg-slate-900\/70):is(.rounded-xl, .rounded-2xl, .rounded-3xl):not(.fixed) {
   box-shadow: none;
 }
+
+
+/* Hero banner keeps one hue: the old animation rotated the colour through purple and pink */
+.gh-hero-shift { animation: none !important; }

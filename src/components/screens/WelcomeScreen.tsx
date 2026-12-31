@@ -47,7 +47,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
       {/* Logo + brand */}
       <div className="relative z-10 flex flex-col items-center pt-14 px-6">
         <VenueLogo size={72} className="drop-shadow-[0_0_22px_rgba(59,130,246,0.55)]" />
-        <h1 className="mt-3 text-4xl font-extrabold gh-white tracking-wide uppercase font-['Space_Grotesk']">
+        <h1 className="mt-3 text-4xl font-extrabold gh-white tracking-wide uppercase font-['Bricolage_Grotesque']">
           VENUE
         </h1>
       </div>

@@ -174,9 +174,9 @@ export const CreateAccountScreen: React.FC<CreateAccountScreenProps> = ({
         )}
         <div className="flex items-center gap-2 mb-2">
           <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-sky-400 flex items-center justify-center shadow-md shadow-blue-600/30">
-            <span className="font-extrabold text-white text-base font-['Space_Grotesk']">V</span>
+            <span className="font-extrabold text-white text-base font-['Bricolage_Grotesque']">V</span>
           </div>
-          <span className="font-extrabold text-white tracking-wider text-base uppercase font-['Space_Grotesk']">
+          <span className="font-extrabold text-white tracking-wider text-base uppercase font-['Bricolage_Grotesque']">
             VENUE
           </span>
         </div>

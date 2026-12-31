@@ -47,9 +47,9 @@ export const DARK_THEMES: ThemeDefinition[] = [
   def('obsidian', 'Obsidian', 'dark', 'Quiet luxury', 'Near-black with warm ivory text, bronze-gold accents and serif headings — refined and premium.', 'ivory', { page: '#0c0d10', card: '#15171c', accent: '#9a6a14', text: '#f6f1e6', border: '#4a4128' }),
   def('graphite', 'Graphite', 'dark', 'Neutral & professional', 'Neutral charcoal with an indigo accent — modern and easy on the eyes.', 'slate', { page: '#0e1116', card: '#161a21', accent: '#4f46e5', text: '#f3f5f8', border: '#2b323d' }),
   def('midnight', 'Midnight', 'dark', 'True black', 'Pure black for OLED screens — sharp contrast and saves battery.', 'slate', { page: '#000000', card: '#0b0d10', accent: '#0369a1', text: '#f5f7fa', border: '#262a31' }),
-  def('dark-blue', 'Dark Blue', 'dark', 'Professional', 'Deep navy blue — professional and easy on the eyes.', 'blue', { page: '#031a45', card: '#08244f', accent: '#0b66d6', text: '#f1f6ff', border: '#1b4a8a' }),
-  def('dark-teal', 'Dark Teal', 'dark', 'Calm & modern', 'Deep teal — calm, modern and relaxing at night.', 'green', { page: '#03191d', card: '#07272c', accent: '#0f766e', text: '#ecfdfb', border: '#14565c' }),
-  def('dark-purple', 'Dark Purple', 'dark', 'Sleek & creative', 'Deep purple — sleek and creative.', 'purple', { page: '#12153a', card: '#1a2050', accent: '#6a48dc', text: '#f3f1ff', border: '#3c4388' }),
+  def('dark-blue', 'Dark Blue', 'dark', 'Professional', 'Deep navy blue — professional and easy on the eyes.', 'blue', { page: '#08152e', card: '#0e1f3d', accent: '#0b66d6', text: '#f1f6ff', border: '#27446f' }),
+  def('dark-teal', 'Dark Teal', 'dark', 'Calm & modern', 'Deep teal — calm, modern and relaxing at night.', 'green', { page: '#071a1c', card: '#0d2629', accent: '#0f766e', text: '#ecfdfb', border: '#245158' }),
+  def('dark-purple', 'Dark Purple', 'dark', 'Sleek & creative', 'Deep purple — sleek and creative.', 'purple', { page: '#14122b', card: '#1d1a3a', accent: '#6a48dc', text: '#f3f1ff', border: '#413b78' }),
   def('dark-gold', 'Dark Gold', 'dark', 'Elegant & premium', 'Dark charcoal with amber-gold accents — elegant and premium.', 'beige', { page: '#121b24', card: '#1d2328', accent: '#b45309', text: '#fbf6ea', border: '#6b5a3d' }),
 ];
 
