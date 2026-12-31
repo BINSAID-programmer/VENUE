@@ -440,7 +440,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     className="w-full h-full rounded-2xl object-cover group-hover:scale-105 transition-transform"
                   />
                 ) : (
-                  <div className="w-full h-full rounded-2xl bg-slate-900 flex items-center justify-center font-bold text-lg text-sky-400 font-['Space_Grotesk']">
+                  <div className="w-full h-full rounded-2xl bg-slate-900 flex items-center justify-center font-bold text-lg text-sky-400 font-['Bricolage_Grotesque']">
                     {(profile.name || profile.fullName || 'S').trim().charAt(0).toUpperCase()}
                   </div>
                 )}
@@ -671,7 +671,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
           <div className="text-right shrink-0">
             <div
-              className={`text-2xl font-black font-['Space_Grotesk'] leading-none ${
+              className={`text-2xl font-black font-['Bricolage_Grotesque'] leading-none ${
                 nextExam.daysRemaining <= 3 ? 'text-rose-400' : 'text-amber-400'
               }`}
             >

@@ -430,7 +430,7 @@ export const StudyPlannerScreen: React.FC<StudyPlannerScreenProps> = ({
 
               <div className="text-right shrink-0 p-3 rounded-xl bg-slate-950 border border-slate-850">
                 <div
-                  className={`text-2xl font-black font-['Space_Grotesk'] leading-none ${
+                  className={`text-2xl font-black font-['Bricolage_Grotesque'] leading-none ${
                     exam.daysRemaining <= 3 ? 'text-rose-400' : 'text-amber-400'
                   }`}
                 >

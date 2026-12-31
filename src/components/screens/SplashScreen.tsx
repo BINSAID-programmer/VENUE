@@ -46,7 +46,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({ onContinue }) => {
           initial={{ y: 16, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.2, duration: 0.5 }}
-          className="mt-4 text-5xl font-extrabold text-white tracking-wide uppercase font-['Space_Grotesk']"
+          className="mt-4 text-5xl font-extrabold gh-white tracking-wide uppercase font-['Bricolage_Grotesque']"
         >
           VENUE
         </motion.h1>
@@ -55,7 +55,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({ onContinue }) => {
           initial={{ y: 16, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.3, duration: 0.5 }}
-          className="text-base sm:text-lg font-medium text-sky-300 mt-1 tracking-wide"
+          className="text-base sm:text-lg font-medium gh-w80 mt-1 tracking-wide"
         >
           Your Academic Space
         </motion.p>
@@ -67,8 +67,8 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({ onContinue }) => {
         transition={{ delay: 0.5, duration: 0.6 }}
         className="relative z-10 pb-10 px-6 space-y-1"
       >
-        <p className="text-sm font-medium text-white/90">Built for Students</p>
-        <p className="text-sm font-medium text-white/90">Designed for Your Future</p>
+        <p className="text-sm font-medium gh-w80">Built for Students</p>
+        <p className="text-sm font-medium gh-w80">Designed for Your Future</p>
       </motion.div>
     </div>
   );

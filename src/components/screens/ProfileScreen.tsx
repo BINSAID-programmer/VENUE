@@ -131,7 +131,7 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({ profile, onEditPro
                     className="w-full h-full rounded-2xl object-cover"
                   />
                 ) : (
-                  <div className="w-full h-full rounded-2xl bg-slate-900 flex items-center justify-center font-extrabold text-2xl sm:text-3xl text-sky-400 font-['Space_Grotesk']">
+                  <div className="w-full h-full rounded-2xl bg-slate-900 flex items-center justify-center font-extrabold text-2xl sm:text-3xl text-sky-400 font-['Bricolage_Grotesque']">
                     {initialLetter}
                   </div>
                 )}

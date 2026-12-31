@@ -62,7 +62,7 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({ onSuccess, onGoToOnboard
         {/* Header Branding */}
         <div className="text-center mb-8">
           <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 to-sky-400 flex items-center justify-center mx-auto mb-3 shadow-lg shadow-blue-600/30">
-            <span className="font-extrabold text-white text-2xl font-['Space_Grotesk']">V</span>
+            <span className="font-extrabold text-white text-2xl font-['Bricolage_Grotesque']">V</span>
           </div>
           <h2 className="text-2xl font-bold text-white tracking-tight">
             {mode === 'login' ? 'Welcome Back to VENUE' : 'Join VENUE'}

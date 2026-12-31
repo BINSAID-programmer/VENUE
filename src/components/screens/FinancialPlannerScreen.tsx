@@ -108,7 +108,7 @@ export const FinancialPlannerScreen: React.FC<FinancialPlannerScreenProps> = ({
         </div>
 
         <div>
-          <h3 className="text-2xl sm:text-3xl font-black text-white font-['Space_Grotesk']">
+          <h3 className="text-2xl sm:text-3xl font-black text-white font-['Bricolage_Grotesque']">
             {remaining.toLocaleString()} {data.currency}
           </h3>
           <p className="text-xs text-slate-400 mt-1">
