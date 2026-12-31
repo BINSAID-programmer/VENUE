@@ -37,6 +37,7 @@ import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
+import './theme-harmony.css';
 import { installApiInterceptor } from './services/apiClient';
 import { installContrastGuard } from './utils/contrastGuard';
 import { applyMotionPref } from './services/motionPref';
