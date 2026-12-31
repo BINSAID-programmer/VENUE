@@ -4,7 +4,7 @@
  * Storage: social/{uid}/{file}
  */
 import {
-  addDoc, collection, deleteDoc, doc, getDoc, getDocs, increment, limit, orderBy, query,
+  addDoc, collection, deleteDoc, where, doc, getDoc, getDocs, increment, limit, orderBy, query,
   runTransaction, serverTimestamp, setDoc, startAfter, updateDoc, DocumentSnapshot,
 } from 'firebase/firestore';
 import { deleteObject, getDownloadURL, ref, uploadBytesResumable } from 'firebase/storage';
@@ -316,4 +316,25 @@ export function timeAgo(ms: number): string {
   const d = Math.round(h / 24);
   if (d < 7) return `${d}d`;
   return new Date(ms).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+}
+
+
+// ---- Admin moderation (Firestore rules allow these only for active admins) ----
+export interface ReportedPost { post: SocialPost; reasons: string[] }
+
+export async function listReportedPosts(): Promise<ReportedPost[]> {
+  const snap = await getDocs(query(collection(db, POSTS), where('reportCount', '>', 0), orderBy('reportCount', 'desc'), limit(50)));
+  const posts = snap.docs.map(mapPost);
+  return Promise.all(posts.map(async (post) => {
+    let reasons: string[] = [];
+    try {
+      const r = await getDocs(query(collection(db, 'social_reports'), where('postId', '==', post.id), limit(20)));
+      reasons = r.docs.map((d) => String((d.data() as any).reason || 'Other'));
+    } catch { /* reasons are optional */ }
+    return { post, reasons };
+  }));
+}
+
+export async function setPostStatus(postId: string, status: 'active' | 'removed') {
+  await updateDoc(doc(db, POSTS, postId), status === 'active' ? { status, reportCount: 0 } : { status });
 }
