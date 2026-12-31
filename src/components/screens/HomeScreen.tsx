@@ -631,8 +631,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {(() => {
         const tip = todaysTip();
         return (
-          <section className="flex gap-3.5 rounded-2xl border border-amber-500/20 bg-amber-500/5 p-4">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400">
+          <section className="flex gap-3.5 rounded-2xl border border-blue-500/20 bg-blue-500/5 p-4">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-500/15 text-blue-400">
               <Lightbulb className="w-5 h-5" />
             </span>
             <div className="min-w-0">
@@ -647,15 +647,15 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {nextExam && (
         <section
           onClick={() => onNavigate('planner')}
-          className="p-4 rounded-xl bg-gradient-to-r from-amber-500/10 via-slate-900 to-slate-900 border border-amber-500/25 flex items-center justify-between gap-3 shadow-lg cursor-pointer hover:border-amber-500/40 transition-all"
+          className="p-4 rounded-xl bg-gradient-to-r from-blue-500/10 via-slate-900 to-slate-900 border border-blue-500/25 flex items-center justify-between gap-3 shadow-lg cursor-pointer hover:border-blue-500/40 transition-all"
         >
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
               <Clock className="w-5 h-5" />
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 uppercase">
+                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-300 uppercase">
                   Upcoming Exam
                 </span>
                 <span className="text-xs text-slate-400 font-semibold">{nextExam.courseCode}</span>
@@ -694,9 +694,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             }
             onNavigate('planner');
           }}
-          className="p-4 rounded-xl bg-slate-900/70 border border-dashed border-amber-500/30 flex items-center gap-3 cursor-pointer hover:border-amber-500/50 transition-all"
+          className="p-4 rounded-xl bg-slate-900/70 border border-dashed border-blue-500/30 flex items-center gap-3 cursor-pointer hover:border-blue-500/50 transition-all"
         >
-          <div className="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+          <div className="w-10 h-10 rounded-xl bg-blue-500/15 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
             <Clock className="w-5 h-5" />
           </div>
           <div>
