@@ -26,6 +26,7 @@ import { CatalogueImportCard } from './CatalogueImportCard';
 import { LecturerApplicationsCard } from './LecturerApplicationsCard';
 import { MaterialReviewCard } from './MaterialReviewCard';
 import { SponsorsCard } from './SponsorsCard';
+import { ReportedPostsCard } from './ReportedPostsCard';
 import { OpportunitiesCard } from './OpportunitiesCard';
 import { ServerStatusCard } from './ServerStatusCard';
 import { auth, isVerifiedOwnerAccount } from '../../services/firebase';
@@ -105,6 +106,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onNavigateSectio
       {isVerifiedOwnerAccount(auth.currentUser?.uid, auth.currentUser?.email) && <CatalogueImportCard />}
       {isVerifiedOwnerAccount(auth.currentUser?.uid, auth.currentUser?.email) && <LecturerApplicationsCard />}
       <MaterialReviewCard />
+      <ReportedPostsCard />
       {isVerifiedOwnerAccount(auth.currentUser?.uid, auth.currentUser?.email) && <SponsorsCard />}
       {isVerifiedOwnerAccount(auth.currentUser?.uid, auth.currentUser?.email) && <OpportunitiesCard />}
       {isVerifiedOwnerAccount(auth.currentUser?.uid, auth.currentUser?.email) && <ServerStatusCard />}
