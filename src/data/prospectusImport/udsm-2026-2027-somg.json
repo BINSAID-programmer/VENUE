@@ -1025,6 +1025,22 @@
           "yearOfStudy": 4,
           "semester": 2,
           "status": "Elective"
+        },
+        {
+          "code": "GE 160",
+          "title": "Fundamentals of Geographical Information Systems",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EG 421",
+          "title": "Geotechnical Design of Rocks Excavations and Dams",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
         }
       ]
     },
@@ -2465,7 +2481,8 @@
         }
       ],
       "needsReview": [
-        "MP 400 Practical Training III: status missing in prospectus, set to Core"
+        "MP 400 Practical Training III: status missing in prospectus, set to Core",
+        "Left out: GY 120 Earth Materials (Rocks and Minerals), 12 credits. The PDF row has no semester and no status."
       ]
     }
   ]

@@ -244,17 +244,9 @@
           "status": "Core"
         },
         {
-          "code": "CR 311",
-          "title": "Special Project in Drawing",
-          "credits": 0,
-          "yearOfStudy": 3,
-          "semester": 1,
-          "status": "Elective"
-        },
-        {
           "code": "CR 301",
           "title": "Creative Arts and Tourism",
-          "credits": 120,
+          "credits": 12,
           "yearOfStudy": 3,
           "semester": 2,
           "status": "Core"
@@ -275,6 +267,10 @@
           "semester": 2,
           "status": "Core"
         }
+      ],
+      "needsReview": [
+        "CR 301 Creative Arts and Tourism: the PDF prints 120 credits here, but 12 in Theatre Arts and Music, so 12 is used.",
+        "Left out: Year 3 specialisation project courses CR 312, CR 318, CR 310, CR 314, CR 313, CR 315, CR 317, CR 319 and CR 311. The PDF prints their credits as \"12-\" or \"-\" and gives no semester, so they are not certain."
       ]
     },
     {
@@ -673,6 +669,14 @@
           "yearOfStudy": 3,
           "semester": 2,
           "status": "Elective"
+        },
+        {
+          "code": "AY 190",
+          "title": "Field Training in Archaeology (Survey)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
         }
       ]
     },
