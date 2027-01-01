@@ -1,0 +1,3035 @@
+{
+  "id": "udsm-2026-2027-coet",
+  "label": "UDSM Prospectus 2026/2027 - COET (6 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "coet",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bsc-civil",
+      "name": "Bachelor of Science in Civil Engineering",
+      "departmentId": "dept-wre",
+      "courses": [
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 173",
+          "title": "Principles of Computer Programming",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 101",
+          "title": "Civil Engineering Drawing I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 111",
+          "title": "Engineering Surveying I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 107",
+          "title": "/ Building, Setting out, Formwork & Brick Work",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 250",
+          "title": "Financial Literacy",
+          "credits": 0,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 102",
+          "title": "Civil Engineering Drawing II",
+          "credits": 10,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 112",
+          "title": "Civil Engineering Materials I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 122",
+          "title": "Dynamics of Solids",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 112",
+          "title": "Engineering Surveying II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus and Differential Equation for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 104",
+          "title": "Fundamentals of Building Design",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 211",
+          "title": "Civil Engineering Materials II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 223",
+          "title": "Mechanics of Materials",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 231",
+          "title": "Geology for Civil Engineers",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 225",
+          "title": "Engineering Hydrology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 221",
+          "title": "Analysis of Statically Determinate Structures",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 211",
+          "title": "Fluid Mechanics for Civil Engineers",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 221",
+          "title": "Transportation System and Planning",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 232",
+          "title": "Soil Mechanics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "WR 212",
+          "title": "Open Channel Hydraulics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "WR 213",
+          "title": "Hydraulic Lab Practicals",
+          "credits": 4,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 222",
+          "title": "Analysis of Statically Indeterminate Structures",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CE 200",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 341",
+          "title": "Design of Reinforced Concrete Structures I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 334",
+          "title": "Foundation Engineering I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 331",
+          "title": "Highway Materials",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 321",
+          "title": "Engineering Hydrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 321",
+          "title": "Highway Route and Geometric Design",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 335",
+          "title": "Foundation Engineering II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 342",
+          "title": "Design of Reinforced Concrete Structures II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 312",
+          "title": "Research Methodology for Civil Engineers",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 323",
+          "title": "Traffic Engineering and Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 324",
+          "title": "Pavement Design and Maintenance",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 411",
+          "title": "Design of Steel Structures",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 441",
+          "title": "Design of Masonry and Timber Structures",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 321",
+          "title": "Dynamics of Structures",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TR 311",
+          "title": "GIS Applications in Civil Engineering",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TR 325",
+          "title": "Airport, Harbour and Railway Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TR 326",
+          "title": "Labour Based Road Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 322",
+          "title": "Rivers and Reservoirs Engineering",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 325",
+          "title": "Irrigation and Drainage Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 401",
+          "title": "Construction Techniques and Site Organization",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 410",
+          "title": "Design of Hydraulic structures and Machinery",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 431",
+          "title": "Engineering Economics and Planning Techniques",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CE 498",
+          "title": "Final Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 432",
+          "title": "Civil Engineering Procedures and Ethics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "WR 452",
+          "title": "Wastewater Treatment",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CE 499",
+          "title": "Final Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CE 300",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 402",
+          "title": "Maintenance and Rehabilitation of Constructed Facilities",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 422",
+          "title": "Numerical Methods in Structural Engineering",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 442",
+          "title": "Fundamentals of Pre-Stressed Concrete",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 472",
+          "title": "Design of Bridges",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TR 431",
+          "title": "Machine Foundations",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "TR 421",
+          "title": "Transportation Economics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 423",
+          "title": "Applied Hydrogeology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 460",
+          "title": "Management of Solid and Hazardous Waste",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 420",
+          "title": "Management of Construction Projects",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 470",
+          "title": "Environmental Impact Assessment",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: TW 108 Skills (row could not be read cleanly)",
+        "Left out: TW 114 (row could not be read cleanly)",
+        "Left out: TW 134 (row could not be read cleanly)",
+        "Left out: TW 152 (row could not be read cleanly)",
+        "CE 200 Practical Training II is printed again (Year 3 Semester 2); kept the first (Year 2 Semester 2)"
+      ]
+    },
+    {
+      "programmeId": "b-arch",
+      "name": "Bachelor of Architecture",
+      "departmentId": "dept-sce",
+      "courses": [
+        {
+          "code": "AR 111",
+          "title": "Studio Design Project I",
+          "credits": 16,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 121",
+          "title": "Architectural Graphics I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 131",
+          "title": "History and Theory of Architecture I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 151",
+          "title": "Building Materials I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 161",
+          "title": "Mechanics for Architects",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 107",
+          "title": "Building, Setting out, Formwork and Brick Work Skills",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 113",
+          "title": "Carpentry and Joinery",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 112",
+          "title": "Studio Design Project II",
+          "credits": 16,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 122",
+          "title": "Architectural Graphics II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 132",
+          "title": "History and Theory of Architecture II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 152",
+          "title": "Building Materials II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 155",
+          "title": "Building Construction I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 168",
+          "title": "Introduction to Geomatics for Architects",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TW 151",
+          "title": "Welding and Fabrication",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TW 145",
+          "title": "Plumbing Skills and Pipe Fittings Installations",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 213",
+          "title": "Studio Design Project III",
+          "credits": 20,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 233",
+          "title": "History and Theory of Architecture III",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 223",
+          "title": "Architectural Graphics III",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 253",
+          "title": "Building Materials II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 265",
+          "title": "Architectural Science I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 256",
+          "title": "Building Construction II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 262",
+          "title": "Building Structures I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 214",
+          "title": "Studio Design Project IV",
+          "credits": 20,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 224",
+          "title": "Architectural Graphics IV",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 241",
+          "title": "Settlement Planning I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 257",
+          "title": "Building Services I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 266",
+          "title": "Architectural Science II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 260",
+          "title": "Building Economics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 200",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 315",
+          "title": "Studio Design Project V",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 311",
+          "title": "Building Services III",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 364",
+          "title": "Urban Design",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 354",
+          "title": "Professional Practice II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 316",
+          "title": "Studio Design Project VI",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 323",
+          "title": "Analysis of Building Structures",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 301",
+          "title": "Building Construction II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 372",
+          "title": "Architectural Specification",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 334",
+          "title": "Architectural Conservation",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "WR 460",
+          "title": "Management of Solid and Hazardous Waste",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 420",
+          "title": "Management of Construction Projects",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 402",
+          "title": "Maintenance and Rehabilitation of Constructed Facilities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AR 447",
+          "title": "Architectural Science",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ME 201",
+          "title": "Design Methodology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ME 206",
+          "title": "Strength of Materials II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AR 417",
+          "title": "Studio Design Project VII",
+          "credits": 24,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 403",
+          "title": "Research Methodology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 470",
+          "title": "Environmental Impact Assessment",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 452",
+          "title": "Architectural Project Management",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 423",
+          "title": "Building structures II",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 418",
+          "title": "Studio Design Project VIII",
+          "credits": 24,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 462",
+          "title": "Urban Sociology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 451",
+          "title": "Entrepreneurship",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 404",
+          "title": "Project Procurement",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 300",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 585",
+          "title": "Studio Design Project IX",
+          "credits": 36,
+          "yearOfStudy": 5,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 598",
+          "title": "Final Project 1",
+          "credits": 24,
+          "yearOfStudy": 5,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 599",
+          "title": "Final Project 2",
+          "credits": 60,
+          "yearOfStudy": 5,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AR 400",
+          "title": "Practical Training IV",
+          "credits": 8,
+          "yearOfStudy": 5,
+          "semester": 2,
+          "status": "Core"
+        }
+      ],
+      "needsReview": [
+        "AR 200 Practical Training II is printed again (Year 3 Semester 2); kept the first (Year 2 Semester 2)",
+        "AR 452 Architectural Project Management is printed again (Year 4 Semester 1); kept the first (Year 4 Semester 1)",
+        "Left out: AR 465 Urban Development and Housing 12E Elective (row could not be read cleanly)",
+        "Left out: AR 467 Basics of Interior Design 12E Elective (row could not be read cleanly)",
+        "Left out: AR 466 Basics of Landscape Design 12E Elective (row could not be read cleanly)",
+        "Left out: AR 488 Design for Emerging Technologies 12E Elective (row could not be read cleanly)"
+      ]
+    },
+    {
+      "programmeId": "bsc-qs",
+      "name": "Bachelor of Science in Quantity Surveying",
+      "departmentId": "dept-sce",
+      "courses": [
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineering",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 141",
+          "title": "Engineering Mechanics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EC 116",
+          "title": "Introduction to Micro Economics",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 161",
+          "title": "Construction Materials I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 176",
+          "title": "Introduction to Information Technology",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 111",
+          "title": "Engineering Surveying I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 122",
+          "title": "Building Technology I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 162",
+          "title": "Construction Materials II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 142",
+          "title": "Mechanics of Materials",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 132",
+          "title": "Measurement of Building Works I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 125",
+          "title": "Building Technology II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 112",
+          "title": "Engineering Surveying II",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 151",
+          "title": "Project Work I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EC 117",
+          "title": "Introductory Macro-Economics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 213",
+          "title": "Design of Structures I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 222",
+          "title": "Building Technology III",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 232",
+          "title": "Measurement of Building Works II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 261",
+          "title": "Law for Quantity Surveyors I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 244",
+          "title": "Financial Accounting",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 251",
+          "title": "Project Work II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 214",
+          "title": "Design of Structures II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 223",
+          "title": "Building Services",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 224",
+          "title": "Building Construction I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 239",
+          "title": "Measurement of Building Works III",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 262",
+          "title": "Law for Quantity Surveyors II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 252",
+          "title": "Project Work III",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 200",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 324",
+          "title": "Civil Engineering Construction II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 333",
+          "title": "Measurement of Civil Engineering Works I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 334",
+          "title": "Measurement of Building Services",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 336",
+          "title": "Estimating and Price Analysis",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 343",
+          "title": "Law for Quantity Surveyor II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 351",
+          "title": "Project Work IV",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 339",
+          "title": "Measurement of Civil Engineering Works II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 335",
+          "title": "Construction Economics I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 338",
+          "title": "Procurement",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 344",
+          "title": "Financial Accounting",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 352",
+          "title": "Project Work V",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 361",
+          "title": "Value management",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 366",
+          "title": "Structural and Condition Surveys",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 364",
+          "title": "Property Development",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 362",
+          "title": "Maintenance Management and Technology",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 435",
+          "title": "Construction Economics II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 437",
+          "title": "Contract Administration",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 442",
+          "title": "Construction Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 452",
+          "title": "Architectural Project Management",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AR 451",
+          "title": "Project Work VI",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 312",
+          "title": "Research Methodology",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 498",
+          "title": "Final Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 432",
+          "title": "Ethics and Professional Practice",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 404",
+          "title": "Project Procurement",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 300",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 499",
+          "title": "Final Year Project II",
+          "credits": 16,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "QS 363",
+          "title": "Human Resource Management",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 367",
+          "title": "Public Finance and Taxation",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 368",
+          "title": "Real Estate Market Analysis",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "QS 365",
+          "title": "Control and Regulation of Buildings",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "QS 200 Practical Training II is printed again (Year 3 Semester 2); kept the first (Year 2 Semester 2)"
+      ]
+    },
+    {
+      "programmeId": "bsc-geom",
+      "name": "Bachelor of Science in Geomatics",
+      "departmentId": "dept-tge",
+      "courses": [
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 173",
+          "title": "Principles of Computer Programming",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 111",
+          "title": "Fundamentals of Land Surveying",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 115",
+          "title": "Principles of Cartography",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 173",
+          "title": "Physics for Geomaticians",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 112",
+          "title": "Topographic Surveying",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 131",
+          "title": "Electronics for Engineers I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 156",
+          "title": "Fundamentals of Photogrametry",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 172",
+          "title": "Modeling and Simulation for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus and Differential Equations for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 180",
+          "title": "Survey Camp Project",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 221",
+          "title": "Fundamentals of Engineering Surveying",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 241",
+          "title": "Spherical and Ellipsoidal Geometry",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 257",
+          "title": "Remote Sensing Principles and Applications",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 272",
+          "title": "Urban Planning and Design Theory",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "LW 202",
+          "title": "Land Law I for Geomaticians",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 250",
+          "title": "Financial literacy",
+          "credits": 0,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non- Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 213",
+          "title": "Fundamentals of GIS and LIS",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 214",
+          "title": "Cadastral Surveying",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 231",
+          "title": "Adjustment Theory",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 281",
+          "title": "Project I: Cadastral Surveying",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "LW 207",
+          "title": "Land Law II for Geomaticians",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 200",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 333",
+          "title": "Applied Adjustment Theory",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GE 353",
+          "title": "Geographical Information Systems (GIS)",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 342",
+          "title": "Geometrical Geodesy",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 351",
+          "title": "Space Geodetic Techniques",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 355",
+          "title": "Satellite Surveying",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 362",
+          "title": "Numerical Methods",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 332",
+          "title": "Control Surveys",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 324",
+          "title": "Mine Surveying",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 343",
+          "title": "Map Projections",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 352",
+          "title": "Physical Geodesy",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 361",
+          "title": "Differential Geometry",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 358",
+          "title": "Database Management Systems",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 382",
+          "title": "Project II: Control Surveying",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 311",
+          "title": "GIS Applications in Civil Engineering",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TR 321",
+          "title": "Highway Route and Geometric Design",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 312",
+          "title": "Research Methodology for Civil Engineers",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 322",
+          "title": "Rivers and Reservoirs Engineering",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GT 422",
+          "title": "Engineering Surveying for Geomaticians",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 453",
+          "title": "Geophysics for Geomaticians",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 454",
+          "title": "Earth Gravity Field and its Applications",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "QS 452",
+          "title": "Architectural Project Management",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EI 354",
+          "title": "Engineering Project Management",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 483",
+          "title": "Project III: Engineering Surveying",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GT 498",
+          "title": "Final Year Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 423",
+          "title": "Hydrographic Surveying",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 471",
+          "title": "Industrial Metrology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 300",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GT 499",
+          "title": "Final Year Project II",
+          "credits": 16,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 441",
+          "title": "Human Resource Management for Engineers",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 401",
+          "title": "Construction Techniques and Site Organization",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "SC 432",
+          "title": "Civil Engineering Procedures and Ethics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "WR 470",
+          "title": "Environmental Impact Assessment",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "GT 200 Practical Training II is printed again (Year 3 Semester 2); kept the first (Year 2 Semester 2)"
+      ]
+    },
+    {
+      "programmeId": "bsc-elec-eng",
+      "name": "Bachelor of Science in Electrical Engineering",
+      "departmentId": "dept-ee",
+      "courses": [
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 107",
+          "title": "Building, Setting Out, Formwork and Brick Work Skills",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 125",
+          "title": "Practical Electronics Engineering",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 113",
+          "title": "Carpentry and Joinery",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 133",
+          "title": "Electrical Machines and Installation Practice",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 173",
+          "title": "Principles of Computer Programming",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 101",
+          "title": "Engineering Drawing",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 161",
+          "title": "Matrices and Basic Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 133",
+          "title": "Fundamentals of Electronics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 154",
+          "title": "Fundamentals of Electrical Engineering",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 155",
+          "title": "Computer Aided Drafting for Electrical Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 174",
+          "title": "Modelling and Simulations for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus and Differential Equation for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 232",
+          "title": "Analogue Electronics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 241",
+          "title": "Measurements and Instrumentation Engineering I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 251",
+          "title": "Electrical Network Analysis I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 253",
+          "title": "Engineering Electromagnetics I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 213",
+          "title": "Electrical and Electronic Materials",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 222",
+          "title": "Electrical Power Transmission and Distribution",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 242",
+          "title": "Measurements and Instrumentation Engineering II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 252",
+          "title": "Electrical Network Analysis II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 254",
+          "title": "Engineering Electromagnetics II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 207",
+          "title": "Mechanics of Machines",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 100",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 311",
+          "title": "Electrical Machines I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 313",
+          "title": "Power Electronics I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 321",
+          "title": "Electrical Power System Analysis I",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 331",
+          "title": "Electronics for Engineers II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 341",
+          "title": "Control Systems Engineering I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 312",
+          "title": "Electrical Machines II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 314",
+          "title": "Power Electronics II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 322",
+          "title": "Electrical Power System Analysis II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 323",
+          "title": "Electrical Power Utilization",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 342",
+          "title": "Control Systems Engineering II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 200",
+          "title": "Practical Training II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 324",
+          "title": "HVDC Transmission",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 311",
+          "title": "Introduction to Analogue Telecommunication I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 353",
+          "title": "Microcomputer Systems I",
+          "credits": 10,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ME 322",
+          "title": "Renewable Energy Technologies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "TE 312",
+          "title": "Introduction to Analogue Telecommunication II",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 354",
+          "title": "Microcomputer Systems II",
+          "credits": 10,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EE 411",
+          "title": "Electrical Machine III",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 421",
+          "title": "Electrical Power Plants",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 422",
+          "title": "Power System Operation and Control",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IE 443",
+          "title": "Industrial Safety and Maintenance",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 498",
+          "title": "Final Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 430",
+          "title": "General Engineering Procedures and Ethics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 423",
+          "title": "Switchgear and Protection Engineering",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 499",
+          "title": "Final Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 300",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 440",
+          "title": "Engineering Economics",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IE 441",
+          "title": "Human Resources Management for Engineers",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CS 452",
+          "title": "Microcomputer Systems III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "EE 415",
+          "title": "Variable Speed Drives",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "EE 416",
+          "title": "Solid State Applications in Power Systems",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EE 414",
+          "title": "Special Electrical Machines",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "TW 107 Building, Setting Out, Formwork & Brick is printed again (Year 1 Semester 2); kept the first (Year 1 Semester 1)",
+        "TW 125 Practical Electronics Engineering is printed again (Year 1 Semester 2); kept the first (Year 1 Semester 1)",
+        "TW 113 Carpentry and Joinery is printed again (Year 1 Semester 2); kept the first (Year 1 Semester 1)",
+        "TW 133 Electrical Machines and Installation Practice is printed again (Year 1 Semester 2); kept the first (Year 1 Semester 1)",
+        "Left out: EE 221 High Voltage Engineering 12E 2 (row could not be read cleanly)"
+      ]
+    },
+    {
+      "programmeId": "bsc-cpe",
+      "name": "Bachelor of Science in Chemical and Process Engineering",
+      "departmentId": "dept-cpe",
+      "courses": [
+        {
+          "code": "MT 161",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 120",
+          "title": "Fundamentals of CPE and Practice",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TW 126",
+          "title": "Practical Electronics Engineering",
+          "credits": 6,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 111",
+          "title": "Communication Skills for Engineers",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 154",
+          "title": "Fundamentals of Electrical Engineering",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 101",
+          "title": "Engineering Drawing",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 173",
+          "title": "Principles of Computer Programming",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 102",
+          "title": "Fundamentals of Chemical and Biochemical Engineering",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 174",
+          "title": "Modelling and Simulations for Engineers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 105",
+          "title": "Materials and Energy Balance",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 112",
+          "title": "Workshop Training II",
+          "credits": 4,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 106",
+          "title": "Strength of Materials I",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "One Variable Calculus and Diff. Equations for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 103",
+          "title": "Computer Aided Drafting",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CH 240",
+          "title": "Physical Chemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 201",
+          "title": "Design Methodology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 206",
+          "title": "Strength of Materials II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 203",
+          "title": "Engineering Thermodynamics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 211",
+          "title": "Chemical Engineering Fluid Mechanics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Several Variable Calculus for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CH 117",
+          "title": "Organic Chemistry",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CH 219",
+          "title": "Systematic Inorganic Chemistry",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CH 270",
+          "title": "Chemical Engineering Laboratory I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 209",
+          "title": "Biochemical Engineering",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 260",
+          "title": "Computer Application in Chemical Engineering",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 100",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 330",
+          "title": "Unit Operations I",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IE 340",
+          "title": "Engineering Operations Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 320",
+          "title": "Quality Control in Chemical and Food Industries",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 350",
+          "title": "Chemical Engineering Laboratory II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IE 440",
+          "title": "Engineering Economics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 340",
+          "title": "Heat and Mass Transfer",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 325",
+          "title": "Process Plant Equipment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 327",
+          "title": "Reaction Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 310",
+          "title": "Elements of Environmental Engineering",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 200",
+          "title": "Practical Training II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 371",
+          "title": "Plastic Technology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 379",
+          "title": "Fermentation Technology and its Applications",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 374",
+          "title": "Design of Experiments",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 375",
+          "title": "Process Plant Technologies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 376",
+          "title": "Pulp and Paper Technology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 432",
+          "title": "Unit Operations II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 425",
+          "title": "Plant Design and Economics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 498",
+          "title": "Final Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IE 443",
+          "title": "Industrial Safety and Maintenance",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 426",
+          "title": "Process Dynamics and Control",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CP 435",
+          "title": "Gas and Petroleum Processing",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 450",
+          "title": "Chemical Engineering Laboratory III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 499",
+          "title": "Final Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 430",
+          "title": "General Engineering Procedures and Ethics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 300",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "CP 472",
+          "title": "Introduction to Industrial Ecology",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 473",
+          "title": "Risk Assessment and Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "CP 479",
+          "title": "Engineering Properties of Foods and Packaging Materials",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "DS 114 Development Perspectives II is printed again (Year 1 Semester 2); kept the first (Year 1 Semester 1)"
+      ]
+    }
+  ]
+}
