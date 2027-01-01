@@ -707,14 +707,6 @@
      "status": "Core"
     },
     {
-     "code": "FN 205",
-     "title": "Financial Literacy",
-     "credits": 0,
-     "yearOfStudy": 3,
-     "semester": 2,
-     "status": "Core"
-    },
-    {
      "code": "PA 305",
      "title": "Fundamentals of Project Planning and Management",
      "credits": 12,
@@ -738,6 +730,9 @@
      "semester": 2,
      "status": "Elective"
     }
+   ],
+   "needsReview": [
+    "Left out: FN 205 Financial Literacy (0 credits). The PDF prints the code FN 205, but the same course is FN 250 in other programmes, so the code looks mistyped."
    ]
   },
   {
@@ -1064,6 +1059,14 @@
      "yearOfStudy": 3,
      "semester": 2,
      "status": "Elective"
+    },
+    {
+     "code": "PY 200",
+     "title": "Developmental Psychology II: Adolescence and adulthood",
+     "credits": 12,
+     "yearOfStudy": 2,
+     "semester": 1,
+     "status": "Core"
     }
    ]
   },
