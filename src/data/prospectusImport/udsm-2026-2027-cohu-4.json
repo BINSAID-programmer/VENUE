@@ -1356,7 +1356,10 @@
         }
       ],
       "needsReview": [
-        "Left out: HI 308 Theory and Practice in Archival Research (no credits in the PDF)"
+        "Left out: HI 308 Theory and Practice in Archival Research (no credits in the PDF)",
+        "Left out: HI 203 Principles of Archiving and Records Management (Year 2, Semester I, 12 credits). The PDF prints the status as \"Eective\", so it is not clear if it is Core or Elective.",
+        "Left out: H1 212 Cultural Tour Guidance (12 credits). The PDF prints the code with a digit 1 (H1) instead of HI, so it is not certain.",
+        "Left out: H1 311 The History of Wildlife Conservation, Tourism and Leisure in ... (Core, 12 credits). The PDF prints the code with a digit 1 (H1) and the title is cut, so it is not certain."
       ]
     }
   ]
