@@ -99,6 +99,16 @@ const BUNDLES: Array<{ id: string; label: string; load: () => Promise<Prospectus
     load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coss-3.json')).default as ProspectusBundle,
   },
   {
+    id: 'udsm-2026-2027-coet',
+    label: 'UDSM Prospectus 2026/2027 - COET (6 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coet.json')).default as ProspectusBundle,
+  },
+  {
+    id: 'udsm-2026-2027-coaf-4',
+    label: 'UDSM Prospectus 2026/2027 - CoAF (4) (2 programmes)',
+    load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-coaf-4.json')).default as ProspectusBundle,
+  },
+  {
     id: 'udsm-2026-2027-cohu-4',
     label: 'UDSM Prospectus 2026/2027 - CoHU (4) (4 programmes)',
     load: async () => (await import('../../data/prospectusImport/udsm-2026-2027-cohu-4.json')).default as ProspectusBundle,

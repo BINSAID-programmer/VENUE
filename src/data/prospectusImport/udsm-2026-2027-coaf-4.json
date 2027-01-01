@@ -1,0 +1,867 @@
+{
+  "id": "udsm-2026-2027-coaf-4",
+  "label": "UDSM Prospectus 2026/2027 - CoAF (4) (2 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "coaf",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "bsc-aem",
+      "name": "Bachelor of Science in Agricultural Engineering and Mechanisation",
+      "departmentId": "dept-coaf-ae",
+      "courses": [
+        {
+          "code": "MT 161",
+          "title": "Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "SC 121",
+          "title": "Statics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Persective I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "EE 171",
+          "title": "Principles of Computer Programming",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "MT 171",
+          "title": "Equations for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 106",
+          "title": "Strength of Materials I Fundamentals of Agricultural",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 101",
+          "title": "Engineering",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 103",
+          "title": "Computer Aided Drafting",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 151",
+          "title": "Fundamentals of Electrical Engineering",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "EE 131",
+          "title": "Fundamentals of Electronics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 100",
+          "title": "Practical Training I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 261",
+          "title": "Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 206",
+          "title": "Strength of Materials II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 211",
+          "title": "Fluid Mechanics for Civil Engineers Materials Technology for Agricultural",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 201",
+          "title": "Design Methodology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "TR 111",
+          "title": "Engineering Surveying I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 212",
+          "title": "WR 212 Open Channels Hydraulics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 203",
+          "title": "Principles of Agronomy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "WR 213",
+          "title": "Hydraulics Practicals",
+          "credits": 4,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 226",
+          "title": "Thermodynamics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "MT 271",
+          "title": "Statistics for Non-Majors",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "TR 112",
+          "title": "Engineering Surveying II",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 208",
+          "title": "Dynamics",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 200",
+          "title": "Practical Training I",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 303",
+          "title": "Computer Aided Design",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 302",
+          "title": "Mechatronics",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 303",
+          "title": "Agricultural Machinery and Equipment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 304",
+          "title": "Agricultural Machine Elements",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "WR 321",
+          "title": "Engineering Hydrology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 308",
+          "title": "Mechanical Vibration Analysis",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 305",
+          "title": "Design of Irrigation Systems",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 306",
+          "title": "Crop Science and Management",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "ME 325",
+          "title": "Turbo-Machinery",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 329",
+          "title": "Internal Combustion Engines",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "IE 399",
+          "title": "Research Methods for Engineers Manufacturing Technology for",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 307",
+          "title": "Agricultural Engineers",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 308",
+          "title": "Design of Agro-Processing Machinery",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 309",
+          "title": "Agricultural Engineering Design Project",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 300",
+          "title": "Practical Training II",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 322",
+          "title": "Renewable Energy Technologies Electrical Power Systems and Machines",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 310",
+          "title": "for Non-majors",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 311",
+          "title": "Agricultural Machinery Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 312",
+          "title": "Agricultural Resource Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 400",
+          "title": "Practical Training III",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 401",
+          "title": "Mechanics of Farm Machinery Post-harvest Handling and Storage of",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 402",
+          "title": "Non-Perishable Commodities",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 403",
+          "title": "Precision Agriculture Technologies",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 404",
+          "title": "Fluid Power Systems",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AM 498",
+          "title": "Final Project I",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "ME 334",
+          "title": "Computer Aided Manufacturing Environmental Conservation in",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 405",
+          "title": "Agriculture",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IE 340",
+          "title": "Engineering Operations Management",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "IE 354",
+          "title": "Engineering Project Management Post-harvest Handling and Preservation",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AM 406",
+          "title": "of Horticultural Produce",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 407",
+          "title": "Livestock Handling Systems",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 408",
+          "title": "Ergonomics, Safety and Maintenance",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "ME 426",
+          "title": "Refrigeration and Air Conditioning General Engineering Procedures and",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "SC 430",
+          "title": "Ethics",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 410",
+          "title": "Aquaculture Engineering",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 499",
+          "title": "Final Project II",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AM 411",
+          "title": "Design of Small Dams",
+          "credits": 8,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "IE 445",
+          "title": "Entrepreneurship for Engineers",
+          "credits": 12,
+          "yearOfStudy": 4,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: CL 111 Communication Skills for Engineers I 12 I Core (row could not be read cleanly)",
+        "Left out: AM 201 8 1 (row could not be read cleanly)",
+        "Left out: AM 202** Fundamentals of Soil Science 8 1 (row could not be read cleanly)",
+        "Left out: AM 301 Engineering Properties of Biological 8 1 (row could not be read cleanly)",
+        "AM 300 Practical Training 2 is printed again (Year 3 Semester 2); kept the first (Year 3 Semester 2)",
+        "Left out: AM 412 8 Elective (row could not be read cleanly)"
+      ]
+    },
+    {
+      "programmeId": "bsc-cst",
+      "name": "Bachelor of Science in Crop Science and Technology",
+      "departmentId": "dept-coaf-csbt",
+      "courses": [
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 100",
+          "title": "General Agriculture",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 101",
+          "title": "Annual Crop Production Technology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 106",
+          "title": "Cell and Molecular Biology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 110",
+          "title": "Entomology",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "IS 131",
+          "title": "Introduction to Informatics and Microcomputers",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CL 107",
+          "title": "Communication Skills for Science Students",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "EB 103",
+          "title": "Entrepreneurship and Innovation I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AP 106",
+          "title": "Beneficial Insects Farming",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 115",
+          "title": "Agro-Tourism",
+          "credits": 8,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 204",
+          "title": "Biochemistry",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 206",
+          "title": "Perennial Crop Production Technology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 201",
+          "title": "Vegetable Production Technology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 200",
+          "title": "Practical Training (off campus)",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 214",
+          "title": "Biostatistics and Research Methods",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AP 203",
+          "title": "Botany",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 218",
+          "title": "Crop Physiology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 216",
+          "title": "Plant Pathology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 207",
+          "title": "Precision Agriculture Technology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 215",
+          "title": "Weed Science and Management",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 219",
+          "title": "Post-Harvest Management Technology",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 208",
+          "title": "Soil Health and Plant Nutrition",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 203",
+          "title": "Vertebrate Pests",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "EB 201",
+          "title": "Agricultural Marketing I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 212",
+          "title": "GIS and Remote Sensing",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 213",
+          "title": "Agro-Meteorology and Climate Change Adaptation/Mitigation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 217",
+          "title": "Irrigation Technology Management",
+          "credits": 8,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "EB 205",
+          "title": "Economics of Farm Management",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 301",
+          "title": "Crop Breeding",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 304",
+          "title": "Seed Production Technology",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 302",
+          "title": "Fruit Production Technology",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 307",
+          "title": "Plant Biotechnology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 399",
+          "title": "Research Project",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 308",
+          "title": "Agricultural Resources and Farm Management",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AG 312",
+          "title": "Extension Methods and ICT",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 300",
+          "title": "Industrial Placement (off campus)",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 311",
+          "title": "Agricultural Value Chain (online)",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 310",
+          "title": "Sustainable Agriculture (online)",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AG 306",
+          "title": "Farm Power and Machinery",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AG 305",
+          "title": "Crop Production Modelling",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AP 309",
+          "title": "Wild Fire Ecology and Management",
+          "credits": 8,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: DS 115, AG 104, AG 107, AG 108 (Year 1 Semester 2) and AG 111: the PDF prints 30 credits (and 15 for AG 111), which cannot be right, so the credits are not certain."
+      ]
+    }
+  ]
+}
