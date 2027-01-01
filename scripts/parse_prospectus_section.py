@@ -8,7 +8,9 @@ ORD = {'first': 1, 'second': 2, 'third': 3, 'fourth': 4, '1st': 1, '2nd': 2, '3r
 HDR = re.compile(r'(first|second|third|fourth|1st|2nd|3rd|4th)\s+year\s*[:\-]?\s*semester\s*(ii|i|1|2)', re.I)
 ROW = re.compile(r'^\s*([A-Z]{2,3})\s?(\d{3})\*{0,3}\s+(.*?)(?:\s{2,}|\s+)(Core|Elective|Compulsory|C|E)\s+(\d{1,2})\s*$')
 ROW_NOCRED = re.compile(r'^\s*([A-Z]{2,3})\s?(\d{3})\*{0,3}\s+(.*?)\s{2,}(Core|Elective|C|E)\s*$')
-TOTAL = re.compile(r'^\s*Total\s+(\d{1,3})\s*$')
+TOTAL = re.compile(r'^\s*Total(?:\s+[Cc]redits)?\s+(\d{1,3})\s*$')
+YEARONLY = re.compile(r'^\s*(first|second|third|fourth|1st|2nd|3rd|4th)\s+year\s*$', re.I)
+SEMONLY = re.compile(r'^\s*semester\s*(ii|i|1|2)\s*$', re.I)
 STATUS = {'core': 'Core', 'c': 'Core', 'compulsory': 'Core', 'elective': 'Elective', 'e': 'Elective'}
 
 def main():
@@ -24,6 +26,17 @@ def main():
         if m:
             year = ORD[m.group(1).lower()]
             sem = 1 if m.group(2).lower() in ('i', '1') else 2
+            last = None
+            continue
+        my = YEARONLY.match(raw)
+        if my:
+            year = ORD[my.group(1).lower()]
+            sem = 1
+            last = None
+            continue
+        ms = SEMONLY.match(raw)
+        if ms:
+            sem = 1 if ms.group(1).lower() in ('i', '1') else 2
             last = None
             continue
         if year is None:
