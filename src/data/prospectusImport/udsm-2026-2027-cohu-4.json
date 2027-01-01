@@ -1,0 +1,1363 @@
+{
+  "id": "udsm-2026-2027-cohu-4",
+  "label": "UDSM Prospectus 2026/2027 - CoHU (4) (4 programmes)",
+  "intake": "2026/2027",
+  "universityId": "udsm",
+  "academicUnitId": "cohu",
+  "source": "UDSM Undergraduate Prospectus 2026/2027",
+  "programmes": [
+    {
+      "programmeId": "ba-religious",
+      "name": "Bachelor of Arts in Religious Studies",
+      "departmentId": "dept-philosophy",
+      "courses": [
+        {
+          "code": "PL 140",
+          "title": "Introduction to the Study of Religion",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Humanities and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 127",
+          "title": "Academic Reading and Writing in Philosophy",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 141",
+          "title": "Theories of Religion I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 142",
+          "title": "Introduction to the Study of World Religions",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 143",
+          "title": "Introduction to Interreligious Dialogue",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 122",
+          "title": "Metaphysics",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 144",
+          "title": "Religion in Africa",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 299",
+          "title": "Qualitative Research Methods in Religious Studies",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 241",
+          "title": "Theories of Religion II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 201",
+          "title": "Theories of Ethics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 243",
+          "title": "Comparative Religious Ethics",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 244",
+          "title": "Psychology of Religion",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 245",
+          "title": "Religion and Globalization",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HU 299",
+          "title": "Practical Training in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 249",
+          "title": "New Religious Movements in Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 246",
+          "title": "Religious Symbols and Rituals",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 247",
+          "title": "The Study of African Religion",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 248",
+          "title": "Introduction to the History of World Religions",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 250",
+          "title": "Religious Spirituality",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 251",
+          "title": "Comparative Marriage Religious Laws",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HU 301",
+          "title": "Entrepreneurship and Innovation in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 341",
+          "title": "Philosophy of Religion",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 340",
+          "title": "Religion and Environment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 342",
+          "title": "Religion and Development",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 343",
+          "title": "Religious Conflicts and Human Rights",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 344",
+          "title": "Religion and Gender",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 345",
+          "title": "Religion, State and Politics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 346",
+          "title": "Religious Laws and Doctrines (Islam and Christianity)",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 347",
+          "title": "Religion and Health",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 349",
+          "title": "African Religious Ethics",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "PL 350",
+          "title": "Christianity and Islam in Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: PL 348 Anthropology of Religion (no credits in the PDF)",
+        "Year 2 semester 1: Core credits add up to 48 but the PDF total says 36; the PDF totals do not match its own rows; check against the printed table",
+        "Year 2 semester 2: Core credits add up to 60 but the PDF total says 36; the PDF totals do not match its own rows; check against the printed table",
+        "Year 3 semester 1: Core credits add up to 48 but the PDF total says 36; the PDF totals do not match its own rows; check against the printed table"
+      ]
+    },
+    {
+      "programmeId": "ba-archaeology",
+      "name": "Bachelor of Arts in Archaeology",
+      "departmentId": "dept-archaeology",
+      "courses": [
+        {
+          "code": "AY 105",
+          "title": "Introduction to Primatology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 109",
+          "title": "An Introduction to Archaeology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Arts and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HM 109",
+          "title": "An Introduction to Heritage Management",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "BT 130",
+          "title": "Evolutionary Botany",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 106",
+          "title": "Survey of World Pre-history",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 108",
+          "title": "Archaeological Principles",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 110",
+          "title": "Dating Methods in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 190",
+          "title": "Field Training in Archaeology (Survey)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 112",
+          "title": "Introduction to Anthropology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "ZL 122",
+          "title": "Chordate Zoology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 211",
+          "title": "Development of Archaeological Thoughts",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 203",
+          "title": "African Civilizations",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 262",
+          "title": "History of East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AS 220",
+          "title": "Pan-Africanism: Thought and Practice I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 207",
+          "title": "Ceramic Analysis in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 213",
+          "title": "Basics in Archaeometallurgy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 202",
+          "title": "Human Evolution",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 209",
+          "title": "Archaeological Methodology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 216",
+          "title": "Human Osteology and Osteometry Studies",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 214",
+          "title": "Research Methods in Archaeology and Heritage",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AS 221",
+          "title": "Pan-Africanism: Thought and Practice II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 204",
+          "title": "Lithic Analysis in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 212",
+          "title": "Basics in Zooarchaeology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 220",
+          "title": "Field Training in Archaeology (Excavation)",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 302",
+          "title": "Archaeology of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HM 302",
+          "title": "Museum Studies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 311",
+          "title": "Approaches to Hunter-Gatherers Studies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 368",
+          "title": "Oral Histories in Tanzania: Theory",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 309",
+          "title": "Mortuary Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 306",
+          "title": "People and Cultures in Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 321",
+          "title": "Heritage Laws",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 300",
+          "title": "Advanced Archaeological Theory",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 310",
+          "title": "Studies in Human Adaptations, Variations and Growth",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HM 304",
+          "title": "Intangible Cultural Heritage Resources",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 301",
+          "title": "Cultural Heritage Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 308",
+          "title": "Forensic Anthropology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HM 303",
+          "title": "Architecture in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 307",
+          "title": "Recent Research Approaches in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 304",
+          "title": "Basics in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 399",
+          "title": "Independent Project in Archaeology/Heritage",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Year 2 semester 1: Core credits add up to 36 but the PDF total says 72; the PDF totals do not match its own rows; check against the printed table"
+      ]
+    },
+    {
+      "programmeId": "ba-arch-geog",
+      "name": "Bachelor of Arts in Archaeology and Geography",
+      "departmentId": "dept-archaeology",
+      "courses": [
+        {
+          "code": "AY 109",
+          "title": "An Introduction to Archaeology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Arts and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 140",
+          "title": "Physical Geography",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GY 100",
+          "title": "Introduction to Geology and Geological Processes",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 145",
+          "title": "Environmental Education and Communication",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 160",
+          "title": "Fundamentals of Geographical Information System",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 108",
+          "title": "Archaeological Principles",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 106",
+          "title": "Survey of the World Pre-history",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GE 141",
+          "title": "Climatology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspective II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 190",
+          "title": "Field Training in Archaeology (Survey)",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 110",
+          "title": "Dating Methods in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 112",
+          "title": "Introduction to Anthropology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "GE 147",
+          "title": "Soil Survey and Management",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 211",
+          "title": "Development of Archaeological Thoughts",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 203",
+          "title": "African Civilizations",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 240",
+          "title": "Soil Resources",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 250",
+          "title": "Environmental Education and Conservation",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 251",
+          "title": "Tourism and Leisure",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AS 220",
+          "title": "Pan-Africanism: Thought and Practice I",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 207",
+          "title": "Ceramic Analysis in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 213",
+          "title": "Basics in Archaeometallurgy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 202",
+          "title": "Human Evolution",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 214",
+          "title": "Research Methods in Archaeology and Heritage",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 209",
+          "title": "Archaeological Methodology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GE 245",
+          "title": "Remote Sensing",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 220",
+          "title": "Field Training in Archaeology (Excavation)",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AS 221",
+          "title": "Pan-Africanism: Thought and Practice II",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 204",
+          "title": "Lithic Analysis in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 212",
+          "title": "Basics in Zooarchaeology",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 302",
+          "title": "Archaeology of Tanzania",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 311",
+          "title": "Approaches to Hunter-Gatherers Studies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HM 302",
+          "title": "Museum Studies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 352",
+          "title": "Natural Resources Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "GE 353",
+          "title": "Geographical Information Systems",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 309",
+          "title": "Mortuary Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 306",
+          "title": "People and Cultures in Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HM 321",
+          "title": "Heritage Laws",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 300",
+          "title": "Advanced Archaeological Theory",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GE 350",
+          "title": "Environmental Policy and Planning",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "GE 354",
+          "title": "Environmental Assessment",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 301",
+          "title": "Cultural Heritage Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 304",
+          "title": "Basics in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 307",
+          "title": "Recent Research Approaches in Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 399",
+          "title": "Independent Project in Archaeology/Heritage",
+          "credits": 24,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": []
+    },
+    {
+      "programmeId": "ba-hcmt",
+      "name": "Bachelor of Arts in History, Cultural Heritage Management and Tourism",
+      "departmentId": "dept-history",
+      "courses": [
+        {
+          "code": "HI 112",
+          "title": "Basic Concepts in History, Cultural Heritage Management and Tourism",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 131",
+          "title": "Historical Concepts, Sources and Writing",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "CL 106",
+          "title": "Communication Skills for Arts and Social Sciences",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "DS 114",
+          "title": "Development Perspectives I",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 103",
+          "title": "Capitalism and Imperialism in World History",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 100",
+          "title": "Introduction to Archaeology",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "CR 100",
+          "title": "Arts and Society",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 130",
+          "title": "African History to ca.1880",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 114",
+          "title": "Historiography of Cultural Heritage Management and Tourism",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "PL 111",
+          "title": "Introduction to Critical Thinking and Argumentation",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "DS 115",
+          "title": "Development Perspectives II",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 102",
+          "title": "Survey World History of Civilization to ca.1500 CE",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HM 103",
+          "title": "Heritage Conservation in Africa",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 134",
+          "title": "History of Archiving",
+          "credits": 12,
+          "yearOfStudy": 1,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 213",
+          "title": "Historical Interpretation of Cultural th",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 244",
+          "title": "Survey of the World History from the Mid-20 Century to the Present",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 275",
+          "title": "Cultural Memories and Commemorations in East Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 242",
+          "title": "African History from 1880 to the 1950s",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 245",
+          "title": "History of Tanzania to ca. 1960",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "FN 250",
+          "title": "Financial Literacy",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 224",
+          "title": "Tanzania and the History of Liberation Struggles in Africa",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 222",
+          "title": "African Civilization",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 246",
+          "title": "African History since Independence",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 229",
+          "title": "Etiquette, Protocol and Decorum",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "AY 224",
+          "title": "Conservation and Curation of Ceramic Materials",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 264",
+          "title": "Africa and World Religions: Islam and Christianity",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HU 299",
+          "title": "Practical Training in the Humanities",
+          "credits": 12,
+          "yearOfStudy": 2,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "AY 301",
+          "title": "Cultural Heritage Management",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HM 300",
+          "title": "Ethics in Cultural Tourism",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HI 368",
+          "title": "Oral Histories in Tanzania: Theory",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "HM 380",
+          "title": "Museum Studies",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 321",
+          "title": "Heritage Laws",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Core"
+        },
+        {
+          "code": "AY 302",
+          "title": "Archaeology",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 1,
+          "status": "Elective"
+        },
+        {
+          "code": "HI 380",
+          "title": "Evolution of Ethnic identities in Tanzania",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HM 304",
+          "title": "Intangible Cultural Heritage Resources",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 354",
+          "title": "History of African Diaspora",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Core"
+        },
+        {
+          "code": "HI 350",
+          "title": "Nation Building in Post-colonial Africa",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        },
+        {
+          "code": "LT 322",
+          "title": "Folklore, Culture and Literature",
+          "credits": 12,
+          "yearOfStudy": 3,
+          "semester": 2,
+          "status": "Elective"
+        }
+      ],
+      "needsReview": [
+        "Left out: HI 308 Theory and Practice in Archival Research (no credits in the PDF)"
+      ]
+    }
+  ]
+}
